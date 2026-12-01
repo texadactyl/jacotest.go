@@ -507,46 +507,48 @@ public class Checkers {
     }
     
     // ===== That's all, folks! =====
-    public static void theEnd(int errorCount) {   
-    	// For Jacobin, we need the heap allocation file to store that quantity. 
-    	// The file was created in Jacotest or HELPERS/main.class.   
-        // Try the O/S environment first. If not there, look in System properties.
-        String path = System.getenv(JACOTEST_ALLOC_FILE);
-        if (path == null || path.length() < 1)
-        	path = System.getProperty(JACOTEST_ALLOC_FILE);
-        //System.out.printf("DEBUG theEnd path: [%s]\n", path);
+	public static void theEnd(int errorCount) {
+		String path = firstNonEmpty(System.getenv(JACOTEST_ALLOC_FILE),
+		                            System.getProperty(JACOTEST_ALLOC_FILE));
 
-		// If path available, the JVM is Jacobin; else Hotspot.
-        if (path != null && path.length() > 0) {
-            // The environment variable is set.
-            long usedBytes = Runtime.getRuntime().totalMemory() - Runtime.getRuntime().freeMemory();
-            try {
-		        FileWriter writer = new FileWriter(path);
-		        writer.write(Long.toString(usedBytes / (1024L * 1024L)));
-		        writer.close();
-            } catch (Exception ex) {
-            	throw new AssertionError(String.format("theEnd: Failed to write to %s, reason: %s", path, ex.getMessage()));
-            }
-        } else {
-            // The environment variable is NOT set.
-            if (! isJvmHotspot()) {
-                // Testing with Jacobin requires this.
-                throw new AssertionError(String.format("theEnd: *** ERROR, missing/invalid environment variable %s", JACOTEST_ALLOC_FILE));
-            }
-        }
-        
-        // Process errorCount.
-        if (errorCount == 0) {
-            System.out.println("\n========");
-            System.out.println("Success!");
-            System.out.println("========");
-            System.exit(0);
-        }
-        
-        // At least one failure.
-        String errMsg = String.format("\ntheEnd: *** ERROR, test case diagnosed %d error(s)", errorCount);
-        throw new AssertionError(errMsg);
-    }
+		if (path == null) {
+		    // No path: only HotSpot may proceed without one.
+		    if (!isJvmHotspot()) {
+		        throw new AssertionError(String.format(
+		            "theEnd: *** ERROR, missing/invalid environment variable or property %s",
+		            JACOTEST_ALLOC_FILE));
+		    }
+		} else if (path.equals("null")) {
+		    System.out.println("Not writing heap information");
+		} else {
+		    System.out.println("Writing heap information to " + path);
+		    Runtime rt = Runtime.getRuntime();
+		    long usedMB = (rt.totalMemory() - rt.freeMemory()) / (1024L * 1024L);
+		    try (FileWriter writer = new FileWriter(path)) {
+		        writer.write(Long.toString(usedMB));
+		    } catch (Exception ex) {
+		        throw new AssertionError(String.format(
+		            "theEnd: Failed to write to %s, reason: %s", path, ex.getMessage()));
+		    }
+		}
+
+		if (errorCount == 0) {
+		    System.out.println("\n========");
+		    System.out.println("Success!");
+		    System.out.println("========");
+		    System.exit(0);
+		}
+
+		throw new AssertionError(String.format(
+		    "\ntheEnd: *** ERROR, test case diagnosed %d error(s)", errorCount));
+	}
+
+	private static String firstNonEmpty(String... values) {
+		for (String v : values) {
+		    if (v != null && !v.isEmpty()) return v;
+		}
+		return null;
+	}
 
     // Report the contents of a BigDecimal.
     private static String rptBigDecimal(BigDecimal arg) {
