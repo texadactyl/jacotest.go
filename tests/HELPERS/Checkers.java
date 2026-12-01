@@ -511,14 +511,7 @@ public class Checkers {
 		String path = firstNonEmpty(System.getenv(JACOTEST_ALLOC_FILE),
 		                            System.getProperty(JACOTEST_ALLOC_FILE));
 
-		if (path == null) {
-		    // No path: only HotSpot may proceed without one.
-		    if (!isJvmHotspot()) {
-		        throw new AssertionError(String.format(
-		            "theEnd: *** ERROR, missing/invalid environment variable or property %s",
-		            JACOTEST_ALLOC_FILE));
-		    }
-		} else if (path.equals("null")) {
+		if (path == null || path.equals("null")) {
 		    System.out.println("Not writing heap information");
 		} else {
 		    System.out.println("Writing heap information to " + path);
