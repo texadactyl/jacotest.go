@@ -1,0 +1,49 @@
+name: Auto Jacotest / Jacobin on 6 O/Ses
+
+# O/Ses supported by Github Actions: 
+# https://docs.github.com/en/actions/reference/runners/github-hosted-runners?utm_source=chatgpt.com
+
+on:
+
+  push:
+    paths-ignore:
+      - '**.md'
+      - '**.py'
+      - '**.txt'
+      - '**.yml'
+    branches: [ "main" ]
+    
+  pull_request:
+    paths-ignore:
+      - '**.md'
+      - '**.py'
+      - '**.txt'
+      - '**.yml'
+    branches: [ "main" ]
+    
+  workflow_dispatch:
+
+jobs:
+
+  run-on-oses:
+    strategy:
+      matrix:        
+        os: [ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+    - uses: actions/checkout@v7
+
+    - name: Setup Marmot
+      run: |
+        sudo apt install ninja-build build-essential clang libzstd-dev
+        git clone https://github.com/Gaurav-Gosain/marmot
+        cd marmot
+        make LLVM_RELEASE=1 && make LLVM_RELEASE=1 install   # installs to ~/.marmot, links ~/.local/bin/marmot
+        export PATH=$HOME/.marmot/build/bin:$PATH
+        marmot doctor
+
