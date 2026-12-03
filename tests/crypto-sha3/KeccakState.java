@@ -14,7 +14,7 @@
  */
 abstract class KeccakState {
 
-    private static final boolean DEBUGGING = true;
+    private static final boolean DEBUGGING = false;
 
     /**
      * Set to {@code true} to enable the "The lane complementing transform"

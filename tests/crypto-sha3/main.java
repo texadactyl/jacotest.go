@@ -34,7 +34,7 @@ public class main {
 	}
 
     public static void main(String args[]) {
-        String msg = "SHA-3 hashing testa";
+        String msg = "SHA-3 hashing test without G functions";
         System.out.println(msg);
         int errorCount = 0;
 
