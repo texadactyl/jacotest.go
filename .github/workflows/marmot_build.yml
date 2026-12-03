@@ -25,7 +25,7 @@ on:
 
 jobs:
 
-  run-on-oses:
+  run-on-ubuntu:
     strategy:
       matrix:        
         os: [ubuntu-latest]
