@@ -49,6 +49,8 @@ public final class TimeHelper {
         } else if (min > 0) {
             return String.format("%02d:%02d.%d (mm:ss.d)", min, sec, tenths);
         } else {
+        	if (ms < 100)
+        		return String.format("%d (msec)", ms);
             return String.format("%02d.%d (sec)", sec, tenths);
         }
     }
