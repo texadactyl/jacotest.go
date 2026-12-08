@@ -10,7 +10,7 @@
 //public final class nbody {
 public final class main {
 
-	private static int defaultN = 50_000; // TODO Make this 50_000_000 when Jacobin performs better.
+	private static int defaultN = 500_000; // TODO Make this 50_000_000 when Jacobin performs better.
 
     public static void main(String[] args) {
     	TimeHelper tm = new TimeHelper();

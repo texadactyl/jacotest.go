@@ -971,3 +971,59 @@ func DBGenerateTestCaseCsv(count int, testCaseName string) {
 	fmt.Printf("DBGenerateTestCaseCsv: wrote %d result(s) to %s\n", len(history), csvPath)
 
 }
+
+/*
+DBGrabEntries - Acquire entries of the specified test case which is passing.
+*/
+func DBGrabEntries(testCaseName string, maxCount int) []PerfDataRow {
+
+	var err error
+	var success bool
+	var rows *sql.Rows
+	var output []PerfDataRow
+
+	// Build the SQL query.
+	fmtSqlSelect := "SELECT " + colDate + ", " + colETmsecs + ", " + colAllocMB + " FROM " + tableHistory +
+		" WHERE " + colTestCase + " = '%s' AND " + colResult + "= 'passed' ORDER BY " + colDate + " DESC"
+	query := fmt.Sprintf(fmtSqlSelect, testCaseName)
+
+	// Most current result record w.r.t. date
+	var curDateUTC string
+	var curElapsedMsecs float64
+	var curAllocatedMb int64
+
+	// Get all the history table rows that match.
+	rows, success = sqlQuery(query)
+	defer closeRows(rows, "DBGrabEntries")
+	if !success {
+		fatalErr(errors.New("cannot continue"), "DBOpen: sqlQuery(%s) failed", query)
+	}
+
+	// Scan the rows returned from the query.
+	counter := 0
+	for rows.Next() {
+
+		// Scan one row.
+		err = rows.Scan(&curDateUTC, &curElapsedMsecs, &curAllocatedMb)
+		if err != nil {
+			fatalErr(err, "DBGrabEntries: rows.Scan failed")
+		}
+
+		// Accumulate result in output array.
+		output = append(output, PerfDataRow{curDateUTC, curElapsedMsecs, curAllocatedMb})
+
+		// Bump counter. If reached the limit, break out of loop.
+		counter++
+		if counter >= maxCount {
+			break
+		}
+
+	}
+
+	if len(output) < 1 {
+		fatalText("Test case %s not found", testCaseName)
+	}
+
+	return output
+
+}

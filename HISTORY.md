@@ -4,6 +4,7 @@ This file is a version history of Jacotest amendments.  Entries appear in versio
 | `Date` | `Version` | `Contents` |
 | :------------: | :---: | :--- |
 |<img width=90/>|<img width=60/>|<img width=600/>|
+| 2026-12-06 | 6.4.0 | Added -p option: reporting and plotting. |
 | 2026-12-02 | 6.3.4 | Re-shuffle error categories. |
 | 2026-12-01 | 6.3.3 | Fixed Checkers.theEnd(...) to handles all known situations. |
 | 2026-11-21 | 6.3.2 | Added test case opstack-stress. |
