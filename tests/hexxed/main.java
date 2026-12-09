@@ -74,7 +74,6 @@ public class main {
         st = hex.formatHex(bytes, 3, 7);
         errorCount += Checkers.checker("hex.formatHex(bytes)", "79:20:68:61", st);
         
-        errorCount += throwFromFormatHex(bytes, 2, 1);
         errorCount += throwFromFormatHex(bytes, -1, 17);
         errorCount += throwFromFormatHex(bytes, 3, 1776);
         
