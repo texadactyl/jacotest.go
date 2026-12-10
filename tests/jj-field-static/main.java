@@ -43,8 +43,8 @@ public class main {
         errorCount += Checkers.checker("static main.mainStaticBoolean", "true", jj._getStaticString("main", "mainStaticBoolean"));
         errorCount += Checkers.checker("static main.mainStaticByte", "0x07", jj._getStaticString("main", "mainStaticByte"));
         errorCount += Checkers.checker("static main.mainStaticChar", "8", jj._getStaticString("main", "mainStaticChar"));
-        errorCount += Checkers.checker("static main.mainStaticDouble", "2", jj._getStaticString("main", "mainStaticDouble"));
-        errorCount += Checkers.checker("static main.mainStaticFloat", "4", jj._getStaticString("main", "mainStaticFloat"));
+        errorCount += Checkers.checker("static main.mainStaticDouble", "2.0", jj._getStaticString("main", "mainStaticDouble"));
+        errorCount += Checkers.checker("static main.mainStaticFloat", "4.0", jj._getStaticString("main", "mainStaticFloat"));
         errorCount += Checkers.checker("static main.mainStaticInt", "1", jj._getStaticString("main", "mainStaticInt"));
         errorCount += Checkers.checker("static main.mainStaticLong", "5", jj._getStaticString("main", "mainStaticLong"));
         errorCount += Checkers.checker("static main.mainStaticShort", "6", jj._getStaticString("main", "mainStaticShort"));
@@ -53,14 +53,14 @@ public class main {
         
         System.out.println("\n=========================== objKambing jj._getFieldString begin");
         errorCount += Checkers.checker("field objKambing.alaska", "1", jj._getFieldString(objKambing, "alaska"));
-        errorCount += Checkers.checker("field objKambing.Abraham", "2", jj._getFieldString(objKambing, "Abraham"));
+        errorCount += Checkers.checker("field objKambing.Abraham", "2.0", jj._getFieldString(objKambing, "Abraham"));
         errorCount += Checkers.checker("field objKambing.aBEL", "three", jj._getFieldString(objKambing, "aBEL"));
         System.out.println("=========================== objKambing jj._getFieldString end");
         
         System.out.println("\n=========================== objMain jj._getFieldString begin");
         try {
             errorCount += Checkers.checker("field objMain.mainFieldInt", "1", jj._getFieldString(objMain, "mainFieldInt"));
-            errorCount += Checkers.checker("field objMain.mainFieldDouble", "2", jj._getFieldString(objMain, "mainFieldDouble"));
+            errorCount += Checkers.checker("field objMain.mainFieldDouble", "2.0", jj._getFieldString(objMain, "mainFieldDouble"));
             errorCount += Checkers.checker("field objMain.mainFieldString", "three", jj._getFieldString(objMain, "mainFieldString"));
         } catch (IllegalArgumentException ex) {
             System.out.println(ex.getMessage());

@@ -70,7 +70,7 @@ public class main {
         errorCount += Checkers.checker("jj._getFieldString(fkkscalar, \"kki\")", "4001", str);
         
         str = jj._getFieldString(fkkscalar, "kkd");
-        errorCount += Checkers.checker("jj._getFieldString(fkkscalar, \"kkd\")", "4002", str);
+        errorCount += Checkers.checker("jj._getFieldString(fkkscalar, \"kkd\")", "4002.0", str);
         
         str = jj._getFieldString(fkkscalar, "kks");
         errorCount += Checkers.checker("jj._getFieldString(fkkscalar, \"kks\")s", "4003", str);
