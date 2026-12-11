@@ -158,7 +158,7 @@ func escapeCell(str string) string {
 func renderMarkdown(entries []catalogueEntry) []byte {
 	var buf bytes.Buffer
 	fmt.Fprintf(&buf, "# Jacotest Test Case Catalogue\n\n")
-	fmt.Fprintf(&buf, "This file is a catalogue of Jacotest cases (%d total). Entries appear in case-insensitive order.\n\n", len(entries))
+	fmt.Fprintf(&buf, "This file is a catalogue of Jacotest cases (%d total). Entries appear in case-insensitive order by test case name.\n\n", len(entries))
 	buf.WriteString("| Name | Description | Keywords |\n")
 	buf.WriteString("| :--- | :--- | :--- |\n")
 	for _, entry := range entries {
