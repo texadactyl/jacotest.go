@@ -511,9 +511,7 @@ public class Checkers {
 		String path = firstNonEmpty(System.getenv(JACOTEST_ALLOC_FILE),
 		                            System.getProperty(JACOTEST_ALLOC_FILE));
 
-		if (path == null || path.equals("null")) {
-		    System.out.println("Not writing heap information");
-		} else {
+		if (path != null && !path.equals("null")) {
 		    System.out.println("Writing heap information to " + path);
 		    Runtime rt = Runtime.getRuntime();
 		    long usedMB = (rt.totalMemory() - rt.freeMemory()) / (1024L * 1024L);

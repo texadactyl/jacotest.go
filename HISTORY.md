@@ -4,6 +4,11 @@ This file is a version history of Jacotest amendments.  Entries appear in versio
 | `Date` | `Version` | `Contents` |
 | :------------: | :---: | :--- |
 |<img width=90/>|<img width=60/>|<img width=600/>|
+| 2026-12-11 | 6.4.3 | Test case opstack-stress --> stress-opstack. |
+| | | Test case stress-int --> stress-int-arith. |
+| | | New test case: stress-int-iadd. | 
+| | | Modified HELPERS/Checkers.java theEnd() to stop emiting "Not writing heap information" when not storing a heap quantity. |
+| | | Fixed test case final-static so that it passes both on Hotspot and Jacobin (related to fixed issue JACOBIN-1024). |
 | 2026-12-10 | 6.4.2 | Test case integer-iterations --> stress-int. New test case: stress-double. |
 | 2026-12-09 | 6.4.1 | Fixed test case hexxed. Added test case integer-iterations. |
 | 2026-12-06 | 6.4.0 | Added -p option: reporting and plotting. |

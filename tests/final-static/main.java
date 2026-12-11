@@ -53,10 +53,10 @@ class jj {
             case "b2": return "0x42";
             case "c1": return "A";
             case "c2": return "B";
-            case "d1": return "1";
-            case "d2": return "2";
-            case "f1": return "1";
-            case "f2": return "2";
+            case "d1": return "1.0";
+            case "d2": return "2.0";
+            case "f1": return "1.0";
+            case "f2": return "2.0";
             case "i1": return "1";
             case "i2": return "2";
             case "j1": return "1";
