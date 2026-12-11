@@ -1,52 +1,9 @@
 # Jacotest Test Case Catalogue
 
-This file is a catalogue of Jacotest cases (332 total). Entries appear in UTF-8 order.
+This file is a catalogue of Jacotest cases (332 total). Entries appear in case-insensitive order.
 
 | Name | Description | Keywords |
 | :--- | :--- | :--- |
-| `HELPERS` | Unit tests for the Jacotest HELPERS classes (Primes, Checkers, jj, jjSubProcessObject) including subprocess and exit paths. | HELPERS, Primes, Checkers, jj, jjSubProcessObject, subprocess, unit-test |
-| `JACOBIN-0161-0229-classes` | Exercise subclassing a class from a separate source file (Insider extends Outsider) and accessing inherited fields and methods. | class, extends, subclass, inheritance, static-class, Outsider, Insider |
-| `JACOBIN-0161-instantiate-class` | Test instantiation of a class (Library) residing in a separate source file. | class, instantiation, Library, new |
-| `JACOBIN-0217-multidim-2d` | Test creation and element access of 2D multidimensional arrays of type int, float, and double. | array, multidimensional, 2D, int, float, double |
-| `JACOBIN-0217-multidim-3d` | Test creation and element access of 2D and 3D multidimensional arrays of type int, float, double, and String. | array, multidimensional, 2D, 3D, int, float, double, String |
-| `JACOBIN-0227-string-array` | Test setting, getting, and checking lengths of String and int arrays. | array, String, int, length |
-| `JACOBIN-0231-stats` | Test basic statistical functions and a square root algorithm using helper classes in separate source files. | stats, statistics, sqrt, Helpers, Library, array |
-| `JACOBIN-0234-0240-0241-array-length` | Verify array length reporting and comparison across different array types. | array, length, arraylength |
-| `JACOBIN-0236-bitwise` | Exercise integer bitwise and arithmetic operations. | bitwise, integer, int, arithmetic, operators |
-| `JACOBIN-0236-minus-signs` | Test unary and binary minus signs and negative values in integer operations. | minus, negation, negative, int, arithmetic |
-| `JACOBIN-0237-nil-printlns` | Verify calling System.out.println() with no arguments. | System.out.println, println, stdout, void |
-| `JACOBIN-0251-array-type-perf` | Measure element assignment performance across different array types over repeated loops. | array, performance, loop, assignment, benchmark |
-| `JACOBIN-0263-gc` | Exercise byte array allocation and assignment under garbage collection pressure and check timing percentage. | gc, garbage-collection, byte, array, allocation, performance |
-| `JACOBIN-0279-simple-switch` | Exercise a simple switch statement with an integer selector inside a for loop. | switch, case, int, loop, control-flow |
-| `JACOBIN-0281-get-property` | Test retrieving system properties via System.getProperty and handling null or empty values. | System.getProperty, properties, system-property |
-| `JACOBIN-0288-aastore-field-type` | Verify AASTORE bytecode handling when storing a String into a 2D String array. | aastore, array, 2D, String, String.valueOf, bytecode |
-| `JACOBIN-0290-string-length` | Test String length calculation and printing integer and String results. | String, length, println |
-| `JACOBIN-0293-drem` | Exercise the DREM floating-point remainder operation on double values in a loop. | drem, double, remainder, modulo, floating-point, bytecode |
-| `JACOBIN-0310-vector-survivor` | Exercise java.util.Vector creation, capacity growth, and element addition with Integer values. | Vector, Integer, collection, java.util.Vector |
-| `JACOBIN-0311-for-loop-G-pop` | Run a for loop calling Math.random and Math.cos to exercise loop execution and stack management. | loop, for, Math.random, Math.cos, double, stack |
-| `JACOBIN-0312-FCMPG` | Exercise floating-point comparison (FCMPG) using float subtraction and conditional comparison. | fcmpg, float, comparison, floating-point, bytecode |
-| `JACOBIN-0314-java-lang-math` | Exercise trigonometric and mathematical functions in java.lang.Math. | Math, java.lang.Math, trigonometry, double, floating-point |
-| `JACOBIN-0314-java-lang-strictmath` | Exercise trigonometric and mathematical functions in java.lang.StrictMath. | StrictMath, java.lang.StrictMath, trigonometry, double, floating-point |
-| `JACOBIN-0314-loop-survival` | Exercise repeated loop execution with double mathematical computations. | loop, Math, double, floating-point |
-| `JACOBIN-0319-println-object` | Test printing Object instances with System.out.println. | println, Object, System.out.println, toString |
-| `JACOBIN-0322-default-locale` | Exercise java.util.Locale creation via Locale.of and default locale operations. | Locale, java.util.Locale, Locale.of, default-locale |
-| `JACOBIN-0325-super-1` | Exercise single-level superclass inheritance and method invocation via Model class. | super, superclass, inheritance, Model, extends |
-| `JACOBIN-0325-super-2` | Exercise two levels of superclass inheritance (not counting Object) via Model class. | super, superclass, inheritance, multi-level, Model, extends |
-| `JACOBIN-0329-nonfinals` | Test static non-final primitive fields (int, short, long, float, double, char, byte). | static, non-final, fields, int, short, long, float, double, char, byte |
-| `JACOBIN-0337-static-inits` | Exercise static initializers, instance initializer blocks, forward references, and anonymous classes. | static, initializer, instance-initializer, anonymous-class, forward-reference |
-| `JACOBIN-0369-simplified-0290` | Verify String.getBytes() conversion on a literal String. | String, getBytes, byte, array |
-| `JACOBIN-0386-0387-strings-again` | Exercise repeated String and byte array comparisons over a loop. | String, byte, array, loop, comparison |
-| `JACOBIN-0393-pot-pourri` | Exercise formatted output using printf/String.format with mixed String, byte, double, float, int, long, and short specifiers. | printf, format, String, byte, double, float, int, long, short |
-| `JACOBIN-0393-two-strings` | Test System.out.printf using String variables as format strings with multiple arguments. | printf, format, String, double |
-| `JACOBIN-0433-HexFormat` | Exercise java.util.HexFormat with delimiter configuration and hex formatting/parsing. | HexFormat, java.util.HexFormat, hex, delimiter, byte |
-| `JACOBIN-0434-short-value` | Test narrowing primitive casts from int to byte, char, and short and printing formatted values. | short, byte, char, int, cast, narrowing, printf |
-| `JACOBIN-0435-format-int-as-hex` | Test formatting long and int values as zero-padded hexadecimal strings via Long.toHexString. | Long.toHexString, hex, long, int, String, formatting |
-| `JACOBIN-0476-arraycopy` | Exercise System.arraycopy on integer arrays. | arraycopy, System.arraycopy, int, array |
-| `JACOBIN-0587-statics-survival` | Test survival and access of static fields across subordinate classes sub1 and sub2. | static, fields, sub1, sub2, class |
-| `JACOBIN-0760-submethod` | Test invoking a method on a nested object field initialized inside a separate MotherClass. | MotherClass, submethod, object, field, method-invocation |
-| `JACOBIN-0800-two-crashes` | Regression test exercising object instantiation and method calls on helper classes (Subbie1) that previously triggered crashes. | Subbie1, crash, regression, instantiation, method |
-| `JACOBIN-0900-nosync-run` | Exercise running multiple MyThread instances concurrently without synchronization. | Thread, concurrency, multithreading, unsynchronized, MyThread |
-| `JACOBIN-0900-sync-run` | Exercise running multiple MyThread instances concurrently with synchronization. | Thread, concurrency, multithreading, synchronized, MyThread |
 | `abstract-1` | Exercise the use of the member functions of abstract classes. | abstract |
 | `array-copy` | Test System.arraycopy across several primitive and object array types. | System.arraycopy, arraycopy, array, primitive, object |
 | `array-list-iterator` | Exercise java.util.ArrayList traversal and operations using java.util.Iterator. | ArrayList, Iterator, java.util.ArrayList, java.util.Iterator, collection |
@@ -98,6 +55,8 @@ This file is a catalogue of Jacotest cases (332 total). Entries appear in UTF-8 
 | `cmath-in-java-source` | Exercise complex number mathematics using a Java Complex class implementation. | Complex, complex-math, double, trigonometry, math |
 | `crc` | Test checksum calculation with java.util.zip.Adler32, CRC32, and CRC32C. | CRC32, CRC32C, Adler32, checksum, java.util.zip |
 | `crypto-3fish` | Exercise a pure-Java Threefish symmetric block cipher implementation with HexFormat verification. | Threefish, cipher, crypto, HexFormat, block-cipher, ThreefishCipher |
+| `crypto-desi` | Exercise a pure-Java DES symmetric encryption algorithm implementation. | DES, cipher, encryption, decryption, crypto |
+| `crypto-desi-reduced` | Exercise a reduced DES helper test verifying String array return values across method levels. | DES, array, String, crypto |
 | `crypto-G-dh-1` | Test Diffie-Hellman key pair generation and key agreement using javax.crypto.KeyAgreement and KeyPairGenerator. | DiffieHellman, KeyAgreement, KeyPairGenerator, KeyPair, BigInteger, crypto |
 | `crypto-G-digest-1` | Test java.security.MessageDigest across MD5, SHA-1, SHA-224, SHA-256, SHA-384, SHA-512, and SHA-512/224-256. | MessageDigest, MD5, SHA-1, SHA-256, SHA-512, hash, crypto |
 | `crypto-G-digest-2` | Test java.security.MessageDigest algorithms with explicit java.security.Provider selection. | MessageDigest, Provider, MD5, SHA-256, SHA-512, crypto |
@@ -111,8 +70,6 @@ This file is a catalogue of Jacotest cases (332 total). Entries appear in UTF-8 
 | `crypto-G-peek` | Inspect generated Diffie-Hellman/cryptographic keys and parameters using KeyPairGenerator and BigInteger. | KeyPairGenerator, KeyPair, Key, BigInteger, DiffieHellman, crypto |
 | `crypto-G-rsa-basic` | Test basic 2048-bit RSA key pair generation and key specification/interface inspection via java.security. | RSA, KeyPairGenerator, BigInteger, java.security, crypto |
 | `crypto-G-tls-one-way` | Exercise a one-way TLS/SSL connection to a remote host and inspect X509Certificate and handshake events. | TLS, SSL, X509Certificate, HandshakeCompletedListener, Certificate, crypto, network |
-| `crypto-desi` | Exercise a pure-Java DES symmetric encryption algorithm implementation. | DES, cipher, encryption, decryption, crypto |
-| `crypto-desi-reduced` | Exercise a reduced DES helper test verifying String array return values across method levels. | DES, array, String, crypto |
 | `crypto-mindrot-snippet` | Exercise a BCrypt Base64 encoding and salt-handling snippet boiled down from Mindrot BCrypt. | BCrypt, Base64, salt, UnsupportedEncodingException, crypto |
 | `crypto-mindrot-subset` | Exercise a subset of the Mindrot jBCrypt password hashing implementation. | BCrypt, hash, password, UnsupportedEncodingException, crypto |
 | `crypto-mobile-5g-aka` | Simulate the 5G-AKA (Authentication and Key Agreement) mobile network security protocol. | 5G-AKA, authentication, key-agreement, Arrays, Random, crypto |
@@ -172,6 +129,7 @@ This file is a catalogue of Jacotest cases (332 total). Entries appear in UTF-8 
 | `hash-map-2` | Test java.util.HashMap state queries and operations including isEmpty, put, get, containsKey, and removal. | HashMap, java.util.HashMap, isEmpty, map, collection |
 | `hash-set` | Exercise java.util.HashSet add, contains, remove, and iteration operations. | HashSet, java.util.HashSet, set, collection |
 | `hash-simply` | Exercise simple java.util.HashMap operations with Integer keys and String values. | HashMap, java.util.HashMap, Integer, String, map |
+| `HELPERS` | Unit tests for the Jacotest HELPERS classes (Primes, Checkers, jj, jjSubProcessObject) including subprocess and exit paths. | HELPERS, Primes, Checkers, jj, jjSubProcessObject, subprocess, unit-test |
 | `hex-decode-numeric` | Test decoding hexadecimal strings into numeric values using Integer.decode in a loop. | Integer.decode, hex, decode, int, loop, String |
 | `hexxed` | Exercise java.util.HexFormat formatting, parsing, and bounds-checking exception cases. | HexFormat, java.util.HexFormat, formatHex, hex, byte, exception |
 | `http-client-server` | Run a local HTTP server and client using ServerSocket, SimpleHttpServer, Handlers, and MyClient. | http, ServerSocket, SimpleHttpServer, Handlers, MyClient, network, socket |
@@ -213,6 +171,48 @@ This file is a catalogue of Jacotest cases (332 total). Entries appear in UTF-8 
 | `io-filewriter` | Exercise writing and reading character data using FileWriter, FileInputStream, and InputStreamReader. | FileWriter, InputStreamReader, FileInputStream, File, java.io, io |
 | `io-outputstream-subclassed` | Test subclassing java.io.OutputStream and writing through a wrapped FileOutputStream. | OutputStream, FileOutputStream, FileInputStream, subclass, java.io, io |
 | `io-outputstreamwriter` | Exercise writing and reading character streams using OutputStreamWriter, FileOutputStream, and InputStreamReader. | OutputStreamWriter, FileOutputStream, InputStreamReader, FileInputStream, java.io, io |
+| `JACOBIN-0161-0229-classes` | Exercise subclassing a class from a separate source file (Insider extends Outsider) and accessing inherited fields and methods. | class, extends, subclass, inheritance, static-class, Outsider, Insider |
+| `JACOBIN-0161-instantiate-class` | Test instantiation of a class (Library) residing in a separate source file. | class, instantiation, Library, new |
+| `JACOBIN-0217-multidim-2d` | Test creation and element access of 2D multidimensional arrays of type int, float, and double. | array, multidimensional, 2D, int, float, double |
+| `JACOBIN-0217-multidim-3d` | Test creation and element access of 2D and 3D multidimensional arrays of type int, float, double, and String. | array, multidimensional, 2D, 3D, int, float, double, String |
+| `JACOBIN-0227-string-array` | Test setting, getting, and checking lengths of String and int arrays. | array, String, int, length |
+| `JACOBIN-0231-stats` | Test basic statistical functions and a square root algorithm using helper classes in separate source files. | stats, statistics, sqrt, Helpers, Library, array |
+| `JACOBIN-0234-0240-0241-array-length` | Verify array length reporting and comparison across different array types. | array, length, arraylength |
+| `JACOBIN-0236-bitwise` | Exercise integer bitwise and arithmetic operations. | bitwise, integer, int, arithmetic, operators |
+| `JACOBIN-0236-minus-signs` | Test unary and binary minus signs and negative values in integer operations. | minus, negation, negative, int, arithmetic |
+| `JACOBIN-0237-nil-printlns` | Verify calling System.out.println() with no arguments. | System.out.println, println, stdout, void |
+| `JACOBIN-0251-array-type-perf` | Measure element assignment performance across different array types over repeated loops. | array, performance, loop, assignment, benchmark |
+| `JACOBIN-0263-gc` | Exercise byte array allocation and assignment under garbage collection pressure and check timing percentage. | gc, garbage-collection, byte, array, allocation, performance |
+| `JACOBIN-0279-simple-switch` | Exercise a simple switch statement with an integer selector inside a for loop. | switch, case, int, loop, control-flow |
+| `JACOBIN-0281-get-property` | Test retrieving system properties via System.getProperty and handling null or empty values. | System.getProperty, properties, system-property |
+| `JACOBIN-0288-aastore-field-type` | Verify AASTORE bytecode handling when storing a String into a 2D String array. | aastore, array, 2D, String, String.valueOf, bytecode |
+| `JACOBIN-0290-string-length` | Test String length calculation and printing integer and String results. | String, length, println |
+| `JACOBIN-0293-drem` | Exercise the DREM floating-point remainder operation on double values in a loop. | drem, double, remainder, modulo, floating-point, bytecode |
+| `JACOBIN-0310-vector-survivor` | Exercise java.util.Vector creation, capacity growth, and element addition with Integer values. | Vector, Integer, collection, java.util.Vector |
+| `JACOBIN-0311-for-loop-G-pop` | Run a for loop calling Math.random and Math.cos to exercise loop execution and stack management. | loop, for, Math.random, Math.cos, double, stack |
+| `JACOBIN-0312-FCMPG` | Exercise floating-point comparison (FCMPG) using float subtraction and conditional comparison. | fcmpg, float, comparison, floating-point, bytecode |
+| `JACOBIN-0314-java-lang-math` | Exercise trigonometric and mathematical functions in java.lang.Math. | Math, java.lang.Math, trigonometry, double, floating-point |
+| `JACOBIN-0314-java-lang-strictmath` | Exercise trigonometric and mathematical functions in java.lang.StrictMath. | StrictMath, java.lang.StrictMath, trigonometry, double, floating-point |
+| `JACOBIN-0314-loop-survival` | Exercise repeated loop execution with double mathematical computations. | loop, Math, double, floating-point |
+| `JACOBIN-0319-println-object` | Test printing Object instances with System.out.println. | println, Object, System.out.println, toString |
+| `JACOBIN-0322-default-locale` | Exercise java.util.Locale creation via Locale.of and default locale operations. | Locale, java.util.Locale, Locale.of, default-locale |
+| `JACOBIN-0325-super-1` | Exercise single-level superclass inheritance and method invocation via Model class. | super, superclass, inheritance, Model, extends |
+| `JACOBIN-0325-super-2` | Exercise two levels of superclass inheritance (not counting Object) via Model class. | super, superclass, inheritance, multi-level, Model, extends |
+| `JACOBIN-0329-nonfinals` | Test static non-final primitive fields (int, short, long, float, double, char, byte). | static, non-final, fields, int, short, long, float, double, char, byte |
+| `JACOBIN-0337-static-inits` | Exercise static initializers, instance initializer blocks, forward references, and anonymous classes. | static, initializer, instance-initializer, anonymous-class, forward-reference |
+| `JACOBIN-0369-simplified-0290` | Verify String.getBytes() conversion on a literal String. | String, getBytes, byte, array |
+| `JACOBIN-0386-0387-strings-again` | Exercise repeated String and byte array comparisons over a loop. | String, byte, array, loop, comparison |
+| `JACOBIN-0393-pot-pourri` | Exercise formatted output using printf/String.format with mixed String, byte, double, float, int, long, and short specifiers. | printf, format, String, byte, double, float, int, long, short |
+| `JACOBIN-0393-two-strings` | Test System.out.printf using String variables as format strings with multiple arguments. | printf, format, String, double |
+| `JACOBIN-0433-HexFormat` | Exercise java.util.HexFormat with delimiter configuration and hex formatting/parsing. | HexFormat, java.util.HexFormat, hex, delimiter, byte |
+| `JACOBIN-0434-short-value` | Test narrowing primitive casts from int to byte, char, and short and printing formatted values. | short, byte, char, int, cast, narrowing, printf |
+| `JACOBIN-0435-format-int-as-hex` | Test formatting long and int values as zero-padded hexadecimal strings via Long.toHexString. | Long.toHexString, hex, long, int, String, formatting |
+| `JACOBIN-0476-arraycopy` | Exercise System.arraycopy on integer arrays. | arraycopy, System.arraycopy, int, array |
+| `JACOBIN-0587-statics-survival` | Test survival and access of static fields across subordinate classes sub1 and sub2. | static, fields, sub1, sub2, class |
+| `JACOBIN-0760-submethod` | Test invoking a method on a nested object field initialized inside a separate MotherClass. | MotherClass, submethod, object, field, method-invocation |
+| `JACOBIN-0800-two-crashes` | Regression test exercising object instantiation and method calls on helper classes (Subbie1) that previously triggered crashes. | Subbie1, crash, regression, instantiation, method |
+| `JACOBIN-0900-nosync-run` | Exercise running multiple MyThread instances concurrently without synchronization. | Thread, concurrency, multithreading, unsynchronized, MyThread |
+| `JACOBIN-0900-sync-run` | Exercise running multiple MyThread instances concurrently with synchronization. | Thread, concurrency, multithreading, synchronized, MyThread |
 | `jar-execute-1` | Test executing a JAR archive importing and instantiating a subordinate Calculator class. | jar, Calculator, BufferedReader, InputStreamReader, execution |
 | `jar-execute-2` | Test executing a JAR archive using a packaged Calculator class (middle.calculator.Calculator). | jar, package, Calculator, execution |
 | `jar-execute-3` | Test executing with classes (Calculator1, Calculator2) loaded from multiple separate JAR files. | jar, classpath, package, Calculator1, Calculator2, execution |

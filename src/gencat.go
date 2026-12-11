@@ -7,7 +7,6 @@ import (
 	"os"
 	"path/filepath"
 	"slices"
-	"sort"
 	"strings"
 )
 
@@ -40,10 +39,6 @@ func gencat() {
 		fatalErr(err, "gencat: collectEntries(%s) failed", testsDir)
 	}
 
-	sort.Slice(entries, func(i, j int) bool {
-		return entries[i].Name < entries[j].Name
-	})
-
 	mdByteSlice := renderMarkdown(entries)
 	if err := os.WriteFile(outFilePath, mdByteSlice, 0o644); err != nil {
 		fatalErr(err, "gencat: failed to write %s", outFilePath)
@@ -55,17 +50,20 @@ func gencat() {
 // sortDirEntries - Case-insensitive sort of directory entries.
 func sortDirEntries(entry *[]os.DirEntry) {
 	slices.SortFunc(*entry, func(a, b os.DirEntry) int {
-		return strings.Compare(strings.ToLower(a.Name()), strings.ToLower(b.Name()))
+		if cmp := strings.Compare(strings.ToLower(a.Name()), strings.ToLower(b.Name())); cmp != 0 {
+			return cmp
+		}
+		return strings.Compare(a.Name(), b.Name())
 	})
 }
 
 // collectEntries - Collects catalogue entries from the tests directory.
 func collectEntries(testsDir string) ([]catalogueEntry, error) {
 	dirEntries, err := os.ReadDir(testsDir)
-	sortDirEntries(&dirEntries)
 	if err != nil {
 		return nil, fmt.Errorf("collectEntries: reading tests directory %s: %w", testsDir, err)
 	}
+	sortDirEntries(&dirEntries)
 
 	var entries []catalogueEntry
 	for _, de := range dirEntries {
@@ -160,7 +158,7 @@ func escapeCell(str string) string {
 func renderMarkdown(entries []catalogueEntry) []byte {
 	var buf bytes.Buffer
 	fmt.Fprintf(&buf, "# Jacotest Test Case Catalogue\n\n")
-	fmt.Fprintf(&buf, "This file is a catalogue of Jacotest cases (%d total). Entries appear in UTF-8 order.\n\n", len(entries))
+	fmt.Fprintf(&buf, "This file is a catalogue of Jacotest cases (%d total). Entries appear in case-insensitive order.\n\n", len(entries))
 	buf.WriteString("| Name | Description | Keywords |\n")
 	buf.WriteString("| :--- | :--- | :--- |\n")
 	for _, entry := range entries {
