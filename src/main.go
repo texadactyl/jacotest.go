@@ -32,6 +32,7 @@ func showHelp() {
 	fmt.Printf("\t     Other JVM names recognized:\n")
 	fmt.Printf("\t     * hotspot, openjdk : Hotspot JVM (aka Open JDK JVM)\n")
 	fmt.Printf("\t     Note that specifying -j implies parameters -x and -r 1.\n")
+	fmt.Printf("\t-k : Generate the test case catalogue, TEST_CASE_CATALOGUE.md.\n")
 	fmt.Printf("\t-M : Generate a run report suitable for viewing on github (normally, not produced).\n")
 	fmt.Printf("\t-N : Report all database history records whose test case name is obsolete (orphans).\n")
 	fmt.Printf("\t-n old new : Rename test case name from old to new.\n")
@@ -120,6 +121,7 @@ func main() {
 	flagDeleteObsolete := false   // -s option
 	flagExecute := false          // -x option
 	flagFailedPassed := false     // -r 2 option
+	flagGenCat := false           // -k option
 	flagMdReport := false         // -M option
 	flagOne := false              // -1 TC option
 	flagOnlyBenchmark := false    // -b option
@@ -205,6 +207,9 @@ func main() {
 				logError("Unrecognizable JVM name: %s", jvmName)
 				showHelp()
 			}
+
+		case "-k":
+			flagGenCat = true
 
 		case "-M":
 			flagMdReport = true
@@ -680,6 +685,10 @@ func main() {
 		}
 		// Plot.
 		plodder(tcName, output)
+	}
+
+	if flagGenCat {
+		gencat()
 	}
 
 	// Close database.

@@ -6,7 +6,7 @@ This file is a version history of Jacotest amendments.  Entries appear in versio
 |<img width=90/>|<img width=60/>|<img width=600/>|
 | 2026-12-11 #2 | 6.4.4 | All main.java were updated with a Jacotest-Catalogue comment block. |
 | | | TEST_CASE_CATALOGUE.md was regenerated. |
-| | | Integration of the TEST_CASE_CATALOGUE.md regeneration process in Jacotest is pending. |
+| | | Jacotest -k: Integration of the TEST_CASE_CATALOGUE.md regeneration. |
 | 2026-12-11 | 6.4.3 | Test case opstack-stress --> stress-opstack. |
 | | | Test case stress-int --> stress-int-arith. |
 | | | New test case: stress-int-iadd. | 
