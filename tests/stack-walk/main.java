@@ -49,10 +49,10 @@ public class main {
                 methName, steArray[ii].getModuleName() );
             switch (methName) {
                 case "dispStack":
-                    errorCount += Checkers.checker("dispStack line", 36, steArray[ii].getLineNumber());
+                    errorCount += Checkers.checker("dispStack line", 42, steArray[ii].getLineNumber());
                     break;
                 case "level3":
-                    errorCount += Checkers.checker("Level3 line", 29, steArray[ii].getLineNumber());
+                    errorCount += Checkers.checker("Level3 line", 35, steArray[ii].getLineNumber());
                     break;
             }
         }
