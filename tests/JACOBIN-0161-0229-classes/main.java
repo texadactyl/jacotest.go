@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0161-0229-classes
+desc: Exercise subclassing a class from a separate source file (Insider extends Outsider) and accessing inherited fields and methods.
+keywords: class, extends, subclass, inheritance, static-class, Outsider, Insider
+*/
+
 public class main {
 
     static class Insider extends Outsider {

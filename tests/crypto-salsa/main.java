@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-salsa
+desc: Exercise the Salsa20 stream cipher using 20 rounds and java.security.SecureRandom.
+keywords: Salsa20, stream-cipher, SecureRandom, crypto
+*/
+
 import java.security.SecureRandom;
 
 public class main {

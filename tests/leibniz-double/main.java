@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: leibniz-double
+desc: Approximate pi using the Leibniz series with primitive double arithmetic over 10 million iterations.
+keywords: Leibniz, pi, double, loop, var, series, math
+*/
+
 public class main {
     public static void main(String[] args) {
     

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-dh-1
+desc: Test Diffie-Hellman key pair generation and key agreement using javax.crypto.KeyAgreement and KeyPairGenerator.
+keywords: DiffieHellman, KeyAgreement, KeyPairGenerator, KeyPair, BigInteger, crypto
+*/
+
 import java.math.BigInteger;
 import java.security.KeyPair;
 import java.security.KeyPairGenerator;

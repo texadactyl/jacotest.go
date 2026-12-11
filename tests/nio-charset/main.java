@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: nio-charset
+desc: Exercise java.nio.charset.Charset, CharsetDecoder, ByteBuffer, and CharBuffer encoding/decoding.
+keywords: Charset, CharsetDecoder, ByteBuffer, CharBuffer, java.nio, encoding
+*/
+
 import java.nio.ByteBuffer;  
 import java.nio.CharBuffer;  
 import java.nio.charset.Charset;

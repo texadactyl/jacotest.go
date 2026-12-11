@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: hash-simply
+desc: Exercise simple java.util.HashMap operations with Integer keys and String values.
+keywords: HashMap, java.util.HashMap, Integer, String, map
+*/
+
 import java.util.HashMap;
 
 public class main {

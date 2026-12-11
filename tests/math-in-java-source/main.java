@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: math-in-java-source
+desc: Exercise pure-Java math functions implemented in subordinate MathLite class.
+keywords: MathLite, math, double, floating-point
+*/
+
 public class main {
 
 	static MathLite ml = new MathLite();

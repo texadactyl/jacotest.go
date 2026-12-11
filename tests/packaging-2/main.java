@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: packaging-2
+desc: Test importing and using a class from a nested package (middle.pkgcalc.Calculator).
+keywords: package, import, middle.pkgcalc, Calculator
+*/
+
 import middle.pkgcalc.Calculator;
 
 public class main {

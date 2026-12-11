@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: security-provider-1
+desc: Exercise java.security Provider registration and service queries.
+keywords: Provider, Security, java.security, service, crypto
+*/
+
 import java.util.*;
 
 public class main {

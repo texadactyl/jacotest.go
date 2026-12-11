@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0279-simple-switch
+desc: Exercise a simple switch statement with an integer selector inside a for loop.
+keywords: switch, case, int, loop, control-flow
+*/
+
 class main {
 
     public static void main(String[] args) {

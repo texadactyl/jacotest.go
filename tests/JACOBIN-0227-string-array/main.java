@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0227-string-array
+desc: Test setting, getting, and checking lengths of String and int arrays.
+keywords: array, String, int, length
+*/
+
 public class main {
 
     public static void main(String args[]) {

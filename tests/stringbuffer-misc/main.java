@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuffer-misc
+desc: Test miscellaneous StringBuffer methods including char array operations, reverse, and substring.
+keywords: StringBuffer, char, array, String
+*/
+
 
 public class main {
 

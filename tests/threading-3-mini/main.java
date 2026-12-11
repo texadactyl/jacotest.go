@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: threading-3-mini
+desc: Reduced version of threading-3 exercising ThreadGroup and Worker threads with a shared lock.
+keywords: Thread, ThreadGroup, Worker, synchronized, lock, multithreading
+*/
+
 public class main {
 
     static int thCounter = 0;

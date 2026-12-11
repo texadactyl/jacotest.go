@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: HELPERS
+desc: Unit tests for the Jacotest HELPERS classes (Primes, Checkers, jj, jjSubProcessObject) including subprocess and exit paths.
+keywords: HELPERS, Primes, Checkers, jj, jjSubProcessObject, subprocess, unit-test
+*/
+
 import java.io.BufferedReader;
 import java.io.ByteArrayOutputStream;
 import java.io.File;

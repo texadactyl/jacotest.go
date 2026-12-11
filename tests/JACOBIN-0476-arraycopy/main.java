@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0476-arraycopy
+desc: Exercise System.arraycopy on integer arrays.
+keywords: arraycopy, System.arraycopy, int, array
+*/
+
 public class main {
     public static void main(String[] args) {
     

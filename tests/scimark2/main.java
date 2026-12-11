@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: scimark2
+desc: Run the SciMark2 numerical benchmark suite covering FFT, Monte Carlo, sparse matrix, Jacobi SOR, and dense LU factorization.
+keywords: scimark2, benchmark, FFT, MonteCarlo, Jacobi, LU, matrix, double
+*/
+
 /**
  * SciMark2: A Java numerical benchmark measuring performance
  * of computational kernels for FFTs, Monte Carlo simulation,

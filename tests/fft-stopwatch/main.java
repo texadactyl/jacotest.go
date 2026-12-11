@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: fft-stopwatch
+desc: Exercise SciMark2 FFT kernel with FFT, Random, and Stopwatch helper classes.
+keywords: fft, Stopwatch, Random, scimark2, double, math
+*/
+
 // hacked from scimark2, kernal.java
 
 public class main {

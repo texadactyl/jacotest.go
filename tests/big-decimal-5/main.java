@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: big-decimal-5
+desc: Compute digits of pi via the Chudnovsky algorithm using BigDecimal, BigInteger, MathContext, and RoundingMode.
+keywords: BigDecimal, BigInteger, MathContext, RoundingMode, Chudnovsky, pi
+*/
+
 // Reference: https://en.wikipedia.org/wiki/Chudnovsky_algorithm
 
 import java.math.BigDecimal;

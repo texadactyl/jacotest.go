@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0434-short-value
+desc: Test narrowing primitive casts from int to byte, char, and short and printing formatted values.
+keywords: short, byte, char, int, cast, narrowing, printf
+*/
+
 public class main {
 
     public static void main(String[] args) throws Exception {

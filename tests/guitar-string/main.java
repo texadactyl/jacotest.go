@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: guitar-string
+desc: Simulate a flexible, slightly damped guitar string using N. Giordano physics model and GuitarString class.
+keywords: guitar-string, physics, simulation, GuitarString, double, array
+*/
+
 /**
     Simulates a perfectly flexible, slightly damped guitar string.
 

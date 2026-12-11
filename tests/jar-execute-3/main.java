@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: jar-execute-3
+desc: Test executing with classes (Calculator1, Calculator2) loaded from multiple separate JAR files.
+keywords: jar, classpath, package, Calculator1, Calculator2, execution
+*/
+
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.io.IOException;

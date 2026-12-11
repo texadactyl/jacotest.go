@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stress-opstack
+desc: Stress-test JVM operand stack manipulation with static/instance long fields and method calls.
+keywords: stress-test, opstack, operand-stack, long, fields, loop
+*/
+
 public class main {
 
 	static int MAXLOOPS = 2000;

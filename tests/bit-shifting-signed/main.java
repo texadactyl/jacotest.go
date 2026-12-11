@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: bit-shifting-signed
+desc: Test signed left (<<) and signed right (>>) bit-shifting operators on integers.
+keywords: bit-shift, signed, shift, bitwise, int
+*/
+
 public class main {
 
     private static int exec(int arg, int nshift, int expected, boolean shiftRight) {

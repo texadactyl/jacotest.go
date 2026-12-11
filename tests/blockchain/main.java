@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: blockchain
+desc: Simulate a simple blockchain with proof-of-work hashing using Block, Helpers, SHA256lite, and Random.
+keywords: blockchain, Block, SHA256lite, hash, Random
+*/
+
 // Hacked from https://www.geeksforgeeks.org/implementation-of-blockchain-in-java/
 
 import java.util.Random;

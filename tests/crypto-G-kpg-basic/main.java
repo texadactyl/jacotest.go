@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-kpg-basic
+desc: Test KeyPairGenerator across RSA, EC, DSA, Ed25519, Ed448, X25519, and X448 algorithms and key sizes.
+keywords: KeyPairGenerator, RSA, EC, DSA, Ed25519, Ed448, X25519, X448, crypto
+*/
+
 import java.security.*;
 import java.security.interfaces.*;
 

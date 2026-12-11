@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0386-0387-strings-again
+desc: Exercise repeated String and byte array comparisons over a loop.
+keywords: String, byte, array, loop, comparison
+*/
+
 public class main {
 
 	final static int NLOOPS = 1000;

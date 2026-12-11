@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: two-pass
+desc: Exercise a two-pass assembler implementation via subordinate TwoPassAssembler class.
+keywords: assembler, TwoPassAssembler, two-pass, parsing
+*/
+
 // hacked from https://www.pracspedia.com/SPCC/2passjava.html
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0290-string-length
+desc: Test String length calculation and printing integer and String results.
+keywords: String, length, println
+*/
+
 public class main {
 
     public static void rptInt(String label, int value) {

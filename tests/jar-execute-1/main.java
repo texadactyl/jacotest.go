@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: jar-execute-1
+desc: Test executing a JAR archive importing and instantiating a subordinate Calculator class.
+keywords: jar, Calculator, BufferedReader, InputStreamReader, execution
+*/
+
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.io.IOException;

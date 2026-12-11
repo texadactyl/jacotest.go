@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-peek
+desc: Inspect generated Diffie-Hellman/cryptographic keys and parameters using KeyPairGenerator and BigInteger.
+keywords: KeyPairGenerator, KeyPair, Key, BigInteger, DiffieHellman, crypto
+*/
+
 import java.math.BigInteger;
 import java.security.Key;
 import java.security.KeyPair;

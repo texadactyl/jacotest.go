@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: security-provider-2
+desc: Exercise additional java.security Provider lookups and metadata checks.
+keywords: Provider, Security, java.security, crypto
+*/
+
 public class main {
 
     static int errorCount = 0;

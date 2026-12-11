@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0217-multidim-2d
+desc: Test creation and element access of 2D multidimensional arrays of type int, float, and double.
+keywords: array, multidimensional, 2D, int, float, double
+*/
+
 
 public class main {
 

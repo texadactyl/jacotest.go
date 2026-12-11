@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: satellite-gps
+desc: Compute relativistic clock time differences between an orbiting GPS satellite and an Earth ground receiver.
+keywords: GPS, satellite, relativity, physics, double, math
+*/
+
 /*
     Given a satellite orbital radius and a ground receiver on Earth (latitude/longitude), 
     compute the relativistic clock difference (elapsed time) between the satellite clock and an Earth-surface clock.

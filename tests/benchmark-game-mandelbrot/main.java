@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: benchmark-game-mandelbrot
+desc: Computer Language Benchmarks Game mandelbrot benchmark computing the Mandelbrot set in parallel with AtomicInteger and CRC32 verification.
+keywords: benchmark, mandelbrot, AtomicInteger, CRC32, concurrency, double
+*/
+
 /* The Computer Language Benchmarks Game
  * https://salsa.debian.org/benchmarksgame-team/benchmarksgame/
  * 

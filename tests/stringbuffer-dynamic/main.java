@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuffer-dynamic
+desc: Test StringBuffer dynamic capacity growth, ensureCapacity, and length behavior.
+keywords: StringBuffer, capacity, dynamic, length, String
+*/
+
 
 public class main {
 

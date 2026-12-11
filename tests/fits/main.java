@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: fits
+desc: Parse FITS (Flexible Image Transport System) astronomy file headers using FileInputStream.
+keywords: FITS, FileInputStream, IOException, binary-file, header, io
+*/
+
 import java.io.FileInputStream;
 import java.io.IOException;
 

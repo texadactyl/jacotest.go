@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: ex-finally-2
+desc: Exercise try-catch-finally execution flow over repeated timed iterations.
+keywords: finally, try-catch-finally, exception
+*/
+
 public final class main {
 	/**
 	 * Return system time (in seconds)

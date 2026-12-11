@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: function-parameters
+desc: Test passing a functional interface (Operation) as a method parameter and executing it.
+keywords: functional-interface, callback, parameter, Operation, interface
+*/
+
 public class main {
 
     // Method that accepts a function as a parameter

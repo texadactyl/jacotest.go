@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0231-stats
+desc: Test basic statistical functions and a square root algorithm using helper classes in separate source files.
+keywords: stats, statistics, sqrt, Helpers, Library, array
+*/
+
 public class main {
 
     // TODO: needs qualitative tests

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: java-21-enhancements
+desc: Exercise Java 21 LTS features including Record Patterns (JEP 440), pattern matching, sequenced collections, and KEM/crypto APIs.
+keywords: java21, record-patterns, JEP-440, KeyPairGenerator, pattern-matching
+*/
+
 // Jacotest case exercising the headline Java 21 features described at:
 // https://www.baeldung.com/java-lts-21-new-features
 //

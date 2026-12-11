@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: function-synchronized-basic
+desc: Multithreaded synchronized method stress test (non-static synchronized methods) with 64 threads.
+keywords: synchronized, multithreading, Thread, concurrency, stress-test
+*/
+
 /*
 Synchronized Stress Test
 (no synchronized static methods)

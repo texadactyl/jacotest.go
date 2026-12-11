@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: random-1
+desc: Exercise java.util.Random seeded pseudorandom generation (nextInt, nextBytes, etc.).
+keywords: Random, java.util.Random, seed, PRNG
+*/
+
 import java.util.Random;
 
 public class main {

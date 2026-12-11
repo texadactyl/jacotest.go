@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringer-5
+desc: Exercise String manipulation and member functions (Part 5).
+keywords: String, manipulation, methods
+*/
+
 public class main {
 
     public static void main(String[] args) throws Exception {

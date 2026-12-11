@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0435-format-int-as-hex
+desc: Test formatting long and int values as zero-padded hexadecimal strings via Long.toHexString.
+keywords: Long.toHexString, hex, long, int, String, formatting
+*/
+
 import java.lang.Long;
 
 public class main {

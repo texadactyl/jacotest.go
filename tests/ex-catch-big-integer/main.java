@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: ex-catch-big-integer
+desc: Test catching ArithmeticException when dividing a BigInteger by zero.
+keywords: BigInteger, ArithmeticException, divide, exception, try-catch
+*/
+
 import java.math.BigInteger;
 import java.lang.AssertionError;
 public class main {

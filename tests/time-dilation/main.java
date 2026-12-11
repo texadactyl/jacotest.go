@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: time-dilation
+desc: Compute relativistic time dilation across a table of velocities using BigDecimal, MathContext, and RoundingMode.
+keywords: time-dilation, relativity, BigDecimal, MathContext, RoundingMode, physics
+*/
+
 import java.math.BigDecimal;
 import java.math.MathContext;
 import java.math.RoundingMode;

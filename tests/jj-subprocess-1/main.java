@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: jj-subprocess-1
+desc: Exercise spawning and inspecting child subprocesses using jjSubProcessObject.
+keywords: jj, jjSubProcessObject, subprocess, process, java.io
+*/
+
 import java.io.*;
 
 public class main {

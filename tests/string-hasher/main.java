@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: string-hasher
+desc: Verify String.hashCode() consistency across string representations of long values.
+keywords: String, hashCode, String.valueOf, long
+*/
+
 public class main {
 
     static int errorCount = 0;

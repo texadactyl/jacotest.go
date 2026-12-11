@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-elliptic-1
+desc: Test Elliptic Curve (EC) key pair generation (secp521r1), ECDH key agreement, and ECDSA signing/verification.
+keywords: EC, ECDH, secp521r1, KeyPairGenerator, Signature, ECGenParameterSpec, crypto
+*/
+
 import java.security.KeyPair;
 import java.security.KeyPairGenerator;
 import java.security.Signature;

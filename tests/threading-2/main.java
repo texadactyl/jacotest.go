@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: threading-2
+desc: Test Thread.clone() throwing CloneNotSupportedException and Thread subclass behavior.
+keywords: Thread, clone, CloneNotSupportedException, exception, multithreading
+*/
+
 public class main {
 
     static class MyThread extends Thread {

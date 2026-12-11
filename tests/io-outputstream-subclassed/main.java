@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: io-outputstream-subclassed
+desc: Test subclassing java.io.OutputStream and writing through a wrapped FileOutputStream.
+keywords: OutputStream, FileOutputStream, FileInputStream, subclass, java.io, io
+*/
+
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;

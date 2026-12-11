@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: io-filewriter
+desc: Exercise writing and reading character data using FileWriter, FileInputStream, and InputStreamReader.
+keywords: FileWriter, InputStreamReader, FileInputStream, File, java.io, io
+*/
+
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.InputStreamReader;

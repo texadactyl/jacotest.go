@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: base64-url
+desc: Test URL-safe Base64 encoding and decoding using java.util.Base64.
+keywords: Base64, URL, encoding, decoding, java.util.Base64
+*/
+
 import java.util.Base64;
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: file-path-posix-only
+desc: Exercise POSIX-specific java.nio.file.Path and Paths behavior (skipped on Windows).
+keywords: Path, Paths, java.nio.file, posix, filesystem, io
+*/
+
 import java.nio.file.Path;
 import java.nio.file.Paths;
 

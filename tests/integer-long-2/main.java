@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: integer-long-2
+desc: Test java.lang.Long utility methods across a set of long boundary and sample values.
+keywords: Long, long, java.lang.Long, conversion
+*/
+
 public class main {
 
     public static void main(String[] args) {

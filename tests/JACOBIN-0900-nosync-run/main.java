@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0900-nosync-run
+desc: Exercise running multiple MyThread instances concurrently without synchronization.
+keywords: Thread, concurrency, multithreading, unsynchronized, MyThread
+*/
+
 public class main {
     private final static int threadCount = 20;
     private final static MyThread[] threads = new MyThread[threadCount];

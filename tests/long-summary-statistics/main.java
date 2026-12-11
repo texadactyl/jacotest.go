@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: long-summary-statistics
+desc: Exercise java.util.LongSummaryStatistics accept, count, sum, min, max, average, and combine operations.
+keywords: LongSummaryStatistics, java.util.LongSummaryStatistics, statistics, long
+*/
+
 import java.util.LongSummaryStatistics;
 
 public class main {

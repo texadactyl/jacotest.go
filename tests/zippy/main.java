@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: zippy
+desc: Read and print all entries from a ZIP archive using FileInputStream and java.util.zip.ZipInputStream.
+keywords: ZipInputStream, ZipEntry, FileInputStream, Path, zip, io
+*/
+
 // Hacked from https://www.geeksforgeeks.org/java-program-to-read-and-print-all-files-from-a-zip-file/
 
 // Importing input output classes

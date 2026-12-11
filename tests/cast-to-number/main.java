@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: cast-to-number
+desc: Test casting boxed numeric types (Byte, Double, Float, Integer, etc.) to java.lang.Number.
+keywords: Number, cast, boxing, byte, double, float, int
+*/
+
 public class main {
 
     static int errorCount = 0;

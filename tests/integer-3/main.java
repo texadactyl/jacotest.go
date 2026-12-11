@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: integer-3
+desc: Exercise java.lang.Integer boxing, valueOf, and instance methods.
+keywords: Integer, Integer.valueOf, boxing, int, java.lang.Integer
+*/
+
 public class main {
 
 	public static void main(String args[]) {

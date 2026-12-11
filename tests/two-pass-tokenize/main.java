@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: two-pass-tokenize
+desc: Exercise operand tokenization using LinkedList and StringTokenizer extracted from two-pass assembler.
+keywords: StringTokenizer, LinkedList, tokenize, assembler
+*/
+
 import java.util.LinkedList;
 import java.util.StringTokenizer;
 

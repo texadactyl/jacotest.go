@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-solitairgraphy
+desc: Exercise Bruce Schneier Solitaire (Pontifex) deck-of-cards cipher.
+keywords: SolitaireCipher, Deck, cipher, cards, crypto
+*/
+
 // Documentation: https://www.schneier.com/academic/solitaire/
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-mobile-snow-v
+desc: Exercise the SNOW-V high-speed stream cipher algorithm in pure Java.
+keywords: SNOW-V, stream-cipher, cipher, Arrays, crypto
+*/
+
 /* Snow-V Cryptography & Security -- thanks to ChatGPT.com
 
 The SNOW-V algorithm is a cryptographic stream cipher, part of the SNOW family of ciphers, used primarily for high-speed encryption and decryption in communication systems. 

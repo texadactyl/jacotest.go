@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: harshad-niven
+desc: Compute and verify Harshad (Niven) numbers divisible by the sum of their digits.
+keywords: harshad, niven, digits, math, int, modulo
+*/
+
 /*
     Harshad numbers (also called Niven numbers)
 

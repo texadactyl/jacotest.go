@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-sha3
+desc: Exercise and benchmark pure-Java SHA-3 (Keccak/FIPS202) cryptographic hashing.
+keywords: SHA-3, Keccak, FIPS202, hash, sponge, benchmark, crypto
+*/
+
 // SHA-3 calculator: https://emn178.github.io/online-tools/sha3_512.html
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0319-println-object
+desc: Test printing Object instances with System.out.println.
+keywords: println, Object, System.out.println, toString
+*/
+
 public class main {
 
     // TODO: needs qualitative tests

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: enum-outside
+desc: Exercise an enum (Color) declared outside any class.
+keywords: enum, Color, top-level-enum
+*/
+
 // A simple enum example where enum is declared
 // outside any class (Note enum keyword instead of
 // class keyword)

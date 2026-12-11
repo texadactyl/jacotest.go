@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuffer-append
+desc: Test StringBuffer.append operations across multiple argument types.
+keywords: StringBuffer, append, String
+*/
+
 
 public class main {
 

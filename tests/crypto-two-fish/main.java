@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-two-fish
+desc: Exercise the Twofish 16-byte ECB-mode block cipher implementation.
+keywords: Twofish, block-cipher, ECB, InvalidKeyException, crypto
+*/
+
 // See https://www.schneier.com/academic/twofish/
 // Do not make the data block any size but 16!
 // Why? That's the way ECB-mode Two-fish rolls.  Read!

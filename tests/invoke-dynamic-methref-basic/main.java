@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: invoke-dynamic-methref-basic
+desc: Exercise INVOKEDYNAMIC method references using custom functional interfaces.
+keywords: invokedynamic, method-reference, FunctionalInterface, bytecode
+*/
+
 /* ================================================================
    Method Reference Exerciser (invokedynamic)
    Uses only custom functional interfaces — no java.util classes.

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: ex-catch-plus-jj
+desc: Test catching NumberFormatException from a called function combined with jj helper utilities.
+keywords: Integer.parseInt, NumberFormatException, jj, exception, try-catch
+*/
+
 public class main {
     private static void fn() {
         int ii = Integer.parseInt("rubbish");

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: process-handle
+desc: Exercise java.lang.ProcessHandle.current() and ProcessHandle.Info process metadata inspection.
+keywords: ProcessHandle, ProcessHandle.Info, process, system
+*/
+
 public class main {
 
     public static void main(String args[]) {

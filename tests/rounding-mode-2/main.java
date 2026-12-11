@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: rounding-mode-2
+desc: Test java.math.BigDecimal division and rounding across multiple dividend/divisor/scale trials.
+keywords: RoundingMode, BigDecimal, rounding, scale, division
+*/
+
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 

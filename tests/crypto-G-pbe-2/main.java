@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-pbe-2
+desc: Exercise PBECipher and PBKDF2 password-based encryption variants using javax.crypto and java.security.
+keywords: PBE, PBKDF2, Cipher, javax.crypto, java.security, crypto
+*/
+
 import javax.crypto.*;
 import javax.crypto.spec.*;
 import java.security.*;

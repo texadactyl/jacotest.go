@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: invoke-dynamic-methref-diversity-2
+desc: Exercise extreme diversity of INVOKEDYNAMIC method reference shapes including loops and arrays.
+keywords: invokedynamic, method-reference, bootstrap, array, loop, bytecode
+*/
+
 /* ===========================================================
    Extreme Method Reference Diversity
    - Triggers many distinct invokedynamic shapes

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: walker
+desc: Walk a filesystem directory tree using java.nio.file.Files, Path, Paths, and subordinate SFV FileVisitor.
+keywords: Files, Path, Paths, FileVisitor, SFV, java.nio.file, directory-walk
+*/
+
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;

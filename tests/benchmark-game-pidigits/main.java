@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: benchmark-game-pidigits
+desc: Computer Language Benchmarks Game pidigits benchmark computing digits of pi using java.math.BigInteger.
+keywords: benchmark, pidigits, pi, BigInteger, java.math.BigInteger
+*/
+
 /* The Computer Language Benchmarks Game
    https://salsa.debian.org/benchmarksgame-team/benchmarksgame/
  

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0900-sync-run
+desc: Exercise running multiple MyThread instances concurrently with synchronization.
+keywords: Thread, concurrency, multithreading, synchronized, MyThread
+*/
+
 public class main {
     private final static int threadCount = 20;
     private final static MyThread[] threads = new MyThread[threadCount];

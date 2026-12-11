@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: big-decimal-6
+desc: Exercise high-precision java.math.BigDecimal arithmetic and rounding on large decimal numbers.
+keywords: BigDecimal, BigInteger, RoundingMode, precision, arithmetic
+*/
+
 import java.math.BigDecimal;
 import java.math.BigInteger;
 import java.math.RoundingMode;

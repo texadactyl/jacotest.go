@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: string-formatter-basic
+desc: Test String.format / Formatter with primitive types (boolean, double, int, etc.).
+keywords: String.format, Formatter, formatting, boolean, double, String
+*/
+
 public class main {
 
     public static void main(String[] args) {

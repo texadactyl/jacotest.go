@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: function-monitor-mix-1
+desc: Test synchronization and invocation bytecodes (invokestatic, invokeinterface, invokespecial, invokevirtual, monitorenter, monitorexit, wait, notify, notifyAll).
+keywords: synchronized, monitor, monitorenter, monitorexit, wait, notify, notifyAll, invokeinterface, invokespecial, invokevirtual, invokestatic
+*/
+
 /*
  * Comprehensive Synchronization and Invocation Test
  * Tests: invokestatic, invokeinterface, invokespecial, invokevirtual,

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: nth-root
+desc: Compute the nth root of integers iteratively within a floating-point error tolerance.
+keywords: nth-root, root, double, math, iteration
+*/
+
 class main {
 
     // Smaller errorTolerance denotes more accuracy

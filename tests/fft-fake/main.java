@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: fft-fake
+desc: Exercise timed loop execution modeled after SciMark2 FFT kernel using Stopwatch.
+keywords: fft, Stopwatch, scimark2, timing, loop
+*/
+
 // hacked from scimark2, kernal.java
 
 public class main {

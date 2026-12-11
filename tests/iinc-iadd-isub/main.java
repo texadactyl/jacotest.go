@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: iinc-iadd-isub
+desc: Test integer increment (IINC), addition (IADD), subtraction (ISUB), and overflow wrap-around behavior.
+keywords: iinc, iadd, isub, int, overflow, Integer.MAX_VALUE, bytecode
+*/
+
 public class main {
 
     public static void main(String args[]) {

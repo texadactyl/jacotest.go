@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: system-get-properties
+desc: Test System.getProperties() and java.util.Properties retrieval of JVM system properties.
+keywords: System.getProperties, Properties, java.util.Properties, system-property
+*/
+
 import java.util.Properties;
 
 public class main {

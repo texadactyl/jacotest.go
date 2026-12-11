@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: iface-with-default-func
+desc: Exercise an interface with default methods implemented by BronzeClass and verified via assertions.
+keywords: interface, default-method, assert, var, BronzeClass
+*/
+
 public class main {
 
     public static void main(String[] args) {

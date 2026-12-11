@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: file-path-windows-only
+desc: Exercise Windows-specific java.nio.file.Path and Paths behavior (skipped on non-Windows).
+keywords: Path, Paths, java.nio.file, windows, filesystem, io
+*/
+
 import java.nio.file.Path;
 import java.nio.file.Paths;
 

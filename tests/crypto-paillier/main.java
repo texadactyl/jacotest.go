@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-paillier
+desc: Exercise the Paillier probabilistic asymmetric homomorphic cryptosystem using BigInteger.
+keywords: Paillier, homomorphic, BigInteger, public-key, crypto
+*/
+
 /*
 The Paillier cryptosystem, invented by and named after Pascal Paillier in 1999, is a probabilistic asymmetric algorithm for public key cryptography.
 

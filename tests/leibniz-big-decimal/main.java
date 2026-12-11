@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: leibniz-big-decimal
+desc: Approximate pi using the Leibniz series with java.math.BigDecimal and RoundingMode.
+keywords: Leibniz, pi, BigDecimal, RoundingMode, series, math
+*/
+
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 

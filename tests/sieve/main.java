@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: sieve
+desc: Compute prime numbers using the Sieve of Eratosthenes algorithm with ArrayList.
+keywords: sieve, prime, Eratosthenes, ArrayList, math
+*/
+
 // hacked from https://introcs.cs.princeton.edu/java/14array/PrimeSieve.java.html
 /*
  *         upperBound         #Primes

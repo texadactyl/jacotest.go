@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: string-formatter-biggies
+desc: Test String.format / Formatter with BigDecimal and BigInteger values.
+keywords: String.format, Formatter, BigDecimal, BigInteger, formatting
+*/
+
 import java.math.BigDecimal;
 import java.math.BigInteger;
 

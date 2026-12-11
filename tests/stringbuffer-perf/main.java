@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuffer-perf
+desc: Benchmark StringBuffer vs StringBuilder performance over repeated string manipulation loops.
+keywords: StringBuffer, StringBuilder, performance, benchmark, loop
+*/
+
 
 public class main {
 

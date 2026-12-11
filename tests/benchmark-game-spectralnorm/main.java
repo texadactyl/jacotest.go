@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: benchmark-game-spectralnorm
+desc: Computer Language Benchmarks Game spectral-norm benchmark computing matrix eigenvalue approximations with double arrays.
+keywords: benchmark, spectralnorm, matrix, double, array, math
+*/
+
 /* The Computer Language Benchmarks Game
    https://salsa.debian.org/benchmarksgame-team/benchmarksgame/
 

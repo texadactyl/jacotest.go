@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: invoke-dynamic-concats
+desc: Exercise a variety of INVOKEDYNAMIC String concatenation patterns and types.
+keywords: invokedynamic, String, concat, StringConcatFactory, bytecode
+*/
+
 public class main {
 
     public static void main(String[] args) {

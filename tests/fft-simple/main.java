@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: fft-simple
+desc: Exercise Fast Fourier Transform (FFT) computations modeled after SciMark2 with Random data.
+keywords: fft, scimark2, Random, Thread, double, math
+*/
+
 // Hacked from scimark2, FFT.java
 
 import java.lang.Thread;

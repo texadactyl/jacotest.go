@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: threading-runnable-mini
+desc: Reduced extract of threading-runnable exercising CounterTask implementing Runnable.
+keywords: Thread, Runnable, implements, multithreading
+*/
+
 // Extract from threading-runnable
 
 public class main {

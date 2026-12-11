@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: natives-float
+desc: Exercise Float native bit-conversion methods (floatToIntBits, floatToRawIntBits, intBitsToFloat).
+keywords: Float, float, int, native, bits, floating-point
+*/
+
 public class main {
 
     public static void main(String[] args) {

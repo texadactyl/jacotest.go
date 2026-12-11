@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: arrays-copyof
+desc: Test Arrays.copyOf functionality via a wrapper IntArray class.
+keywords: Arrays.copyOf, array, IntArray, copy
+*/
+
 public class main {
 
     // TODO: add qualitative tests.

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: benchmark-game-regex-redux
+desc: Computer Language Benchmarks Game regex-redux benchmark performing regex matching and replacement using CompletableFuture.
+keywords: benchmark, regex-redux, regex, CompletableFuture, List, Map
+*/
+
 /*
    The Computer Language Benchmarks Game
    https://salsa.debian.org/benchmarksgame-team/benchmarksgame/

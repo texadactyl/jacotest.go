@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-digest-2
+desc: Test java.security.MessageDigest algorithms with explicit java.security.Provider selection.
+keywords: MessageDigest, Provider, MD5, SHA-256, SHA-512, crypto
+*/
+
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.security.Provider;

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: big-integer
+desc: Exercise java.math.BigInteger arithmetic, conversions, and hex formatting.
+keywords: BigInteger, java.math.BigInteger, hex, Long.toHexString, arithmetic
+*/
+
 import java.math.BigInteger;
 
 public class main {

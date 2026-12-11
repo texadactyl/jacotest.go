@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringer-valueof
+desc: Test String.valueOf overloads for primitive types, char arrays, and objects.
+keywords: String.valueOf, String, byte, char, array
+*/
+
 public class main {
 
     public static void main(String[] args) {

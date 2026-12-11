@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: beetlejuice
+desc: Exercise String operations and comparisons in a loop.
+keywords: String, loop, comparison
+*/
+
 public class main {
 	private static int NLOOPS = 1000;
 	

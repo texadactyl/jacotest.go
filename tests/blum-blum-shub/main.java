@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: blum-blum-shub
+desc: Exercise the Blum-Blum-Shub pseudorandom number generator algorithm using java.math.BigInteger.
+keywords: Blum-Blum-Shub, PRNG, random, BigInteger, java.math.BigInteger, crypto
+*/
+
 /*
 Blum-Blum-Shub (BBS) Algorithm for PseudoRandom Number Generation
 =================================================================

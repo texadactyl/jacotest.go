@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: dedupe-hacked
+desc: Find duplicate files using file sizes and CRC-32 checksums across multiple helper classes.
+keywords: dedupe, duplicate-files, CRC32, FileChecksum, FileSizer, io
+*/
+
 /*
  * Looks for duplicate files based on CRC-32 file sizes and checksums.
  * Project requires JDK 8 or later.

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: java-javap
+desc: Implement and exercise a Java-based classfile disassembler/inspector (javap) analyzing compiled class bytes.
+keywords: javap, classfile, bytecode, Files, Paths, ArrayList
+*/
+
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Paths;

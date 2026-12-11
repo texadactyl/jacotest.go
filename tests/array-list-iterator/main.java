@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: array-list-iterator
+desc: Exercise java.util.ArrayList traversal and operations using java.util.Iterator.
+keywords: ArrayList, Iterator, java.util.ArrayList, java.util.Iterator, collection
+*/
+
 // Hacked from https://www.w3schools.com/java/java_iterator.asp
 
 import java.util.ArrayList;

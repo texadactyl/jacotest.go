@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: ex-finally
+desc: Exercise try-catch-finally execution flow with NumberFormatException and Double parsing.
+keywords: finally, try-catch-finally, NumberFormatException, Double, exception
+*/
+
 import java.lang.NumberFormatException;
 
 public class main {

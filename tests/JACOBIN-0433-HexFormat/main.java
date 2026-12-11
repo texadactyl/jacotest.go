@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0433-HexFormat
+desc: Exercise java.util.HexFormat with delimiter configuration and hex formatting/parsing.
+keywords: HexFormat, java.util.HexFormat, hex, delimiter, byte
+*/
+
 import java.util.HexFormat;
 public class main {
 

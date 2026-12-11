@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: perf-base-instantiate
+desc: Benchmark repeated instantiation of java.io stream classes (ByteArrayInputStream, ByteArrayOutputStream, BufferedInputStream, BufferedOutputStream).
+keywords: performance, instantiation, ByteArrayInputStream, ByteArrayOutputStream, BufferedInputStream, BufferedOutputStream, io
+*/
+
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
 import java.io.ByteArrayInputStream;

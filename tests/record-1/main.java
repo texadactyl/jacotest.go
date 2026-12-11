@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: record-1
+desc: Exercise Java record declarations with explicit toString, equals, and hashCode overrides.
+keywords: record, java.lang.Record, toString, equals, hashCode
+*/
+
 // Jacotest case focused on java/lang/Record overrides.
 //
 // Each record explicitly declares toString(), equals() and hashCode(), so

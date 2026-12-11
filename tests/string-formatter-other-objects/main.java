@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: string-formatter-other-objects
+desc: Test String.format / Formatter with boxed wrapper objects (Boolean, Byte, Character, etc.).
+keywords: String.format, Formatter, Boolean, Byte, Character, boxing, formatting
+*/
+
 public class main {
 
     public static void main(String[] args) {

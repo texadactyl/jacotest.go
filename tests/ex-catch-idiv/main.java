@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: ex-catch-idiv
+desc: Test catching ArithmeticException from integer division by zero (IDIV) repeatedly in a loop.
+keywords: idiv, ArithmeticException, division-by-zero, exception, try-catch, int
+*/
+
 public final class main {
 
     public static void main(String[] args) {

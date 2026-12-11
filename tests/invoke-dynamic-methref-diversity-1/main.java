@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: invoke-dynamic-methref-diversity-1
+desc: Exercise diverse INVOKEDYNAMIC method reference bootstrap shapes without java.util classes.
+keywords: invokedynamic, method-reference, bootstrap, FunctionalInterface, bytecode
+*/
+
 /* =====================================================================
    Method Reference Diversity Exerciser
    Triggers many distinct invokedynamic bootstrap shapes.

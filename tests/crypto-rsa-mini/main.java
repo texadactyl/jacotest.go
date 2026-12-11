@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-rsa-mini
+desc: Exercise a minimal pure-Java RSA public/private key encryption and decryption implementation using BigInteger.
+keywords: RSA, BigInteger, public-key, encryption, decryption, crypto
+*/
+
 // Java Program to Implement the RSA Algorithm
 // Hacked from https://www.geeksforgeeks.org/java-program-to-implement-the-rsa-algorithm/
 

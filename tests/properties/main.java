@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: properties
+desc: Exercise java.util.Properties key-value storage, retrieval, defaults, and iteration.
+keywords: Properties, java.util.Properties, key-value, map
+*/
+
 import java.util.Properties;
 
 public class main {

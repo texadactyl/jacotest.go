@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: atomic-integer
+desc: Exercise java.util.concurrent.atomic.AtomicInteger operations and updates.
+keywords: AtomicInteger, atomic, concurrency, java.util.concurrent.atomic
+*/
+
 import java.util.concurrent.atomic.AtomicInteger;
 
 public class main {

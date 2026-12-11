@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: nbody-lite-nolabels
+desc: Lite version of the n-body gravitational simulation (SSbodies) without labels on output records.
+keywords: n-body, SSbodies, simulation, physics, double
+*/
+
 // A lite version of benchmark-game-n-body without labels on the print records.
 
 public class main {

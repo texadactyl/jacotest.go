@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stack-walk
+desc: Walk and verify Thread.currentThread().getStackTrace() StackTraceElement frames across 3 call levels.
+keywords: StackTraceElement, Thread, stack-trace, stack-walk
+*/
+
 import java.lang.StackTraceElement;
 import java.lang.Thread;
 

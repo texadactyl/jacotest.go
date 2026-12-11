@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: list-linked-list-hybrid
+desc: Exercise List and LinkedList holding Tuple objects parsed with StringTokenizer (reduced from two-pass).
+keywords: List, LinkedList, StringTokenizer, Tuple, collection
+*/
+
 // Boiled down from Jacotest case two-pass.
 
 import java.util.LinkedList;

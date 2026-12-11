@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: sockets
+desc: Exercise TCP client-server socket communication using ServerSocket, SocketServer, and SocketClient.
+keywords: socket, ServerSocket, SocketClient, SocketServer, TCP, network, IOException
+*/
+
 import java.net.ServerSocket;
 import java.io.IOException;
 

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-speck
+desc: Exercise the Speck lightweight block cipher with HexFormat output verification.
+keywords: Speck, block-cipher, HexFormat, crypto
+*/
+
 // https://en.wikipedia.org/wiki/Speck_(cipher)
 
 import java.util.HexFormat;

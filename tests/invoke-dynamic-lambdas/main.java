@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: invoke-dynamic-lambdas
+desc: Exercise INVOKEDYNAMIC lambda expressions including zero-capture and capturing lambdas.
+keywords: invokedynamic, lambda, FunctionalInterface, closure, bytecode
+*/
+
 public class main {
 
     public static void main(String[] args) {

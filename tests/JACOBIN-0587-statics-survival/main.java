@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0587-statics-survival
+desc: Test survival and access of static fields across subordinate classes sub1 and sub2.
+keywords: static, fields, sub1, sub2, class
+*/
+
 /*
     See sub1.java instructions for making this program fail.
     With no changes, `java` and `jacobin` get the same results:

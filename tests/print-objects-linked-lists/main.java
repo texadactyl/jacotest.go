@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: print-objects-linked-lists
+desc: Test printing LinkedList collections containing CustomObject and BigInteger elements.
+keywords: LinkedList, BigInteger, CustomObject, println, toString
+*/
+
 import java.util.LinkedList;
 import java.math.BigInteger;
 

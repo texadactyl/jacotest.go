@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-pbe-files
+desc: Encrypt a file to ciphertext and decrypt it back using PBE with streaming FileInputStream and FileOutputStream.
+keywords: PBE, FileInputStream, FileOutputStream, file, encryption, decryption, crypto
+*/
+
 /*
     Read and encrypt file A, storing ciphertext in file B.
     Then, read and decrypt file B, storing cleartext in file C.

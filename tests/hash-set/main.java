@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: hash-set
+desc: Exercise java.util.HashSet add, contains, remove, and iteration operations.
+keywords: HashSet, java.util.HashSet, set, collection
+*/
+
 // Hacked from https://www.w3schools.com/java/java_hashset.asp
 
 import java.util.HashSet;

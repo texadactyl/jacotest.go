@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: vectors
+desc: Comprehensive exercise of java.util.Vector API methods based on OpenJDK specifications.
+keywords: Vector, java.util.Vector, collection, list
+*/
+
 // Ideas lifted from from https://cr.openjdk.org/~iris/se/17/latestSpec/api/java.base/java/util/Vector.html
 
 import java.util.Vector;

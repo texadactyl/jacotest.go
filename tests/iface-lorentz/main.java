@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: iface-lorentz
+desc: Exercise interface constants and methods by computing relativistic Lorentz factor time dilation.
+keywords: interface, implements, lorentz, relativity, double, physics
+*/
+
 public class main implements IfaceLorentz {
 
     public static void main(String[] args) {

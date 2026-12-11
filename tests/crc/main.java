@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crc
+desc: Test checksum calculation with java.util.zip.Adler32, CRC32, and CRC32C.
+keywords: CRC32, CRC32C, Adler32, checksum, java.util.zip
+*/
+
 import java.util.zip.Adler32;
 import java.util.zip.CRC32;
 import java.util.zip.CRC32C; // CRC32 using an alternate polynomial called the Castagnoli polynomial

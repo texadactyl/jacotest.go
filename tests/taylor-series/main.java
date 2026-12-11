@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: taylor-series
+desc: Compute symbolic Taylor series expansions using subordinate BigRational and RationalPolynomial classes.
+keywords: taylor-series, BigRational, RationalPolynomial, polynomial, math
+*/
+
 // hacked from https://introcs.cs.princeton.edu/java/92symbolic/Taylor.java
 
 /*

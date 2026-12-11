@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: jj-field-static-2
+desc: Test accessing static final array and String fields using Jacotest jj helpers.
+keywords: jj, static, final, fields, array, String, byte, int
+*/
+
 public class main {
 
     static final byte bite = 19;

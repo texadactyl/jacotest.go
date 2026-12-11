@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: threading-16
+desc: Exercise 16 concurrent Worker threads with sleep, join/timeout, and synchronized proof array updates.
+keywords: Thread, multithreading, concurrency, synchronized, sleep
+*/
+
 public class main {
 
     static final int NTHREADS = 16;

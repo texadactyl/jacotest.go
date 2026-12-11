@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stress-int-iadd
+desc: Stress-test integer addition (IADD) over 10,000,000 iterations with exact sum verification.
+keywords: stress-test, iadd, int, arithmetic, loop, bytecode
+*/
+
 public class main {
 
 	static final int iterations = 10_000_000;

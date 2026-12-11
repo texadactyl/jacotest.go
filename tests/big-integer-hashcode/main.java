@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: big-integer-hashcode
+desc: Verify java.math.BigInteger.hashCode() consistency across a range of long values.
+keywords: BigInteger, hashCode, long, java.math.BigInteger
+*/
+
 import java.math.BigInteger;
 
 public class main {

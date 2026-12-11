@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0236-minus-signs
+desc: Test unary and binary minus signs and negative values in integer operations.
+keywords: minus, negation, negative, int, arithmetic
+*/
+
 public class main {
 
     public static void main(String[] args) throws Exception {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: lagrange-points
+desc: Compute gravitational Lagrange points for Earth and Mars with respect to the Sun using double-precision math.
+keywords: lagrange, astronomy, physics, double, math
+*/
+
 public class main {
 
     /*

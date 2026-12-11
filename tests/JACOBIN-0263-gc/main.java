@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0263-gc
+desc: Exercise byte array allocation and assignment under garbage collection pressure and check timing percentage.
+keywords: gc, garbage-collection, byte, array, allocation, performance
+*/
+
 public class main {
 
 	final static int NBYTES = 1000;

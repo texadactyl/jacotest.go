@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: function-synchronized-static
+desc: Multithreaded stress test exercising static synchronized methods with 64 threads.
+keywords: synchronized, static, multithreading, Thread, concurrency, stress-test
+*/
+
 /*
 Synchronized Stress Test
 */

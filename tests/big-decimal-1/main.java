@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: big-decimal-1
+desc: Exercise java.math.BigDecimal core methods including abs, add, byteValueExact, and compareTo.
+keywords: BigDecimal, BigInteger, java.math.BigDecimal, abs, add, compareTo
+*/
+
 import java.math.BigDecimal;
 import java.math.BigInteger;
 

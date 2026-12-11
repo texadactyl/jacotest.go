@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0322-default-locale
+desc: Exercise java.util.Locale creation via Locale.of and default locale operations.
+keywords: Locale, java.util.Locale, Locale.of, default-locale
+*/
+
 import java.util.Locale;
 public class main {
 

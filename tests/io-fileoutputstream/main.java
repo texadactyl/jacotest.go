@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: io-fileoutputstream
+desc: Exercise writing and reading files using FileOutputStream and FileInputStream.
+keywords: FileOutputStream, FileInputStream, File, java.io, io
+*/
+
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;

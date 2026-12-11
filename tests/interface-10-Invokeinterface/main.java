@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: interface-10-Invokeinterface
+desc: Test INVOKEINTERFACE bytecode dispatch on interface methods with C08 and I08.
+keywords: interface, invokeinterface, bytecode, I08, C08
+*/
+
 public class main {
     public static void main(String[] args) {
         C08 c = new C08();

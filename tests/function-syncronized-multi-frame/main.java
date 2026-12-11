@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: function-syncronized-multi-frame
+desc: Test synchronized method monitor release when exceptions unwind across multiple stack frames.
+keywords: synchronized, exception, multi-frame, stack-unwinding, invokevirtual, IOException
+*/
+
 import java.io.IOException;
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: benchmark-game-binary-trees
+desc: Computer Language Benchmarks Game binary-trees benchmark using ExecutorService and recursive tree allocation.
+keywords: benchmark, binary-trees, ExecutorService, Executors, recursion, tree, concurrency
+*/
+
 /**
  * The Computer Language Benchmarks Game
  * https://salsa.debian.org/benchmarksgame-team/benchmarksgame/

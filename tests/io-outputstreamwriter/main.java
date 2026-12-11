@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: io-outputstreamwriter
+desc: Exercise writing and reading character streams using OutputStreamWriter, FileOutputStream, and InputStreamReader.
+keywords: OutputStreamWriter, FileOutputStream, InputStreamReader, FileInputStream, java.io, io
+*/
+
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.InputStreamReader;

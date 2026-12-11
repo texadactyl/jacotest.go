@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: ex-catch-called-func-parseint
+desc: Test catching NumberFormatException thrown by Integer.parseInt inside a called helper method.
+keywords: Integer.parseInt, NumberFormatException, exception, try-catch, stack-unwinding
+*/
+
 public class main {
     private static void fn() {
         int ii = Integer.parseInt("rubbish");

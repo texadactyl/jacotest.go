@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: numbers-chars-strings
+desc: Test member functions of Character, Double, Integer, and String via subordinate Proc* classes.
+keywords: Character, Double, Integer, String, ProcCharacter, ProcDouble, ProcInteger, ProcString
+*/
+
 public class main {
 
     public static void main(String[] args) throws Exception {

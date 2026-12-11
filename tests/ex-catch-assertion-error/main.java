@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: ex-catch-assertion-error
+desc: Test throwing and catching java.lang.AssertionError triggered by a failing assert statement.
+keywords: assert, AssertionError, exception, try-catch
+*/
+
 public class main {
 	
 	public static void main(String[] args) {

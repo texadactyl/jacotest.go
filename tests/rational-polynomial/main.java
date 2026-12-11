@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: rational-polynomial
+desc: Exercise rational polynomial arithmetic using BigRational and BigInteger.
+keywords: BigRational, BigInteger, polynomial, rational, math
+*/
+
 // This wacked file was borrowed from jacotest case taylor-series.
 
 import java.math.BigInteger;

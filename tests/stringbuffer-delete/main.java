@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuffer-delete
+desc: Test StringBuffer.delete and deleteCharAt operations.
+keywords: StringBuffer, delete, deleteCharAt, String
+*/
+
 
 public class main {
 

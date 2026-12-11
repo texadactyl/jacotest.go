@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: threading-static-ticker
+desc: Exercise 64 concurrent threads incrementing a shared static counter protected by a static lock.
+keywords: Thread, static, synchronized, lock, concurrency, multithreading
+*/
+
 public class main {
 
     static final int NTHREADS = 64;

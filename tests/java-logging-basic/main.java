@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: java-logging-basic
+desc: Exercise basic java.util.logging.Logger and Level message logging.
+keywords: logging, Logger, Level, java.util.logging
+*/
+
 import java.util.logging.Logger;
 import java.util.logging.Level;
 

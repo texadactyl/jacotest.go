@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: hash-map-1
+desc: Exercise basic java.util.HashMap put, get, remove, and iteration operations.
+keywords: HashMap, java.util.HashMap, map, collection
+*/
+
 // Hacked from https://www.w3schools.com/java/java_hashmap.asp
 
 import java.util.HashMap;

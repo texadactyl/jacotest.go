@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: switcheroo-2
+desc: Exercise modern multi-label switch case syntax (case 1, 2, 3).
+keywords: switch, case, multi-label, control-flow
+*/
+
 
 public final class main {
 

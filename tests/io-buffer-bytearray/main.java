@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: io-buffer-bytearray
+desc: Test BufferedInputStream, BufferedOutputStream, ByteArrayInputStream, and ByteArrayOutputStream I/O.
+keywords: BufferedInputStream, BufferedOutputStream, ByteArrayInputStream, ByteArrayOutputStream, java.io, io
+*/
+
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
 import java.io.ByteArrayInputStream;

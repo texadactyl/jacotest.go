@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: cmath-in-java-source
+desc: Exercise complex number mathematics using a Java Complex class implementation.
+keywords: Complex, complex-math, double, trigonometry, math
+*/
+
 // hacked from https://introcs.cs.princeton.edu/java/33design/Complex.java.html
 
 public class main {

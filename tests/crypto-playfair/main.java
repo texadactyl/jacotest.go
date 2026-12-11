@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-playfair
+desc: Exercise the Playfair-Wheatstone digraph substitution cipher.
+keywords: Playfair, cipher, substitution, crypto
+*/
+
 // https://en.wikipedia.org/wiki/Playfair_cipher
 // hacked from https://github.com/Elena-Marin/PlayfairJava/blob/master/src/Playfair.java
 

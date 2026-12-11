@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: array-copy
+desc: Test System.arraycopy across several primitive and object array types.
+keywords: System.arraycopy, arraycopy, array, primitive, object
+*/
+
 public class main {
 
     public static void main(String[] args) {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: cached-thread-pool
+desc: Exercise Executors.newCachedThreadPool with Callable tasks and ExecutorCompletionService.
+keywords: ExecutorService, ExecutorCompletionService, Callable, CompletionService, thread-pool, concurrency
+*/
+
 /* 
     Cached thread pool: scales dynamically, maximizes parallelism for short-lived tasks, but can spawn many threads if task count is high.
 */

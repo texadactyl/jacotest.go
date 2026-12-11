@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: threading-nested-locks
+desc: Exercise 8 concurrent threads acquiring nested synchronized locks.
+keywords: Thread, synchronized, nested-locks, monitor, concurrency
+*/
+
 public class main {
 
     static final int NTHREADS = 8;

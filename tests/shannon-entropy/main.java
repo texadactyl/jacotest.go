@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: shannon-entropy
+desc: Compute Shannon information entropy of strings using HashMap, Map, and Math.log.
+keywords: shannon-entropy, entropy, HashMap, Map, Math, double, String
+*/
+
 /*
 Ref: https://www.sciencedirect.com/topics/engineering/shannon-entropy
 Hacked from: https://rosettacode.org/wiki/Entropy#Java

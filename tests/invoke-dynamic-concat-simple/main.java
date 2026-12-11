@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: invoke-dynamic-concat-simple
+desc: Test simple String concatenation compiled to INVOKEDYNAMIC (StringConcatFactory).
+keywords: invokedynamic, String, concat, StringConcatFactory, bytecode
+*/
+
 public class main {
 	public static void main(String[] args) {
 		int errorCount = 0;

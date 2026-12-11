@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: jj-field-static
+desc: Test accessing static final primitive and reference fields using Jacotest jj helpers.
+keywords: jj, static, final, fields, boolean, byte
+*/
+
 //import java.lang.AssertionError;
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: salesman
+desc: Solve the Travelling Salesman Problem (TSP) using Java collections and graph traversal.
+keywords: TSP, travelling-salesman, graph, algorithm, java.util
+*/
+
 // hacked from https://www.geeksforgeeks.org/traveling-salesman-problem-tsp-implementation/
 
 /*

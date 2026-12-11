@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: io-file-create-delete
+desc: Test creating, checking, and deleting a file using java.io.File.
+keywords: File, create, delete, java.io.File, IOException, io
+*/
+
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.IOException;

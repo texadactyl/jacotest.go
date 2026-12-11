@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: zippy-2
+desc: Exercise extended java.util.zip.ZipInputStream and ZipEntry API surface with ByteArrayOutputStream and StandardCharsets.
+keywords: ZipInputStream, ZipEntry, ByteArrayOutputStream, StandardCharsets, zip, io
+*/
+
 // Second ZipInputStream exercise: covers more of the ZipInputStream / ZipEntry API surface.
 // Assumes class Checkers is in the CLASSPATH and input.zip is in the current directory.
 //

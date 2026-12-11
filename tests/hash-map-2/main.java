@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: hash-map-2
+desc: Test java.util.HashMap state queries and operations including isEmpty, put, get, containsKey, and removal.
+keywords: HashMap, java.util.HashMap, isEmpty, map, collection
+*/
+
 import java.util.HashMap;
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: big-rational
+desc: Exercise arbitrary-precision rational number arithmetic implemented with java.math.BigInteger (BigRational).
+keywords: BigRational, BigInteger, rational, arithmetic, java.math.BigInteger
+*/
+
 // hacked from https://introcs.cs.princeton.edu/java/92symbolic/BigRational.java.html
 
 import java.math.BigInteger;

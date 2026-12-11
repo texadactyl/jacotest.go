@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: arrays-1
+desc: Benchmark and exercise array allocation and operations across multiple element types.
+keywords: array, performance, loop, element-type
+*/
+
 public class main {
 
     // TODO: add qualitative tests.

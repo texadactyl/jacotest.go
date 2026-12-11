@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-mindrot-snippet
+desc: Exercise a BCrypt Base64 encoding and salt-handling snippet boiled down from Mindrot BCrypt.
+keywords: BCrypt, Base64, salt, UnsupportedEncodingException, crypto
+*/
+
 // boiled down from Jacotest case crypto-mindrot-bcrypto
 
 import java.io.UnsupportedEncodingException;

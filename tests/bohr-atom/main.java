@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: bohr-atom
+desc: Compute Bohr model hydrogen atom energy levels and spectral transitions using floating-point math and ArrayList.
+keywords: bohr, atom, hydrogen, physics, double, ArrayList, List
+*/
+
 import java.util.ArrayList;
 import java.util.List;
 

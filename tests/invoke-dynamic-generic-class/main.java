@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: invoke-dynamic-generic-class
+desc: Exercise INVOKEDYNAMIC with generic classes and @FunctionalInterface factory interfaces (BoxMaker, PairMaker).
+keywords: invokedynamic, generics, FunctionalInterface, lambda, method-reference
+*/
+
 @FunctionalInterface interface BoxMaker<T> {
     Box<T> make(T value);
 }

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: final-static
+desc: Test static and final static primitive and array field declarations and access.
+keywords: final, static, fields, byte, array
+*/
+
 public class main {
 
     private static byte b1 = 0x41;

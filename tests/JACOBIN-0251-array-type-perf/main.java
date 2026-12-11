@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0251-array-type-perf
+desc: Measure element assignment performance across different array types over repeated loops.
+keywords: array, performance, loop, assignment, benchmark
+*/
+
 public class main {
 
 	final static int NELEMS = 10000;

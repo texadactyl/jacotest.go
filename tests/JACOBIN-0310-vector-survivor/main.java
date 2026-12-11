@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0310-vector-survivor
+desc: Exercise java.util.Vector creation, capacity growth, and element addition with Integer values.
+keywords: Vector, Integer, collection, java.util.Vector
+*/
+
 
 import java.util.Vector;
 

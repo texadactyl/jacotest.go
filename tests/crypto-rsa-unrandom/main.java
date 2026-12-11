@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-rsa-unrandom
+desc: Exercise deterministic (non-random) RSA key generation, encryption, and decryption with BigInteger.
+keywords: RSA, BigInteger, key-generation, encryption, decryption, crypto
+*/
+
 /*
 
 	RSA key generation, public key encryption, and private key decryption.

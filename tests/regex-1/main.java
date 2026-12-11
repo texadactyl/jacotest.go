@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: regex-1
+desc: Exercise java.util.regex Pattern, Matcher, MatchResult, and PatternSyntaxException.
+keywords: regex, Pattern, Matcher, MatchResult, PatternSyntaxException, java.util.regex
+*/
+
 import java.util.regex.Matcher;
 import java.util.regex.MatchResult;
 import java.util.regex.Pattern;

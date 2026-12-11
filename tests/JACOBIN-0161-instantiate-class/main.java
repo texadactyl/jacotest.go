@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0161-instantiate-class
+desc: Test instantiation of a class (Library) residing in a separate source file.
+keywords: class, instantiation, Library, new
+*/
+
 public class main {
 
     // TODO: needs qualitative tests

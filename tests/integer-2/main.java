@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: integer-2
+desc: Exercise additional java.lang.Integer conversions and operations with int, short, and byte.
+keywords: Integer, int, short, byte, java.lang.Integer
+*/
+
 public class main {
 
 	public static void main(String args[]) {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: file-path-2
+desc: Exercise cross-platform java.nio.file.Path and Paths resolution and separator handling.
+keywords: Path, Paths, java.nio.file, separator, cross-platform, io
+*/
+
 import java.nio.file.Path;
 import java.nio.file.Paths;
 

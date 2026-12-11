@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: ex-catch-user-ex
+desc: Test throwing and catching a user-defined custom Exception subclass (MyException).
+keywords: MyException, custom-exception, Exception, extends, throw, try-catch
+*/
+
 // Hacked from https://www.geeksforgeeks.org/user-defined-custom-exception-in-java/?ref=rp
 
 // A Class that represents user-defined exception

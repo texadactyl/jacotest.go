@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stress-double
+desc: Stress-test double-precision floating-point arithmetic over 500,000 iterations with exact sum verification.
+keywords: stress-test, double, floating-point, arithmetic, loop
+*/
+
 public class main {
 
 	static final int iterations = 500_000;

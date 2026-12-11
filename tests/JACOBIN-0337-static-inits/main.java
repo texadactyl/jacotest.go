@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0337-static-inits
+desc: Exercise static initializers, instance initializer blocks, forward references, and anonymous classes.
+keywords: static, initializer, instance-initializer, anonymous-class, forward-reference
+*/
+
 // hacked from https://blogs.oracle.com/javamagazine/post/java-instance-initializer-block
 
 class main {

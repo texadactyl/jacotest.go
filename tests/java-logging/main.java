@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: java-logging
+desc: Exercise java.util.logging with Logger, ConsoleHandler, FileHandler, custom MyFilter, and custom MyFormatter.
+keywords: logging, Logger, ConsoleHandler, FileHandler, Filter, Formatter, java.util.logging
+*/
+
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.util.logging.ConsoleHandler;

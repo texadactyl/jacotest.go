@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: db-sqlite
+desc: Exercise SQLite database client operations via subordinate org.jacotest.dbclient and subprocess execution.
+keywords: sqlite, database, dbclient, subprocess, sql
+*/
+
 import java.io.*;
 import org.jacotest.dbclient; // Force compilation of dbclient.java.
 

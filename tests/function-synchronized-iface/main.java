@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: function-synchronized-iface
+desc: Synchronized stress test exercising ACC_SYNCHRONIZED methods invoked via interfaces and virtual dispatch.
+keywords: synchronized, ACC_SYNCHRONIZED, invokeinterface, invokevirtual, invokespecial, interface, concurrency
+*/
+
 /*
  * Synchronized Stress Test
  * Exercises:

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: edigits
+desc: Compute and verify the first 100 digits of Euler number e using java.math.BigInteger.
+keywords: e, digits, BigInteger, math, java.math.BigInteger
+*/
+
 import java.math.BigInteger;
 
 class main {

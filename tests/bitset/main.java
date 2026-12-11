@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: bitset
+desc: Comprehensive test of java.util.BitSet constructors, properties, set, get, clear, flip, and bitwise operations.
+keywords: BitSet, java.util.BitSet, bitwise, bit-manipulation
+*/
+
 import java.util.BitSet;
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: integer-short
+desc: Exercise java.lang.Short comparisons, conversions, and utility methods.
+keywords: Short, short, compare, java.lang.Short
+*/
+
 public class main {
 
     public static void main(String[] args) {

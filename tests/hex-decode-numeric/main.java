@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: hex-decode-numeric
+desc: Test decoding hexadecimal strings into numeric values using Integer.decode in a loop.
+keywords: Integer.decode, hex, decode, int, loop, String
+*/
+
 public class main {
 
 	private static final int NLOOPS = 1000;

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0281-get-property
+desc: Test retrieving system properties via System.getProperty and handling null or empty values.
+keywords: System.getProperty, properties, system-property
+*/
+
 public class main {
 
 	public static int reporter(String property) {

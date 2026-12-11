@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: big-decimal-4
+desc: Test BigDecimal comparisons and tolerance checking.
+keywords: BigDecimal, tolerance, comparison, double, java.math.BigDecimal
+*/
+
 import java.math.BigDecimal;
 
 public class main {

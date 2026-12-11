@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0314-java-lang-strictmath
+desc: Exercise trigonometric and mathematical functions in java.lang.StrictMath.
+keywords: StrictMath, java.lang.StrictMath, trigonometry, double, floating-point
+*/
+
 public class main {
 
 	private static final double Pi = 3.14159265358979323846;

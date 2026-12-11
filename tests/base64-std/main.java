@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: base64-std
+desc: Test standard Base64 encoding and decoding using java.util.Base64.
+keywords: Base64, encoding, decoding, byte, String, java.util.Base64
+*/
+
 import java.util.Base64;
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: big-decimal-3
+desc: Exercise java.math.BigDecimal scaling and rounding operations with java.math.RoundingMode.
+keywords: BigDecimal, RoundingMode, scale, rounding, java.math.BigDecimal
+*/
+
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-3fish
+desc: Exercise a pure-Java Threefish symmetric block cipher implementation with HexFormat verification.
+keywords: Threefish, cipher, crypto, HexFormat, block-cipher, ThreefishCipher
+*/
+
 import java.util.HexFormat;
 
 public class main {

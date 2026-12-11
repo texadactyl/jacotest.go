@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: base64-mime
+desc: Test MIME Base64 encoding and decoding with padding using java.util.Base64.
+keywords: Base64, MIME, encoding, decoding, java.util.Base64
+*/
+
 import java.util.Base64;
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringtokenizer
+desc: Exercise java.util.StringTokenizer tokenizing strings with default and custom delimiters.
+keywords: StringTokenizer, java.util.StringTokenizer, tokenize, delimiter, String
+*/
+
 import java.util.StringTokenizer;
 
 public class main {

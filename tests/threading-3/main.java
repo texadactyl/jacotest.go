@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: threading-3
+desc: Exercise ThreadGroup and multiple Worker threads with shared lock synchronization.
+keywords: Thread, ThreadGroup, Worker, synchronized, lock, multithreading
+*/
+
 public class main {
 
     static int thCounter = 0;

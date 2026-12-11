@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: time-duration
+desc: Exercise java.time.Duration factory methods, arithmetic, parsing, and DateTimeException/DateTimeParseException handling.
+keywords: Duration, java.time, DateTimeException, DateTimeParseException, time
+*/
+
 import java.time.Duration;
 import java.time.DateTimeException;
 import java.time.format.DateTimeParseException;

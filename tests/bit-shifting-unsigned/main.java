@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: bit-shifting-unsigned
+desc: Test unsigned right (>>>) bit-shifting operator on integers.
+keywords: bit-shift, unsigned, shift, bitwise, int
+*/
+
 public class main {
 
     private static int exec(int arg, int nshift, int expected) {

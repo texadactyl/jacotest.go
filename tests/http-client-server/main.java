@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: http-client-server
+desc: Run a local HTTP server and client using ServerSocket, SimpleHttpServer, Handlers, and MyClient.
+keywords: http, ServerSocket, SimpleHttpServer, Handlers, MyClient, network, socket
+*/
+
 // hacked from https://www.codeproject.com/Tips/1040097/Create-a-Simple-Web-Server-in-Java-HTTP-Server
 
 import java.net.ServerSocket;

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringer-2
+desc: Exercise String manipulation and member functions (Part 2) using Helpers class.
+keywords: String, manipulation, methods, Helpers
+*/
+
 public class main {
 
     public static void main(String[] args) throws Exception {

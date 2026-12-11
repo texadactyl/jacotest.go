@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: taylor-series-2
+desc: Compute Taylor series approximations for e^x, sin(x), cos(x), and related functions.
+keywords: taylor-series, exp, sin, cos, math, double
+*/
+
 /******************************************************************************
  *  Taylor series of
  *

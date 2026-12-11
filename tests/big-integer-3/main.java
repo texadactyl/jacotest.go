@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: big-integer-3
+desc: Exercise java.math.BigInteger modular arithmetic operations such as modInverse and modPow.
+keywords: BigInteger, java.math.BigInteger, modular, arithmetic
+*/
+
 import java.math.BigInteger;
 
 public class main {

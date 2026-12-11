@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuffer-replace
+desc: Test StringBuffer.replace operations on substrings.
+keywords: StringBuffer, replace, String
+*/
+
 
 public class main {
 

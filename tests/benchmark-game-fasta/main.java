@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: benchmark-game-fasta
+desc: Computer Language Benchmarks Game fasta benchmark generating random DNA sequences using ArrayBlockingQueue and OutputStream.
+keywords: benchmark, fasta, ArrayBlockingQueue, BlockingQueue, OutputStream, concurrency
+*/
+
 /*
  * The Computer Language Benchmarks Game
  * https://salsa.debian.org/benchmarksgame-team/benchmarksgame/

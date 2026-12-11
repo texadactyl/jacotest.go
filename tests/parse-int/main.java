@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: parse-int
+desc: Test Integer.parseInt across multiple radices, valid inputs, and expected NumberFormatException cases.
+keywords: Integer.parseInt, radix, NumberFormatException, int, String
+*/
+
 public class main {
 
 	private static int testParseInt(String input, int radix, int expectedResult, boolean flagException) {

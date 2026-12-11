@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: io-fileinputstream
+desc: Exercise java.io.FileInputStream reading binary/text data from a file.
+keywords: FileInputStream, File, java.io, IOException, io
+*/
+
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;

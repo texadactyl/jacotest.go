@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-tls-one-way
+desc: Exercise a one-way TLS/SSL connection to a remote host and inspect X509Certificate and handshake events.
+keywords: TLS, SSL, X509Certificate, HandshakeCompletedListener, Certificate, crypto, network
+*/
+
 import java.security.cert.Certificate;
 import java.security.cert.X509Certificate;
 import javax.net.ssl.HandshakeCompletedListener;

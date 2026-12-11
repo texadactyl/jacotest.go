@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: vector-deep-copy
+desc: Test deep copying of 2D int matrices/arrays and verifying element independence.
+keywords: deep-copy, 2D-array, matrix, int, array
+*/
+
 // hacked from jacotest case desi
 
 public class main {

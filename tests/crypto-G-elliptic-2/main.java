@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-elliptic-2
+desc: Exercise Elliptic Curve Diffie-Hellman (ECDH) shared secret derivation combined with Cipher encryption.
+keywords: ECDH, KeyAgreement, Cipher, SecretKey, SecretKeySpec, elliptic-curve, crypto
+*/
+
 import javax.crypto.Cipher;
 import javax.crypto.KeyAgreement;
 import javax.crypto.SecretKey;

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: wide
+desc: Exercise the JVM WIDE bytecode prefix with many local variables (over 255 local variable slots).
+keywords: wide, bytecode, local-variables, int
+*/
+
 class main {
  
 	public static void main(String[] args) {

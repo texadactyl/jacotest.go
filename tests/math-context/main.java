@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: math-context
+desc: Exercise java.math.MathContext precision and all java.math.RoundingMode values with BigDecimal.
+keywords: MathContext, RoundingMode, BigDecimal, java.math, precision, rounding
+*/
+
 /*
     RoundingMode values:
     

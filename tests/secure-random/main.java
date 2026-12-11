@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: secure-random
+desc: Exercise java.security.SecureRandom byte generation, Provider inspection, and HexFormat output.
+keywords: SecureRandom, Provider, HexFormat, java.security, random, crypto
+*/
+
 import java.security.SecureRandom;
 import java.security.Provider;
 import java.util.HexFormat;

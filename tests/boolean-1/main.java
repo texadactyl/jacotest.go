@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: boolean-1
+desc: Exercise primitive boolean and java.lang.Boolean comparisons and operations.
+keywords: boolean, Boolean, comparison, primitive
+*/
+
 public class main {
 
 

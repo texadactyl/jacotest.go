@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: floor-div-mod-mix
+desc: Test Math.floorDiv and Math.floorMod across mixed int and long dividend/divisor combinations.
+keywords: floorDiv, floorMod, Math, int, long, division, modulo
+*/
+
 public final class main {
 
 

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-digest-1
+desc: Test java.security.MessageDigest across MD5, SHA-1, SHA-224, SHA-256, SHA-384, SHA-512, and SHA-512/224-256.
+keywords: MessageDigest, MD5, SHA-1, SHA-256, SHA-512, hash, crypto
+*/
+
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 

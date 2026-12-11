@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: threading-1
+desc: Exercise basic Thread subclassing (Worker extends Thread) with shared lock synchronization.
+keywords: Thread, Worker, synchronized, lock, multithreading
+*/
+
 public class main {
 
     static int proof[] = { 0, 0, 0 };

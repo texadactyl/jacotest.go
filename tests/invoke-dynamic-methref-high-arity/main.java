@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: invoke-dynamic-methref-high-arity
+desc: Exercise high-arity INVOKEDYNAMIC method references and functional interfaces (TriIntFunction, TriStrFunction, etc.).
+keywords: invokedynamic, method-reference, FunctionalInterface, high-arity, bytecode
+*/
+
 @FunctionalInterface interface TriIntFunction { int apply(int a,int b,int c); }
 @FunctionalInterface interface TriStrFunction { String apply(String a,String b,String c); }
 @FunctionalInterface interface QuadIntFunction { int apply(int a,int b,int c,int d); }

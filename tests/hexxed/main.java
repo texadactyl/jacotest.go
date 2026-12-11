@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: hexxed
+desc: Exercise java.util.HexFormat formatting, parsing, and bounds-checking exception cases.
+keywords: HexFormat, java.util.HexFormat, formatHex, hex, byte, exception
+*/
+
 import java.util.HexFormat;
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0325-super-1
+desc: Exercise single-level superclass inheritance and method invocation via Model class.
+keywords: super, superclass, inheritance, Model, extends
+*/
+
 public class main {
 
 	public static void main(String[] args) {

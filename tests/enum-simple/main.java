@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: enum-simple
+desc: Exercise basic enum declaration, constants, and operations.
+keywords: enum, Color
+*/
+
 public class main {
 
 	enum Color {

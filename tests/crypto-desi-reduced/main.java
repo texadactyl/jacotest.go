@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-desi-reduced
+desc: Exercise a reduced DES helper test verifying String array return values across method levels.
+keywords: DES, array, String, crypto
+*/
+
 public class main {
 
     public static void main(String[] args) {

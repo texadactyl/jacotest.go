@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: linked-list-1
+desc: Exercise basic java.util.LinkedList operations (add, get, remove, iteration).
+keywords: LinkedList, java.util.LinkedList, list, collection
+*/
+
 // Hacked from https://www.w3schools.com/java/java_linkedlist.asp
 
 import java.util.LinkedList;

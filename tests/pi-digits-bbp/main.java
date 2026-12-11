@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: pi-digits-bbp
+desc: Compute digits of pi using the Bailey-Borwein-Plouffe (BBP) formula with BigDecimal and RoundingMode.
+keywords: pi, BBP, BigDecimal, RoundingMode, math
+*/
+
 // Design: https://mathworld.wolfram.com/BBPFormula.html
 
 /*

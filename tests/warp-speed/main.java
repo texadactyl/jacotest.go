@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: warp-speed
+desc: Compute relativistic/warp-speed astronomical travel times using double-precision constants (C, AU).
+keywords: warp-speed, physics, astronomy, double, math
+*/
+
 // Converted from Richard's Python program.
 
 public class main {

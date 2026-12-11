@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: lambdas-maps
+desc: Exercise Java lambda expressions with custom functional interfaces (Sayable, Addable) and collections.
+keywords: lambda, interface, collection, java.util, functional
+*/
+
 // Hacked from https://hevodata.com/learn/java-lambda-expressions/
 
 import java.util.*;

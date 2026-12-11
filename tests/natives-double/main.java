@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: natives-double
+desc: Exercise Double native bit-conversion methods (doubleToLongBits, doubleToRawLongBits, longBitsToDouble).
+keywords: Double, double, long, native, bits, floating-point
+*/
+
 public class main {
 
     public static void main(String[] args) {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: vector-rm-elem
+desc: Test adding, summing, and removing elements from java.util.Vector<Long>.
+keywords: Vector, java.util.Vector, Long, remove, collection
+*/
+
 import java.util.Vector;
 
 public class main {

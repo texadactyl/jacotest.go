@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0236-bitwise
+desc: Exercise integer bitwise and arithmetic operations.
+keywords: bitwise, integer, int, arithmetic, operators
+*/
+
 public class main {
 
     public static void main(String[] args) throws Exception {

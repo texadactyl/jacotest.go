@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: benchmark-game-n-body
+desc: Computer Language Benchmarks Game n-body gravitational simulation using double-precision floating-point arithmetic.
+keywords: benchmark, n-body, simulation, double, floating-point, physics
+*/
+
 /* The Computer Language Benchmarks Game
    https://salsa.debian.org/benchmarksgame-team/benchmarksgame/
 

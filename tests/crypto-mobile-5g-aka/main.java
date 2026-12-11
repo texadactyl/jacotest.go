@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-mobile-5g-aka
+desc: Simulate the 5G-AKA (Authentication and Key Agreement) mobile network security protocol.
+keywords: 5G-AKA, authentication, key-agreement, Arrays, Random, crypto
+*/
+
 /*
 
 5G-AKA (Authentication and Key Agreement) -- thanks to ChatGPT.com

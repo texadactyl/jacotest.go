@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringer-1
+desc: Exercise String manipulation and member functions (Part 1).
+keywords: String, manipulation, methods
+*/
+
 // Hacked from https://www.studytonight.com/java/type-casting-in-java.php
 
 public class main {

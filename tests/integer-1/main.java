@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: integer-1
+desc: Exercise java.lang.Integer static utility methods, conversions, and comparisons.
+keywords: Integer, int, byte, boolean, java.lang.Integer
+*/
+
 public class main {
 
 	public static void main(String args[]) {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0314-loop-survival
+desc: Exercise repeated loop execution with double mathematical computations.
+keywords: loop, Math, double, floating-point
+*/
+
 public class main {
 
 	private static final int NLOOPS = 1000;

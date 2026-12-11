@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: benchmark-game-reverse-complement
+desc: Computer Language Benchmarks Game reverse-complement benchmark computing DNA reverse complements with FileInputStream and parallel processing.
+keywords: benchmark, reverse-complement, FileInputStream, LinkedList, concurrency, io
+*/
+
 /*
  * The Computer Language Benchmarks Game
  * https://salsa.debian.org/benchmarksgame-team/benchmarksgame/

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: kalman-filtering
+desc: Exercise Kalman filter state estimation using Matrix, KalmanFilter, Helpers, and Random classes.
+keywords: KalmanFilter, Matrix, filtering, linear-algebra, double, math
+*/
+
 // Hacked from https://cs.android.com/android/platform/superproject/+/master:packages/modules/Wifi/service/tests/wifitests/src/com/android/server/wifi/util/KalmanFilterTest.java
 // Comments supplied by texadactyl@github
 

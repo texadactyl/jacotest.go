@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-desi
+desc: Exercise a pure-Java DES symmetric encryption algorithm implementation.
+keywords: DES, cipher, encryption, decryption, crypto
+*/
+
 // hacked from http://www.pracspedia.com/INS/DES-java.html
 
 public class main {

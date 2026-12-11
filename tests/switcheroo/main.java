@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: switcheroo
+desc: Exercise JVM TABLESWITCH and LOOKUPSWITCH bytecodes across compact and sparse switch statements.
+keywords: switch, tableswitch, lookupswitch, bytecode, control-flow
+*/
+
 public class main {
 
 	private static int switcheroo(int step, int arg, boolean compact) {

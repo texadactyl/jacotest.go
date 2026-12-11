@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: function-synchronized-caught
+desc: Synchronized stress test exercising invokevirtual, invokeinterface, invokespecial, ACC_SYNCHRONIZED, and caught exceptions.
+keywords: synchronized, ACC_SYNCHRONIZED, invokevirtual, invokeinterface, invokespecial, exception, concurrency
+*/
+
 /*
  * Synchronized Stress Test
  * Exercises:

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: catch-8-survivor
+desc: Test catching repeated NumberFormatException instances across multiple try-catch blocks.
+keywords: NumberFormatException, exception, try-catch, catch
+*/
+
 public class main {
 
     public static void main(String[] args) {

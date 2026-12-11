@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: jar-zip-1
+desc: Test loading Calculator1 from a JAR file and Calculator2 from a ZIP archive on the classpath.
+keywords: jar, zip, classpath, Calculator1, Calculator2
+*/
+
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.io.IOException;

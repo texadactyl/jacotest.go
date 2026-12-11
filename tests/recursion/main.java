@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: recursion
+desc: Exercise recursive method calls by computing factorials with long values.
+keywords: recursion, factorial, long, stack
+*/
+
 // hacked from https://www.javatpoint.com/recursion-in-java
 
 public class main {

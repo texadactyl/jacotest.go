@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: scimark2-LU-only
+desc: Isolated LU matrix factorization kernel extracted from SciMark2 using LU, Singleton, and Stopwatch.
+keywords: scimark2, LU, matrix, Stopwatch, Singleton, double, regression
+*/
+
 /* 
     Extract from scimark2.
     N = 1 through 4 ===> Success. N > 4 ===> panic. 

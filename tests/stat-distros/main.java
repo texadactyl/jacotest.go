@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stat-distros
+desc: Exercise statistical random probability distributions implemented in subordinate StdRandom class.
+keywords: StdRandom, statistics, probability, distribution, random, double
+*/
+
 // https://introcs.cs.princeton.edu/java/22library/sr.java.html
 
 /******************************************************************************

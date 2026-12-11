@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: blocking-queues-2-3-5
+desc: Multithreaded solution to the 2-3-5 Hamming numbers problem using BlockingQueue and LinkedBlockingQueue.
+keywords: BlockingQueue, LinkedBlockingQueue, concurrency, multithreading, queue, 2-3-5
+*/
+
 // Inspiration: https://github.com/golang/go/blob/master/test/235.go
 
 // Solve the 2,3,5 problem (print all numbers with 2, 3, or 5 as a factor).

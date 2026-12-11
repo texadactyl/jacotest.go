@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: abstract-1
+desc: Exercise the use of the member functions of abstract classes.
+keywords: abstract
+*/
+
 public class main {
 
     public static void main(String args[]) {

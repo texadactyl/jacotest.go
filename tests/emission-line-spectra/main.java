@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: emission-line-spectra
+desc: Process atomic emission line spectra from an element table using Discharge helper class.
+keywords: spectra, emission-line, Discharge, physics, double
+*/
+
 public class main {
 
     public static void main(String[] args) {

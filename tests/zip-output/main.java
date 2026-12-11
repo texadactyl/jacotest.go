@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: zip-output
+desc: Exercise java.util.zip.ZipOutputStream creating and verifying ZIP archives in memory and on disk.
+keywords: ZipOutputStream, ByteArrayOutputStream, ByteArrayInputStream, File, zip, io
+*/
+
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.File;

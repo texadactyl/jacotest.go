@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: magic-square
+desc: Construct and validate odd-order magic squares using 2D int arrays.
+keywords: magic-square, 2D-array, matrix, int, math
+*/
+
 // MagicSquare - odd number of rows/columns
 
 public class main {

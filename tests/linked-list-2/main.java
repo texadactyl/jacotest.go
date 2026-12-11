@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: linked-list-2
+desc: Exercise extended java.util.LinkedList operations on String elements.
+keywords: LinkedList, java.util.LinkedList, String, list, collection
+*/
+
 import java.util.LinkedList;
 
 public class main {

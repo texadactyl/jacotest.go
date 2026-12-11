@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: tx-student-topzips
+desc: Read and analyze Texas student ZIP code data from a file using FileInputStream, InputStreamReader, and BufferedReader.
+keywords: BufferedReader, FileInputStream, InputStreamReader, IOException, data-processing, io
+*/
+
 /*
     A Texas university asked me to produce this program in Python (included bar chart output).
     ChatGPT converted it to Java (alpha version!).

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuilder-dynamic
+desc: Test StringBuilder dynamic capacity growth, ensureCapacity, and length behavior.
+keywords: StringBuilder, capacity, dynamic, length, String
+*/
+
 
 public class main {
 

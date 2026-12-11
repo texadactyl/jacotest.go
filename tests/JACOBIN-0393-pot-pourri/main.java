@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0393-pot-pourri
+desc: Exercise formatted output using printf/String.format with mixed String, byte, double, float, int, long, and short specifiers.
+keywords: printf, format, String, byte, double, float, int, long, short
+*/
+
 public class main {
 
     // TODO: needs qualitative tests

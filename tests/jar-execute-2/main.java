@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: jar-execute-2
+desc: Test executing a JAR archive using a packaged Calculator class (middle.calculator.Calculator).
+keywords: jar, package, Calculator, execution
+*/
+
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.io.IOException;

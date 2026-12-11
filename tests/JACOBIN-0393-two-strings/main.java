@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0393-two-strings
+desc: Test System.out.printf using String variables as format strings with multiple arguments.
+keywords: printf, format, String, double
+*/
+
 public class main {
 
     // TODO: needs qualitatve tests

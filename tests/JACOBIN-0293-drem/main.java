@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0293-drem
+desc: Exercise the DREM floating-point remainder operation on double values in a loop.
+keywords: drem, double, remainder, modulo, floating-point, bytecode
+*/
+
 public class main {
     public static void main(String[] args) {
     

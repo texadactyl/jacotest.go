@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: boolean-2
+desc: Test basic java.lang.Boolean value, parsing, and logical helper methods.
+keywords: boolean, Boolean, logical, parseBoolean
+*/
+
 public class main {
 
     public static void main(String[] args) {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-pbe-1
+desc: Test password-based key derivation (PBKDF2WithHmacSHA256) with AES Cipher, SecureRandom, and Base64.
+keywords: PBKDF2WithHmacSHA256, AES, Cipher, SecretKey, SecureRandom, Base64, PBE, crypto
+*/
+
 import java.security.SecureRandom;
 import java.util.Base64;
 import javax.crypto.Cipher;

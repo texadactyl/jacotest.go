@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0329-nonfinals
+desc: Test static non-final primitive fields (int, short, long, float, double, char, byte).
+keywords: static, non-final, fields, int, short, long, float, double, char, byte
+*/
+
 public class main {
 
     static int i42 = 42;

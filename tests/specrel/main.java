@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: specrel
+desc: Perform special relativity physics calculations using subordinate Formulae class.
+keywords: relativity, special-relativity, Formulae, physics, double
+*/
+
 public class main {
 
     // TODO: needs qualitative tests

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: jar-library-1
+desc: Test importing and instantiating Calculator from a JAR library.
+keywords: jar, library, Calculator, classpath
+*/
+
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.io.IOException;

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: emission-line-spectra-nofuncs
+desc: Read and process atomic emission line spectra from a file using BufferedReader, FileReader, and StringTokenizer without helper classes.
+keywords: spectra, emission-line, BufferedReader, FileReader, StringTokenizer, double, io
+*/
+
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;

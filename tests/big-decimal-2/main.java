@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: big-decimal-2
+desc: Exercise additional java.math.BigDecimal operations starting with negate and related arithmetic/conversion methods.
+keywords: BigDecimal, BigInteger, java.math.BigDecimal, negate, arithmetic
+*/
+
 import java.math.BigDecimal;
 import java.math.BigInteger;
 

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stress-int-arith
+desc: Stress-test integer arithmetic operations over 1,000,000 iterations with exact sum verification.
+keywords: stress-test, int, arithmetic, loop
+*/
+
 public class main {
 	static final int iterations = 1_000_000;
     // Exact per-iteration sums for even (iter & 1 == 0) and odd (iter & 1 == 1) iterations

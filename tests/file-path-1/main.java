@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: file-path-1
+desc: Exercise java.nio.file.Path and Paths operations starting from user.home.
+keywords: Path, Paths, java.nio.file, filesystem, io
+*/
+
 import java.nio.file.Path;
 import java.nio.file.Paths;
 

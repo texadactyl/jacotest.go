@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuilder-delete
+desc: Test StringBuilder.delete and deleteCharAt operations.
+keywords: StringBuilder, delete, deleteCharAt, String
+*/
+
 
 public class main {
 

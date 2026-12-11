@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuilder-insert
+desc: Test StringBuilder.insert operations across offsets and types.
+keywords: StringBuilder, insert, capacity, String
+*/
+
 
 public class main {
 

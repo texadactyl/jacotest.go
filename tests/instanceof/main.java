@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: instanceof
+desc: Exercise the instanceof operator on objects, arrays, Strings, and String arrays.
+keywords: instanceof, type-check, array, Object, String, bytecode
+*/
+
 
 public class main {
     public static void main(String[] args) {

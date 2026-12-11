@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: ex-catch-parseint
+desc: Test catching NumberFormatException from Integer.parseInt in a timed loop.
+keywords: Integer.parseInt, NumberFormatException, exception, try-catch
+*/
+
 public final class main {
 	/**
 	 * Return system time (in seconds)

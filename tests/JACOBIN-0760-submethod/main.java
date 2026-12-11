@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0760-submethod
+desc: Test invoking a method on a nested object field initialized inside a separate MotherClass.
+keywords: MotherClass, submethod, object, field, method-invocation
+*/
+
 
 public class main {
 

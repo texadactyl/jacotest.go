@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: ex-catch-multi-frame
+desc: Test catching exceptions propagating across multiple call stack frames including ArithmeticException and IOException.
+keywords: exception, multi-frame, stack-unwinding, ArithmeticException, IOException, try-catch
+*/
+
 import java.io.IOException;
 public class main {
 

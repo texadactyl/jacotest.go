@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: rounding-mode-1
+desc: Exercise java.math.BigDecimal division with java.math.RoundingMode values.
+keywords: RoundingMode, BigDecimal, rounding, division, java.math
+*/
+
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 

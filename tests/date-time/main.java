@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: date-time
+desc: Demonstrate and verify java.time LocalDateTime, ZonedDateTime, LocalDate, Instant, Duration, formatting, and time zone conversions.
+keywords: java.time, LocalDateTime, ZonedDateTime, LocalDate, Instant, Duration, DayOfWeek
+*/
+
 import java.time.DayOfWeek;
 import java.time.Duration;
 import java.time.Instant;

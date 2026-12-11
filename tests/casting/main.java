@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: casting
+desc: Exercise widening and narrowing primitive type casting in Java.
+keywords: casting, cast, primitive, widening, narrowing
+*/
+
 // Hacked from https://www.studytonight.com/java/type-casting-in-java.php
 
 public class main {

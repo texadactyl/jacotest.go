@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuilder-replace
+desc: Test StringBuilder.replace operations on substrings.
+keywords: StringBuilder, replace, String
+*/
+
 
 public class main {
 

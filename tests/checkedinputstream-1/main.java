@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: checkedinputstream-1
+desc: Compute a file checksum using java.util.zip.CheckedInputStream, CRC32, and FileInputStream.
+keywords: CheckedInputStream, CRC32, FileInputStream, checksum, zip, io
+*/
+
 import java.util.zip.CheckedInputStream;
 import java.util.zip.CRC32;
 import java.io.FileInputStream;

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: java17-enhancements
+desc: Exercise Java 17 features including RandomGenerator, RandomGeneratorFactory, IntStream, and InstantSource.
+keywords: java17, RandomGenerator, RandomGeneratorFactory, IntStream, Arrays
+*/
+
 // Hacked from https://www.baeldung.com/java-17-new-features
 // and https://www.baeldung.com/java-instantsource
 // and https://www.happycoders.eu/java/java-17-features/

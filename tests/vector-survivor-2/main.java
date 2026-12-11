@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: vector-survivor-2
+desc: Test java.util.Vector<String> constructors, capacity, element access, and modification methods.
+keywords: Vector, java.util.Vector, String, collection
+*/
+
 import java.util.Vector;
 
 public class main {

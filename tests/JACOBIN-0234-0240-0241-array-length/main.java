@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0234-0240-0241-array-length
+desc: Verify array length reporting and comparison across different array types.
+keywords: array, length, arraylength
+*/
+
 public class main {
 
     public static int displayResult(String label, int size1, int size2) {

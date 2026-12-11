@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: charset-encoding
+desc: Exercise reading binary/text files with character set encodings via FileInputStream and InputStreamReader.
+keywords: charset, encoding, FileInputStream, InputStreamReader, IOException, io
+*/
+
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.IOException;

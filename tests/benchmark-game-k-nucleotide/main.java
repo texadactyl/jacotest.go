@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: benchmark-game-k-nucleotide
+desc: Computer Language Benchmarks Game k-nucleotide benchmark counting DNA sequence frequencies with concurrent tasks.
+keywords: benchmark, k-nucleotide, concurrency, java.util.concurrent, ByteString, frequency
+*/
+
 /* The Computer Language Benchmarks Game
  https://salsa.debian.org/benchmarksgame-team/benchmarksgame/
 

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-rsa-basic
+desc: Test basic 2048-bit RSA key pair generation and key specification/interface inspection via java.security.
+keywords: RSA, KeyPairGenerator, BigInteger, java.security, crypto
+*/
+
 import java.math.BigInteger;
 import java.security.*;
 import java.security.interfaces.*;

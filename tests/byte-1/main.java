@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: byte-1
+desc: Test primitive byte and java.lang.Byte boundary values, conversions, and operations.
+keywords: byte, Byte, MIN_VALUE, primitive, conversion
+*/
+
 public class main {
 
     public static void main(String[] args) {

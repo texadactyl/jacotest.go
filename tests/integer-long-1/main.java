@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: integer-long-1
+desc: Exercise java.lang.Long operations, comparisons, and MIN_VALUE/MAX_VALUE edge cases.
+keywords: Long, long, MAX_VALUE, MIN_VALUE, java.lang.Long
+*/
+
 public class main {
 
     public static void main(String[] args) {

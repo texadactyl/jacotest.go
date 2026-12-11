@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: system-arraycopy
+desc: Comprehensive test of System.arraycopy across primitive 1D arrays (NEWARRAY), multidimensional arrays, and object arrays.
+keywords: System.arraycopy, arraycopy, Arrays, array, newarray
+*/
+
 import java.util.Arrays;
 
 public class main {

@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: merkletrees
+desc: Construct and verify binary Merkle trees recursively.
+keywords: merkle-tree, tree, recursion, var, hash
+*/
+
 class main {
 
     private static final int minDepth = 4;

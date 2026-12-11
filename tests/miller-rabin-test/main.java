@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: miller-rabin-test
+desc: Exercise the Miller-Rabin probabilistic primality test using BigInteger and Random.
+keywords: Miller-Rabin, primality, prime, BigInteger, Random, math
+*/
+
 // Miller-Rabin test
 // Algorithm description and pseudocode:
 // https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test#Miller%E2%80%93Rabin_test

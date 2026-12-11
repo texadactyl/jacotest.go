@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuilder-append
+desc: Test StringBuilder.append operations across multiple argument types.
+keywords: StringBuilder, append, String
+*/
+
 
 public class main {
 

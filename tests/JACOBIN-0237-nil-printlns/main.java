@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0237-nil-printlns
+desc: Verify calling System.out.println() with no arguments.
+keywords: System.out.println, println, stdout, void
+*/
+
 public class main {
 
     public static void main(String[] args) throws Exception {

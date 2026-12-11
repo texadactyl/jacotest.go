@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuilder-misc
+desc: Test miscellaneous StringBuilder methods including char array operations, reverse, and substring.
+keywords: StringBuilder, char, array, String
+*/
+
 
 public class main {
 

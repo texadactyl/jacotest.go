@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0325-super-2
+desc: Exercise two levels of superclass inheritance (not counting Object) via Model class.
+keywords: super, superclass, inheritance, multi-level, Model, extends
+*/
+
 public class main {
 
 	public static void main(String[] args) {

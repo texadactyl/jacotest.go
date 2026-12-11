@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: threading-runnable
+desc: Exercise multithreading via classes implementing java.lang.Runnable (CounterTask).
+keywords: Thread, Runnable, implements, multithreading, concurrency
+*/
+
 // from AI Claude
 
 public class main {

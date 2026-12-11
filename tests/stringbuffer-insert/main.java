@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: stringbuffer-insert
+desc: Test StringBuffer.insert operations across offsets and types.
+keywords: StringBuffer, insert, capacity, String
+*/
+
 
 public class main {
 

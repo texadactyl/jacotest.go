@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: checkcast
+desc: Exercise CHECKCAST bytecode behavior with objects, arrays, Strings, and ArrayList.
+keywords: checkcast, cast, array, ArrayList, String, bytecode
+*/
+
 import java.util.ArrayList;
 
 public class main {

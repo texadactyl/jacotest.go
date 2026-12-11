@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: jar-zip-2
+desc: Test loading and invoking 8 packaged Calculator classes distributed across JAR and ZIP archives.
+keywords: jar, zip, classpath, Calculator, package
+*/
+
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.io.IOException;

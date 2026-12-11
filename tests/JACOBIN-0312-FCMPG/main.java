@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0312-FCMPG
+desc: Exercise floating-point comparison (FCMPG) using float subtraction and conditional comparison.
+keywords: fcmpg, float, comparison, floating-point, bytecode
+*/
+
 public class main {
 
 	public final static float  EpsilonF = 1.0e-6f;

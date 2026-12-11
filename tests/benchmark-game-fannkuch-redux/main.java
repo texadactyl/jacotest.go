@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: benchmark-game-fannkuch-redux
+desc: Computer Language Benchmarks Game fannkuch-redux benchmark using AtomicInteger and multithreaded permutation flipping.
+keywords: benchmark, fannkuch-redux, AtomicInteger, permutation, multithreading, array
+*/
+
 /*
  * The Computer Language Benchmarks Game
  * https://salsa.debian.org/benchmarksgame-team/benchmarksgame/

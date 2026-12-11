@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: function-monitor-mix-2
+desc: Variant synchronization and invocation test covering invokestatic, invokeinterface, invokespecial, invokevirtual, monitorenter, monitorexit, wait, notify, and notifyAll.
+keywords: synchronized, monitor, monitorenter, monitorexit, wait, notify, notifyAll, invokeinterface, invokespecial, invokevirtual, invokestatic
+*/
+
 /*
  * Comprehensive Synchronization and Invocation Test
  * Tests: invokestatic, invokeinterface, invokespecial, invokevirtual,

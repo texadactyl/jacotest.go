@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0800-two-crashes
+desc: Regression test exercising object instantiation and method calls on helper classes (Subbie1) that previously triggered crashes.
+keywords: Subbie1, crash, regression, instantiation, method
+*/
+
 public class main {
 
     public static void main(String[] args) {

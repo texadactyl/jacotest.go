@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-G-digest-service
+desc: Query Security.getProviders() and exercise MessageDigest service lookup through the default security provider.
+keywords: Security, Provider, MessageDigest, service, crypto
+*/
+
 import java.security.Provider;
 import java.security.Security;
 import java.security.MessageDigest;

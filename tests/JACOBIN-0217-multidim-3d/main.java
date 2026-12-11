@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: JACOBIN-0217-multidim-3d
+desc: Test creation and element access of 2D and 3D multidimensional arrays of type int, float, double, and String.
+keywords: array, multidimensional, 2D, 3D, int, float, double, String
+*/
+
 public class main {
 
     public static void main(String[] args) {

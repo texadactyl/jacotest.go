@@ -1,3 +1,9 @@
+/*Jacotest-Catalogue
+name: crypto-mindrot-subset
+desc: Exercise a subset of the Mindrot jBCrypt password hashing implementation.
+keywords: BCrypt, hash, password, UnsupportedEncodingException, crypto
+*/
+
 // Copyright (c) 2006 Damien Miller <djm@mindrot.org>
 //
 // Permission to use, copy, modify, and distribute this software for any
