@@ -1,6 +1,6 @@
 # Jacotest Test Case Catalogue
 
-This file is a catalogue of Jacotest cases (332 total). Entries appear in case-insensitive order.
+This file is a catalogue of Jacotest cases (332 total). Entries appear in case-insensitive order by test case name.
 
 | Name | Description | Keywords |
 | :--- | :--- | :--- |
