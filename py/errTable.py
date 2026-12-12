@@ -1,11 +1,11 @@
-'''
+"""
 
 Parse a Jacotest summary report and produce a CSV table
-where each row is formmated as follows:
+where each row is formatted as follows:
 
     ERROR CATEGORY, TEST CASE, TRIGGERING MESSAGE
 
-'''
+"""
 
 import argparse
 import csv
@@ -15,10 +15,10 @@ from pathlib import Path
 
 
 # Show help and then exit to the O/S
-def show_help():
-    '''
+def showHelp():
+    """
     Show help and eit to the O/S with an error status code.
-    '''
+    """
     arg0 = Path(sys.argv[0]).name
     print(f"\nUsage:  {
           arg0}  [-h]  {{Input summary report}}  {{output CSV file}}\n")
@@ -28,14 +28,12 @@ def show_help():
     print("\t1\tSomething went wrong during execution or help requested.\n")
     sys.exit(1)
 
-
 header_re = re.compile(r"^===== (.+?) =====$")
 
-
 def write_failures_csv(input_path: str, output_path: str):
-    '''
+    """
     Write all the CSV lines from the input file.
-    '''
+    """
     rows = []
     current_category = ""
 
@@ -90,11 +88,10 @@ def write_failures_csv(input_path: str, output_path: str):
         for category, test, reason in rows:
             writer.writerow([category, test, reason])
 
-
 def parse_args():
-    '''
+    """
     Parse the command-line arguments.
-    '''
+    """
 
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument("-h", action="store_true")
@@ -104,23 +101,21 @@ def parse_args():
 
     # Replicate original Go semantics
     if args.h:
-        show_help()
+        showHelp()
 
     return args.input, args.output
 
-
 def mainFunc():
-    '''
+    """
     Simple main function.
-    '''
+    """
 
     if not Path("VERSION.cfg").exists():
         print("*** ERROR: Wrong directory. Position to the top of the Jacotest tree.")
-        show_help()
+        showHelp()
 
     input_path, output_path = parse_args()
     write_failures_csv(input_path, output_path)
-
 
 if __name__ == "__main__":
     mainFunc()

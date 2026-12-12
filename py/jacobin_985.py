@@ -63,5 +63,5 @@ def process_text_file(filepath):
     except IOError as ex:
         print(f"An unexpected I/O error occurred in file '{filepath}': {ex}")
 
-
-process_text_file("log.txt")
+if __name__ == "__main__":
+    process_text_file("log.txt")
