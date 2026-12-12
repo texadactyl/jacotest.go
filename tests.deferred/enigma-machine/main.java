@@ -11,6 +11,8 @@ import enigma.hardware.Enigma;
 
 public class main {
 
+	static final TimeHelper thlp = new TimeHelper();
+
     // Compare 2 char arrays.
     public static boolean arraysEqual(char[] A, char[] B) {
         if (A.length != B.length)
@@ -42,11 +44,11 @@ public class main {
     private static void fitnessTests() {
 
 		System.out.println("Fitness tests .....");
+		thlp.start();
+
         FitnessFunction ioc = new IoCFitness();
         FitnessFunction bigrams = new BigramFitness();
         FitnessFunction quadgrams = new QuadramFitness();
-
-        final long startTime = System.currentTimeMillis();
 
         // For those interested, these were the original settings
         // II V III / 7 4 19 / 12 2 20 / AF TV KO BL RW
@@ -58,6 +60,8 @@ public class main {
                 "",
                 10,
                 ioc);
+
+        thlp.report();
 
         System.out.println("\nTop 10 rotor configurations:");
         for (ScoredEnigmaKey key : rotorConfigurations) {
@@ -83,9 +87,6 @@ public class main {
         System.out.println(String.format("Final decryption: %s\n",
                 new String(new Enigma(optimalKeyWithPlugs).encrypt(ciphertext))));
 
-        final long endTime = System.currentTimeMillis();
-
-        System.out.printf("Total execution time: %f seconds\n", (double) (endTime - startTime) / 1000.0);
     }
 
     private static void encryptTest() {

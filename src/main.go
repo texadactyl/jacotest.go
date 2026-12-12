@@ -43,6 +43,7 @@ func showHelp() {
 	fmt.Printf("\t-r 4 : Generate a test case class file checksum CSV file.\n")
 	fmt.Printf("\t-s : Delete database records of non-existing test cases (test cases that were previously renamed or removed).\n")
 	fmt.Printf("\t-t num : This is the timeout value of num seconds in executing each test case.  Default: 60.\n")
+	fmt.Printf("\t-T : Only process the threading-* test cases.\n")
 	fmt.Printf("\t-u : JVM options when -x is specified.\n")
 	fmt.Printf("\t-v : Verbose logging.\n")
 	fmt.Printf("\t-X num : Execute the first num test cases.\n")
@@ -125,6 +126,7 @@ func main() {
 	flagMdReport := false         // -M option
 	flagOne := false              // -1 TC option
 	flagOnlyBenchmark := false    // -b option
+	flagOnlyThreading := false    // -T option
 	flagPlodder := false          // -p option
 	flagPrintMostRecent := false  // -r 3 option
 	flagRenameTestCase := false   // -n oldName newName
@@ -280,6 +282,9 @@ func main() {
 
 		case "-s":
 			flagDeleteObsolete = true
+
+		case "-T":
+			flagOnlyThreading = true
 
 		case "-t": // Deadline in seconds requested
 			ii += 1
@@ -472,6 +477,13 @@ func main() {
 			// Check if we are only processing benchmark test cases.
 			if flagOnlyBenchmark {
 				if !strings.HasPrefix(testCaseName, "benchmark") {
+					continue
+				}
+			}
+
+			// Check if we are only processing threading test cases.
+			if flagOnlyThreading {
+				if !strings.HasPrefix(testCaseName, "threading") {
 					continue
 				}
 			}

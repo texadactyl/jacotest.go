@@ -4,7 +4,9 @@ This file is a version history of Jacotest amendments.  Entries appear in versio
 | `Date` | `Version` | `Contents` |
 | :------------: | :---: | :--- |
 |<img width=90/>|<img width=60/>|<img width=600/>|
-| 2026-12-11 #2 | 6.4.4 | All main.java were updated with a Jacotest-Catalogue comment block. |
+| 2026-12-12 | 6.4.5 | Test case threading-3 updated to omit extraneous yield calls. |
+| | | Jacotest -T implemented: run only the threading test cases. |
+| 2026-12-11 | 6.4.4 | All main.java were updated with a Jacotest-Catalogue comment block. |
 | | | TEST_CASE_CATALOGUE.md was regenerated. |
 | | | Jacotest -k: Integration of the TEST_CASE_CATALOGUE.md regeneration. |
 | 2026-12-11 | 6.4.3 | Test case opstack-stress --> stress-opstack. |

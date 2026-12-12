@@ -23,10 +23,7 @@ public class main {
                 myCounter = ++thCounter;           
                 System.out.printf("[%s - %d] Running in group: %s%n", getName(), myCounter, getThreadGroup().getName()); 
                 try {
-                    if (myCounter == 4)
-                        Thread.yield();
-                    else
-                        Thread.sleep(2000);
+                    Thread.sleep(1000);
                 } catch (InterruptedException ex) {
                     String errMsg = String.format("[%s - %d] Interrupted in group: %s%n", getName(), myCounter, getThreadGroup().getName());
                     throw new AssertionError(errMsg);
