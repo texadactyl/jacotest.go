@@ -1,0 +1,41 @@
+# Save as .github/workflows/retry-macos.yml on the default branch.
+name: Retry unacquired macOS jobs
+
+on:
+  workflow_run:
+    workflows: ["Auto Jacotest / Jacobin on 6 O/Ses"]
+    types: [completed]
+
+permissions:
+  actions: write
+
+jobs:
+  retry:
+    # At most 3 attempts in total (the original plus 2 retries)
+    if: >-
+      github.event.workflow_run.conclusion != 'success' &&
+      github.event.workflow_run.run_attempt < 3
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN_ID: ${{ github.event.workflow_run.id }}
+      ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+    steps:
+      - name: Count macOS jobs that never started
+        id: check
+        run: |
+          n=$(gh api --paginate \
+                "repos/$GH_REPO/actions/runs/$RUN_ID/attempts/$ATTEMPT/jobs?per_page=100" \
+                --jq '.jobs[]
+                      | select(.conclusion == "cancelled" or .conclusion == "failure")
+                      | select((.steps | length) == 0)
+                      | select(any(.labels[]; startswith("macos")))
+                      | .id' | wc -l)
+          echo "count=$n" >> "$GITHUB_OUTPUT"
+
+      - name: Wait, then rerun
+        if: steps.check.outputs.count != '0'
+        run: |
+          sleep 300
+          gh run rerun "$RUN_ID" --failed

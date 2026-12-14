@@ -27,6 +27,7 @@ jobs:
 
   run-on-oses:
     strategy:
+      fail-fast: false   # one lost runner must not cancel the other O/Ses
       matrix:        
         os: [macos-26-intel, macos-latest, ubuntu-24.04-arm, ubuntu-latest, windows-11-arm, windows-latest]
     runs-on: ${{ matrix.os }}
