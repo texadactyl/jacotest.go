@@ -24,7 +24,7 @@ public class main {
 	final static String TLS_URL = "github.com";
 	final static int TLS_PORT = 443;
 	final static int SLEEP_TIME = 2000; // milliseconds
-	static boolean handshakeSemaphore = false;
+	static boolean handShakeFinished = false;
 
 	public static class MyHandshakeCompletedListener implements HandshakeCompletedListener {
 
@@ -42,7 +42,7 @@ public class main {
 					hh.printLabeledString("handshakeCompleted: issuer", xcert.getIssuerX500Principal().getName());
 				}
 				System.out.println("handshakeCompleted: end");
-				handshakeSemaphore = true;
+				handShakeFinished = true;
 			} catch (SSLPeerUnverifiedException ee) {
 				ee.printStackTrace();
 				throw new AssertionError("*** ERROR, unexpected SSLPeerUnverifiedException!");
@@ -92,10 +92,10 @@ public class main {
 				ee.printStackTrace();
 				throw new AssertionError("*** ERROR, unexpected InterruptedException!");
 			}
-			if (handshakeSemaphore) { break; }
+			if (handShakeFinished) { break; }
 		}
 
-		System.out.println("main: end");
+		System.out.println("main: Hand-shake finished.");
 		sslSocket.close();
 		
 		Checkers.theEnd(0);
