@@ -42,10 +42,10 @@ public class main {
                     .build();
             response = client.send(request, HttpResponse.BodyHandlers.ofString());
         } catch (IOException ex) {
-            String errMsg = String.format("*** ERROR, syncedGet: %s\n", ex.getMessage());
+            String errMsg = String.format("*** ERROR, HTTP client or request IOException: %s\n", ex.getMessage());
             throw new AssertionError(errMsg);
         } catch (InterruptedException ex) {
-            String errMsg = String.format("*** ERROR, syncedGet: %s\n", ex.getMessage());
+            String errMsg = String.format("*** ERROR, HTTP client or request InterruptedException: %s\n", ex.getMessage());
             throw new AssertionError(errMsg);
         }
 
@@ -59,7 +59,7 @@ public class main {
             try {
                 certs = sslSession.getPeerCertificates();
             } catch (SSLPeerUnverifiedException ex) {
-                String errMsg = String.format("*** ERROR, syncedGet: %s\n", ex.getMessage());
+                String errMsg = String.format("*** ERROR, sslSession.getPeerCertificates SSLPeerUnverifiedException: %s\n", ex.getMessage());
                 throw new AssertionError(errMsg);
             }
             int counter = 0;
@@ -69,7 +69,7 @@ public class main {
                 System.out.println(cert.toString());
             }
         } else {
-            String errMsg = String.format("*** ERROR, syncedGet: status code: %d\n", stCode);
+            String errMsg = String.format("*** ERROR, HTTP response status code: %d\n", stCode);
             throw new AssertionError(errMsg);
         }
         

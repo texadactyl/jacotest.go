@@ -1,53 +1,89 @@
 /*Jacotest-Catalogue
-name: http-client-server
-desc: Run a local HTTP server and client using ServerSocket, SimpleHttpServer, Handlers, and MyClient.
-keywords: http, ServerSocket, SimpleHttpServer, Handlers, MyClient, network, socket
+name: http-echo
+desc: Exercise plain HTTP client-server communication using java.net.http and com.sun.net.httpserver.
+keywords: http, HttpClient, HttpRequest, HttpResponse, HttpServer, test
 */
 
-// hacked from https://www.codeproject.com/Tips/1040097/Create-a-Simple-Web-Server-in-Java-HTTP-Server
-
-import java.net.ServerSocket;
 import java.io.IOException;
+import java.net.InetSocketAddress;
+import java.net.ServerSocket;
 
 public class main {
 
-    private static int getPort() {
-        // Ref: https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers
-        for (int candidate = 3101; candidate < 3128; candidate++) {
-            try {
-                ServerSocket socket = new ServerSocket(candidate);
-                socket.close();
-                return candidate;
-            } catch (IOException e) { }
+    private static final String MY_NAME = "main";
+
+    private static int reserveEphemeralPort() throws IOException {
+        try (ServerSocket probe = new ServerSocket(0)) {
+            probe.setReuseAddress(true);
+            return probe.getLocalPort();
         }
-        throw new AssertionError("*** ERROR, No available TCP ports");
     }
 
     public static void main(String[] args) {
-	    String MY_NAME = "main";
-        String CONTEXT = "/ghurkin";
-        int portnum = -1;
-        int errorCount = 0;
-        
-        String msg = "HTTP client/server tests";
+        String msg = "HTTP tests with a parent thread (main) and 2 child threads (server, client)";
         System.out.println(msg);
+
         PrintingSynced ps = new PrintingSynced();
-        portnum = getPort();
 
-        // Initialise the server and start it.
-        SimpleHttpServer server = new SimpleHttpServer();
-        server.Start(portnum);
-        msg = String.format("HTTP Server thread started using port %d", portnum);
-        ps.printLabeledMsg(MY_NAME, msg);
+        try {
+            int port = reserveEphemeralPort();
+            InetSocketAddress address = new InetSocketAddress("127.0.0.1", port);
 
-        // Initialise the client and run it.
-        MyClient client = new MyClient();
-        errorCount += client.exec(portnum, server);
+            Thread serverThread = new Thread(
+                new HttpWorker(HttpWorker.TAG_SERVER, address, ps),
+                HttpWorker.TAG_SERVER
+            );
+            Thread clientThread = new Thread(
+                new HttpWorker(HttpWorker.TAG_CLIENT, address, ps),
+                HttpWorker.TAG_CLIENT
+            );
 
-        // The client and server are finished.
-        ps.printLabeledMsg(MY_NAME, "End");
-        
-        // Qualitative tests were performed in MyClient.java
-        Checkers.theEnd(errorCount);
+            ps.printLabeledMsg(MY_NAME, "Server and client threads created; starting them now on " + address);
+            serverThread.start();
+            clientThread.start();
+
+            ps.printLabeledMsg(MY_NAME, "Waiting for server and client threads to end");
+            serverThread.join();
+            ps.printLabeledMsg(MY_NAME, "server joined");
+            clientThread.join();
+            ps.printLabeledMsg(MY_NAME, "client joined");
+
+            ps.printLabeledMsg(MY_NAME, "End");
+            Checkers.theEnd(0);
+        } catch (InterruptedException ex) {
+            Thread.currentThread().interrupt();
+            ps.printStackTrace(ex);
+            throw new AssertionError("*** ERROR, Interrupted while waiting for worker threads!", ex);
+        } catch (IOException ex) {
+            ps.printStackTrace(ex);
+            throw new AssertionError("*** ERROR, Failed to allocate TCP port!", ex);
+        }
+    }
+}
+
+class HttpWorker implements Runnable {
+
+    public static final String TAG_SERVER = "server";
+    public static final String TAG_CLIENT = "client";
+
+    private final String name;
+    private final InetSocketAddress address;
+    private final PrintingSynced ps;
+
+    HttpWorker(String argName, InetSocketAddress address, PrintingSynced ps) {
+        this.name = argName;
+        this.address = address;
+        this.ps = ps;
+    }
+
+    @Override
+    public void run() {
+        ps.printLabeledMsg(name, "run() called");
+        if (TAG_SERVER.equals(name)) {
+            new HttpEchoServer(ps).exec(address);
+        } else {
+            new HttpEchoClient(ps).exec(address);
+        }
+        ps.printLabeledMsg(name, "run() finished");
     }
 }
