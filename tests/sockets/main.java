@@ -4,23 +4,17 @@ desc: Exercise TCP client-server socket communication using ServerSocket, Socket
 keywords: socket, ServerSocket, SocketClient, SocketServer, TCP, network, IOException
 */
 
-import java.net.ServerSocket;
 import java.io.IOException;
+import java.net.ServerSocket;
 
 public class main {
 
-	static private String MY_NAME = "main";
+    private static final String MY_NAME = "main";
 
-    private static int getPort() {
-        // Ref: https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers
-        for (int port = 3101; port < 3128; port++) {
-            try {
-                ServerSocket socket = new ServerSocket(port);
-                socket.close();
-                return port;
-            } catch (IOException e) { }
+    private static int reserveEphemeralPort() throws IOException {
+        try (ServerSocket probe = new ServerSocket(0)) {
+            return probe.getLocalPort();
         }
-        throw new AssertionError("*** ERROR, No available TCP ports");
     }
 
     public static void main(String[] args) {
@@ -29,62 +23,64 @@ public class main {
 
         PrintingSynced ps = new PrintingSynced();
 
-        int port = getPort();
-        MyThread mthServer = new MyThread(MyThread.TAG_SERVER, port);
-        MyThread mthClient = new MyThread(MyThread.TAG_CLIENT, port);
-
-        ps.printLabeledMsg(MY_NAME, "Server and client threads are runnable; will start them now");
-        mthServer.start();
-        mthClient.start();
- 
-        // Wait for threads to end
-        ps.printLabeledMsg(MY_NAME, "Waiting for server and client threads to end");
         try {
-            mthServer.join();
+            int port = reserveEphemeralPort();
+
+            Thread serverThread = new Thread(
+                new SocketWorker(SocketWorker.TAG_SERVER, port, ps),
+                SocketWorker.TAG_SERVER
+            );
+            Thread clientThread = new Thread(
+                new SocketWorker(SocketWorker.TAG_CLIENT, port, ps),
+                SocketWorker.TAG_CLIENT
+            );
+
+            ps.printLabeledMsg(MY_NAME, "Server and client threads created; starting them now on port " + port);
+            serverThread.start();
+            clientThread.start();
+
+            ps.printLabeledMsg(MY_NAME, "Waiting for server and client threads to end");
+            serverThread.join();
             ps.printLabeledMsg(MY_NAME, "server joined");
-            mthClient.join();
+            clientThread.join();
             ps.printLabeledMsg(MY_NAME, "client joined");
-        } catch (Exception ex) {
+
+            ps.printLabeledMsg(MY_NAME, "End");
+            Checkers.theEnd(0);
+        } catch (InterruptedException ex) {
+            Thread.currentThread().interrupt();
             ps.printLabeledMsg(MY_NAME, "Interrupted !!");
+            throw new AssertionError("*** ERROR, Interrupted while waiting for worker threads!", ex);
+        } catch (IOException ex) {
+            ps.printStackTrace(ex);
+            throw new AssertionError("*** ERROR, Failed to allocate TCP port!", ex);
         }
-        ps.printLabeledMsg(MY_NAME, "End");
-        
-        Checkers.theEnd(0);
     }
 }
 
-class MyThread extends Thread {
-	public static String TAG_SERVER = "server";
-	public static String TAG_CLIENT = "client";
+class SocketWorker implements Runnable {
 
-    private Thread th;
-    private String name;
-    private int port;
+    public static final String TAG_SERVER = "server";
+    public static final String TAG_CLIENT = "client";
 
-    MyThread(String argName, int argPort) {
-        name = argName;
-        port = argPort;
+    private final String name;
+    private final int port;
+    private final PrintingSynced ps;
+
+    SocketWorker(String argName, int argPort, PrintingSynced ps) {
+        this.name = argName;
+        this.port = argPort;
+        this.ps = ps;
     }
 
+    @Override
     public void run() {
-    	PrintingSynced ps = new PrintingSynced();
         ps.printLabeledMsg(name, "run() called");
-        if (name.equals(TAG_SERVER)) {
-        	SocketServer ss = new SocketServer();
-        	ss.exec(port);
+        if (TAG_SERVER.equals(name)) {
+            new SocketServer(ps).exec(port);
         } else {
-        	SocketClient sc = new SocketClient();
-        	sc.exec(port);
+            new SocketClient(ps).exec(port);
         }
         ps.printLabeledMsg(name, "run() finished");
     }
-
-    public void start() {
-    	PrintingSynced ps = new PrintingSynced();
-        ps.printLabeledMsg(name, "start() called");
-        th = new Thread(this, name);
-        th.start();
-        ps.printLabeledMsg(name, "start() finished");
-    }
 }
-
