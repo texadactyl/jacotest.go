@@ -170,7 +170,7 @@ func InitGlobals(jvmName, jvmExe string, deadline_secs int, userXopts string) *G
 
 	global.JavacOptPrefix = "-Xlint:all -Werror"
 
-	if global.JvmName == "jacobin" {
+	if global.JvmExe != "java" {
 		global.JvmOptPrefix = "-ea"
 	} else {
 		global.JvmOptPrefix = "-ea -server"

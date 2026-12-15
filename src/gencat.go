@@ -1,3 +1,7 @@
+/*
+Generate the test case catalogue.
+*/
+
 package main
 
 import (
