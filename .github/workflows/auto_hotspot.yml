@@ -41,6 +41,7 @@ jobs:
         cd src
         go get github.com/mattn/go-sqlite3
         go build -o . -v ./...
+        go test .
         cd ..
         pwd
         ./src/jacotest -h

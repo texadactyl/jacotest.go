@@ -80,6 +80,7 @@ jobs:
         cd src
         go get
         go install -v .
+        go test .
         cd ..
         jacotest -h
 
