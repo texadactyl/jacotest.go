@@ -4,6 +4,7 @@ This file is a version history of Jacotest amendments.  Entries appear in versio
 | `Date` | `Version` | `Contents` |
 | :------------: | :---: | :--- |
 |<img width=90/>|<img width=60/>|<img width=600/>|
+| 2026-12-15 | 6.4.7 | Relaxed -j option to be anything. Values "hotspot" and "openjdk" still map to "java". |
 | 2026-12-13 | 6.4.6 | New test case extend-protected-init. |
 | 2026-12-12 | 6.4.5 | Test case threading-3 updated to omit extraneous yield calls. |
 | | | Jacotest -T implemented: run only the threading test cases. |

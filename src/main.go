@@ -203,11 +203,6 @@ func main() {
 			switch jvmName {
 			case "hotspot", "openjdk":
 				jvmExe = "java" // Hotspot JVM executable name
-			case "jacobin":
-				jvmExe = "jacobin" // jacobin JVM executable name
-			default:
-				logError("Unrecognizable JVM name: %s", jvmName)
-				showHelp()
 			}
 
 		case "-k":
