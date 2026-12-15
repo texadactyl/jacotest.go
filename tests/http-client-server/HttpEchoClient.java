@@ -10,7 +10,7 @@ import java.time.Duration;
 public class HttpEchoClient {
 
     private static final int SLEEP_TIME_MS = 300;
-    private static final int TOTAL_MESSAGES = 5;
+    private static final int TOTAL_MESSAGES = 10;
     private static final String MY_NAME = "HttpEchoClient";
     private static final boolean DEBUGGING = false;
 
