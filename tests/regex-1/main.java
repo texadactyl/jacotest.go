@@ -4,6 +4,7 @@ desc: Exercise java.util.regex Pattern, Matcher, MatchResult, and PatternSyntaxE
 keywords: regex, Pattern, Matcher, MatchResult, PatternSyntaxException, java.util.regex
 */
 
+import java.util.function.Function;
 import java.util.regex.Matcher;
 import java.util.regex.MatchResult;
 import java.util.regex.Pattern;
@@ -78,7 +79,9 @@ public class main {
         errorCount += Checkers.checker("find(3) group(1)", "a", m.group(1));
         errorCount += Checkers.checker("find(7) at end", false, m.reset("xxaa ab").find(7));
         errorCount += Checkers.checker("find(-1) throws", "IndexOutOfBoundsException",
-                thrown(() -> p.matcher("xxaa ab").find(-1)));
+                thrown(new Runnable() {
+                    public void run() { p.matcher("xxaa ab").find(-1); }
+                }));
 
         // ===== region() =====
         m.reset("xxaa ab").region(4, 7);
@@ -99,11 +102,15 @@ public class main {
         errorCount += Checkers.checker("replaceFirst", "xx<aa> ab", m.reset("xxaa ab").replaceFirst("<$1>"));
         errorCount += Checkers.checker("replaceAll no match", "xyz", m.reset("xyz").replaceAll("<$1>"));
         errorCount += Checkers.checker("replaceAll Function", "xxAA A",
-                m.reset("xxaa ab").replaceAll(r -> r.group(1).toUpperCase()));
+                m.reset("xxaa ab").replaceAll(new Function<MatchResult, String>() {
+                    public String apply(MatchResult r) { return r.group(1).toUpperCase(); }
+                }));
         errorCount += Checkers.checker("quoteReplacement", "\\$1", Matcher.quoteReplacement("$1"));
         errorCount += Checkers.checker("replaceAll literal $", "$1", m.reset("aaa").replaceAll(Matcher.quoteReplacement("$1")));
         errorCount += Checkers.checker("replaceAll bad group ref throws", "IndexOutOfBoundsException",
-                thrown(() -> p.matcher("aaa").replaceAll("$9")));
+                thrown(new Runnable() {
+                    public void run() { p.matcher("aaa").replaceAll("$9"); }
+                }));
 
         // ===== appendReplacement / appendTail =====
         StringBuilder sb = new StringBuilder();
@@ -162,18 +169,38 @@ public class main {
         errorCount += Checkers.checker("split on b+ [1]", "c", Pattern.compile("b+").split("abbcbd")[1]);
 
         // ===== Exceptions =====
-        errorCount += Checkers.checker("group() before find", "IllegalStateException", thrown(() -> p.matcher("aa").group()));
-        errorCount += Checkers.checker("start() before find", "IllegalStateException", thrown(() -> p.matcher("aa").start()));
+        errorCount += Checkers.checker("group() before find", "IllegalStateException",
+                thrown(new Runnable() {
+                    public void run() { p.matcher("aa").group(); }
+                }));
+        errorCount += Checkers.checker("start() before find", "IllegalStateException",
+                thrown(new Runnable() {
+                    public void run() { p.matcher("aa").start(); }
+                }));
         errorCount += Checkers.checker("group(3) out of range", "IndexOutOfBoundsException",
-                thrown(() -> { Matcher t = p.matcher("aa"); t.find(); t.group(3); }));
+                thrown(new Runnable() {
+                    public void run() { Matcher t = p.matcher("aa"); t.find(); t.group(3); }
+                }));
         errorCount += Checkers.checker("group(\"nope\") unknown name", "IllegalArgumentException",
-                thrown(() -> { Matcher t = p.matcher("aa"); t.find(); t.group("nope"); }));
+                thrown(new Runnable() {
+                    public void run() { Matcher t = p.matcher("aa"); t.find(); t.group("nope"); }
+                }));
         errorCount += Checkers.checker("group() after failed find", "IllegalStateException",
-                thrown(() -> { Matcher t = p.matcher("zzz"); t.find(); t.group(); }));
-        errorCount += Checkers.checker("compile unclosed group", "PatternSyntaxException", thrown(() -> Pattern.compile("(a")));
-        errorCount += Checkers.checker("compile dangling +", "PatternSyntaxException", thrown(() -> Pattern.compile("+a")));
+                thrown(new Runnable() {
+                    public void run() { Matcher t = p.matcher("zzz"); t.find(); t.group(); }
+                }));
+        errorCount += Checkers.checker("compile unclosed group", "PatternSyntaxException",
+                thrown(new Runnable() {
+                    public void run() { Pattern.compile("(a"); }
+                }));
+        errorCount += Checkers.checker("compile dangling +", "PatternSyntaxException",
+                thrown(new Runnable() {
+                    public void run() { Pattern.compile("+a"); }
+                }));
         errorCount += Checkers.checker("compile duplicate group name", "PatternSyntaxException",
-                thrown(() -> Pattern.compile("(?<w>a)(?<w>b)")));
+                thrown(new Runnable() {
+                    public void run() { Pattern.compile("(?<w>a)(?<w>b)"); }
+                }));
         errorCount += Checkers.checker("PatternSyntaxException.getIndex()", 2, thrown2());
 
         Checkers.theEnd(errorCount);
