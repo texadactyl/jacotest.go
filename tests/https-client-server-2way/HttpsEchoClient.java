@@ -35,8 +35,8 @@ public class HttpsEchoClient {
     }
     
     private SSLContext buildClientSslContext() throws IOException, GeneralSecurityException {
-        String trustStorePath = System.getProperty("test.truststore.path", main.DEFAULT_TRUSTSTORE_PATH);
-        char[] trustStorePass = System.getProperty("test.truststore.pass", main.DEFAULT_TRUSTSTORE_PASS).toCharArray();
+        String trustStorePath = System.getProperty("test.truststore.path", HttpsWorker.DEFAULT_TRUSTSTORE_PATH);
+        char[] trustStorePass = System.getProperty("test.truststore.pass", HttpsWorker.DEFAULT_TRUSTSTORE_PASS).toCharArray();
 
         KeyStore trustStore = KeyStore.getInstance("PKCS12");
         try (InputStream in = Files.newInputStream(Path.of(trustStorePath))) {

@@ -37,8 +37,8 @@ public class HttpsEchoServer {
     }
     
     private SSLContext buildServerSslContext() throws IOException, GeneralSecurityException {
-        String keyStorePath = System.getProperty("test.keystore.path", main.DEFAULT_KEYSTORE_PATH);
-        char[] keyStorePass = System.getProperty("test.keystore.pass", main.DEFAULT_KEYSTORE_PASS).toCharArray();
+        String keyStorePath = System.getProperty("test.keystore.path", HttpsWorker.DEFAULT_KEYSTORE_PATH);
+        char[] keyStorePass = System.getProperty("test.keystore.pass", HttpsWorker.DEFAULT_KEYSTORE_PASS).toCharArray();
 
         KeyStore keyStore = KeyStore.getInstance("PKCS12");
         try (InputStream in = Files.newInputStream(Path.of(keyStorePath))) {
