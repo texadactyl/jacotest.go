@@ -1,6 +1,6 @@
 # Jacotest Test Case Catalogue
 
-This file is a catalogue of Jacotest cases (335 total). Entries appear in case-insensitive order by test case name.
+This file is a catalogue of Jacotest cases (334 total). Entries appear in case-insensitive order by test case name.
 
 | Name | Description | Keywords |
 | :--- | :--- | :--- |
@@ -133,7 +133,6 @@ This file is a catalogue of Jacotest cases (335 total). Entries appear in case-i
 | `HELPERS` | Unit tests for the Jacotest HELPERS classes (Primes, Checkers, jj, jjSubProcessObject) including subprocess and exit paths. | HELPERS, Primes, Checkers, jj, jjSubProcessObject, subprocess, unit-test |
 | `hex-decode-numeric` | Test decoding hexadecimal strings into numeric values using Integer.decode in a loop. | Integer.decode, hex, decode, int, loop, String |
 | `hexxed` | Exercise java.util.HexFormat formatting, parsing, and bounds-checking exception cases. | HexFormat, java.util.HexFormat, formatHex, hex, byte, exception |
-| `http-client-server` | Exercise plain HTTP client-server communication using java.net.http and com.sun.net.httpserver. | http, HttpClient, HttpRequest, HttpResponse, HttpServer, test |
 | `https-client-getter-1way` | Fetch a URL over HTTPS using java.net.http.HttpClient, HttpRequest, and HttpResponse. | https, HttpClient, HttpRequest, HttpResponse, URI, java.net.http, network |
 | `https-client-server-1way` | Exercise HTTPS client-server communication using java.net.http and javax.net.ssl.SSLServerSocket. | https, ssl, tls, HttpClient, SSLServerSocket, SSLContext, test |
 | `https-client-server-2way` | Exercise HTTPS client-server communication using mutual authentication. | https, ssl, tls, HttpClient, SSLServerSocket, SSLContext, test |
