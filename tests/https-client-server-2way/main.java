@@ -13,10 +13,10 @@ public class main {
 
     private static final String MY_NAME = "main";
 
-    static final String DEFAULT_KEYSTORE_PATH = "server-keystore.p12";
-    static final String DEFAULT_KEYSTORE_PASS = "changeit";
-    static final String DEFAULT_TRUSTSTORE_PATH = "client-truststore.p12";
-    static final String DEFAULT_TRUSTSTORE_PASS = "changeit";
+    public static final String DEFAULT_KEYSTORE_PATH = "server-keystore.p12";
+    public static final String DEFAULT_KEYSTORE_PASS = "changeit";
+    public static final String DEFAULT_TRUSTSTORE_PATH = "client-truststore.p12";
+    public static final String DEFAULT_TRUSTSTORE_PASS = "changeit";
 
     private static int reserveEphemeralPort() throws IOException {
         try (ServerSocket probe = new ServerSocket(0)) {
