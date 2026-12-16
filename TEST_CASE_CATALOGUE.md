@@ -1,6 +1,6 @@
 # Jacotest Test Case Catalogue
 
-This file is a catalogue of Jacotest cases (334 total). Entries appear in case-insensitive order by test case name.
+This file is a catalogue of Jacotest cases (335 total). Entries appear in case-insensitive order by test case name.
 
 | Name | Description | Keywords |
 | :--- | :--- | :--- |
@@ -136,6 +136,7 @@ This file is a catalogue of Jacotest cases (334 total). Entries appear in case-i
 | `http-client-server` | Exercise plain HTTP client-server communication using java.net.http and com.sun.net.httpserver. | http, HttpClient, HttpRequest, HttpResponse, HttpServer, test |
 | `https-client-getter-1way` | Fetch a URL over HTTPS using java.net.http.HttpClient, HttpRequest, and HttpResponse. | https, HttpClient, HttpRequest, HttpResponse, URI, java.net.http, network |
 | `https-client-server-1way` | Exercise HTTPS client-server communication using java.net.http and javax.net.ssl.SSLServerSocket. | https, ssl, tls, HttpClient, SSLServerSocket, SSLContext, test |
+| `https-client-server-2way` | Exercise HTTPS client-server communication using mutual authentication. | https, ssl, tls, HttpClient, SSLServerSocket, SSLContext, test |
 | `iface-lorentz` | Exercise interface constants and methods by computing relativistic Lorentz factor time dilation. | interface, implements, lorentz, relativity, double, physics |
 | `iface-process-handle` | Exercise java.lang.ProcessHandle and ProcessHandle.Info interface methods for the current process. | ProcessHandle, ProcessHandle.Info, interface, process, system |
 | `iface-with-default-func` | Exercise an interface with default methods implemented by BronzeClass and verified via assertions. | interface, default-method, assert, var, BronzeClass |
