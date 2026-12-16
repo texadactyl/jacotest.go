@@ -24,6 +24,7 @@ import java.util.concurrent.RecursiveAction;
 public final class main {
 
 	static final String pathInputFile = "./reverse-complement.datatxt";
+	static final int maxLoops = 2000;
 
     static final ForkJoinPool fjPool = new ForkJoinPool();
 
@@ -72,31 +73,32 @@ public final class main {
     	TimeHelper tm = new TimeHelper();
     	tm.start();
     	
-        //final byte[] buf = new byte[System.in.available()];
-        //System.in.read(buf);
-        byte[] buf = FileUtilities.getAllBytes(pathInputFile);
-        
-        List<Reverse> tasks = new LinkedList<Reverse>();
+    	for (int j = 0; j < maxLoops; j++) {
+    	
+		    byte[] buf = FileUtilities.getAllBytes(pathInputFile);
+		    
+		    List<Reverse> tasks = new LinkedList<Reverse>();
 
-        for (int i = 0; i < buf.length; ) {
-            while (buf[i++] != '\n') ;
-            int data = i;
-            byte b;
-            while (i < buf.length && (b = buf[i++]) != '>') {
-                buf[i-1] = map[b];
-            }
-            Reverse task = new Reverse(buf, data, i - 2);
-            fjPool.execute(task);
-            tasks.add(task);
-        }
-        for (Reverse task : tasks) {
-            task.join();
+		    for (int i = 0; i < buf.length; ) {
+		        while (buf[i++] != '\n') ;
+		        int data = i;
+		        byte b;
+		        while (i < buf.length && (b = buf[i++]) != '>') {
+		            buf[i-1] = map[b];
+		        }
+		        Reverse task = new Reverse(buf, data, i - 2);
+		        fjPool.execute(task);
+		        tasks.add(task);
+		    }
+		    for (Reverse task : tasks) {
+		        task.join();
+		    }
+        
         }
 
-        System.out.write(buf);
-        
-        tm.stop();
         tm.report();
+        System.out.println("Loops: " + maxLoops);
+        
         Checkers.theEnd(0);
     }
 }
