@@ -19,7 +19,7 @@ import javax.net.ssl.TrustManagerFactory;
 public class HttpsEchoClient {
 
     private static final int SLEEP_TIME_MS = 300;
-    private static final int TOTAL_MESSAGES = 5;
+    private static final int TOTAL_MESSAGES = 10;
     private static final String MY_NAME = "HttpsEchoClient";
     private static final boolean DEBUGGING = false;
 
