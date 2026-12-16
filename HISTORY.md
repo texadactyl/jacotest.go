@@ -5,6 +5,7 @@ This file is a version history of Jacotest amendments.  Entries appear in versio
 | :------------: | :---: | :--- |
 |<img width=90/>|<img width=60/>|<img width=600/>|
 | 2026-12-15 | 6.5.0 | Merged 3 options (-b, -T, -1) into one (-g prefix|exact). |
+| | | Renamed http test cases to reflect 1-way tls (2-way is coming). |
 | 2026-12-15 | 6.4.7 | Relaxed -j option to be anything. Values "hotspot" and "openjdk" still map to "java". |
 | | | Take the INVOKEDYNAMIC out of test case regex-1. |
 | | | Fix bugs in test case sockets. |
