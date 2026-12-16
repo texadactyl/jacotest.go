@@ -1,5 +1,5 @@
 /*Jacotest-Catalogue
-name: https-echo
+name: https-client-server-1way
 desc: Exercise HTTPS client-server communication using java.net.http and javax.net.ssl.SSLServerSocket.
 keywords: https, ssl, tls, HttpClient, SSLServerSocket, SSLContext, test
 */

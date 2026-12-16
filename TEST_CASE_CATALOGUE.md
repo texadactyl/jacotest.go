@@ -133,9 +133,9 @@ This file is a catalogue of Jacotest cases (334 total). Entries appear in case-i
 | `HELPERS` | Unit tests for the Jacotest HELPERS classes (Primes, Checkers, jj, jjSubProcessObject) including subprocess and exit paths. | HELPERS, Primes, Checkers, jj, jjSubProcessObject, subprocess, unit-test |
 | `hex-decode-numeric` | Test decoding hexadecimal strings into numeric values using Integer.decode in a loop. | Integer.decode, hex, decode, int, loop, String |
 | `hexxed` | Exercise java.util.HexFormat formatting, parsing, and bounds-checking exception cases. | HexFormat, java.util.HexFormat, formatHex, hex, byte, exception |
-| `http-echo` | Exercise plain HTTP client-server communication using java.net.http and com.sun.net.httpserver. | http, HttpClient, HttpRequest, HttpResponse, HttpServer, test |
-| `https-client-getter` | Fetch a URL over HTTPS using java.net.http.HttpClient, HttpRequest, and HttpResponse. | https, HttpClient, HttpRequest, HttpResponse, URI, java.net.http, network |
-| `https-echo` | Exercise HTTPS client-server communication using java.net.http and javax.net.ssl.SSLServerSocket. | https, ssl, tls, HttpClient, SSLServerSocket, SSLContext, test |
+| `http-client-server` | Exercise plain HTTP client-server communication using java.net.http and com.sun.net.httpserver. | http, HttpClient, HttpRequest, HttpResponse, HttpServer, test |
+| `https-client-getter-1way` | Fetch a URL over HTTPS using java.net.http.HttpClient, HttpRequest, and HttpResponse. | https, HttpClient, HttpRequest, HttpResponse, URI, java.net.http, network |
+| `https-client-server-1way` | Exercise HTTPS client-server communication using java.net.http and javax.net.ssl.SSLServerSocket. | https, ssl, tls, HttpClient, SSLServerSocket, SSLContext, test |
 | `iface-lorentz` | Exercise interface constants and methods by computing relativistic Lorentz factor time dilation. | interface, implements, lorentz, relativity, double, physics |
 | `iface-process-handle` | Exercise java.lang.ProcessHandle and ProcessHandle.Info interface methods for the current process. | ProcessHandle, ProcessHandle.Info, interface, process, system |
 | `iface-with-default-func` | Exercise an interface with default methods implemented by BronzeClass and verified via assertions. | interface, default-method, assert, var, BronzeClass |

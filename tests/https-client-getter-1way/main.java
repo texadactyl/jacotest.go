@@ -1,5 +1,5 @@
 /*Jacotest-Catalogue
-name: https-client-getter
+name: https-client-getter-1way
 desc: Fetch a URL over HTTPS using java.net.http.HttpClient, HttpRequest, and HttpResponse.
 keywords: https, HttpClient, HttpRequest, HttpResponse, URI, java.net.http, network
 */

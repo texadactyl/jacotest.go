@@ -1,5 +1,5 @@
 /*Jacotest-Catalogue
-name: http-echo
+name: http-client-server
 desc: Exercise plain HTTP client-server communication using java.net.http and com.sun.net.httpserver.
 keywords: http, HttpClient, HttpRequest, HttpResponse, HttpServer, test
 */
