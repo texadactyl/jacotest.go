@@ -4,7 +4,7 @@
 name: One Test Case - Jacobin
 
 env:
-  TEST_CASE: final-static
+  TEST_CASE: crypto-G-tls-one-way
   
 on:
   workflow_dispatch:
