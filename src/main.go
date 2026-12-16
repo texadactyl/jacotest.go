@@ -23,11 +23,14 @@ func showHelp() {
 	_ = InitGlobals("dummy", "dummy", 0, "")
 	name := filepath.Base(os.Args[0])
 	ShowExecInfo(name)
-	fmt.Printf("\nUsage:  %s  [ options ]\n\nwhere\n", name)
-	fmt.Printf("\t-b : Only process the benchmark-* test cases.\n")
-	fmt.Printf("\t-c : Compile all the test cases.\n")
-	fmt.Printf("\t-f N TC : Create an output CSV file from the last N results for test case TC. N=0 means all results\n")
+	fmt.Printf("\nUsage:  %s  [ options ]\n\nwhere:\n", name)
+	fmt.Printf("\t-c : Compile all/selected test cases.\n")
+	fmt.Printf("\t-x : Execute all/selected test cases.\n")
+	fmt.Printf("\t     Specifying -x implies parameter -r 1.\n")
+	fmt.Printf("\t-g prefix : Compile or execute only the test cases that match the specified prefix.\n")
 	fmt.Printf("\t-h : This display.\n")
+	fmt.Printf("\nLess common options:\n")
+	fmt.Printf("\t-f N TC : Create an output CSV file from the last N results for test case TC. N=0 means all results\n")
 	fmt.Printf("\t-j name : This is the JVM to use in executing all test cases. Default: jacobin.\n")
 	fmt.Printf("\t     Other JVM names recognized:\n")
 	fmt.Printf("\t     * hotspot, openjdk : Hotspot JVM (aka Open JDK JVM)\n")
@@ -43,14 +46,10 @@ func showHelp() {
 	fmt.Printf("\t-r 4 : Generate a test case class file checksum CSV file.\n")
 	fmt.Printf("\t-s : Delete database records of non-existing test cases (test cases that were previously renamed or removed).\n")
 	fmt.Printf("\t-t num : This is the timeout value of num seconds in executing each test case.  Default: 60.\n")
-	fmt.Printf("\t-T : Only process the threading-* test cases.\n")
 	fmt.Printf("\t-u : JVM options when -x is specified.\n")
 	fmt.Printf("\t-v : Verbose logging.\n")
 	fmt.Printf("\t-X num : Execute the first num test cases.\n")
-	fmt.Printf("\t-x : Execute all test cases.\n")
-	fmt.Printf("\t     Specifying -x implies parameter -r 1.\n")
 	fmt.Printf("\t-z : Remove the most recent result for all test cases.\n")
-	fmt.Printf("\t-1 TC : Only process the specified test case (TC).\n")
 	fmt.Print("\n")
 	os.Exit(0)
 }
@@ -113,6 +112,7 @@ func main() {
 	userXopts := ""
 	numTestCases := 0
 	tcName := "Rubbish!"
+	tcPrefix := "Rubbish!"
 	tcMaxCount := -42
 
 	// Flags.
@@ -124,9 +124,7 @@ func main() {
 	flagFailedPassed := false     // -r 2 option
 	flagGenCat := false           // -k option
 	flagMdReport := false         // -M option
-	flagOne := false              // -1 TC option
-	flagOnlyBenchmark := false    // -b option
-	flagOnlyThreading := false    // -T option
+	flagOnlyPrefixed := false     // -g prefix option
 	flagPlodder := false          // -p option
 	flagPrintMostRecent := false  // -r 3 option
 	flagRenameTestCase := false   // -n oldName newName
@@ -165,9 +163,6 @@ func main() {
 	for ii := 0; ii < len(Args); ii++ {
 		switch Args[ii] {
 
-		case "-b":
-			flagOnlyBenchmark = true
-
 		case "-c":
 			flagCompile = true
 
@@ -192,6 +187,15 @@ func main() {
 			DBOpen()
 			DBGenerateTestCaseCsv(count, testCaseName)
 			os.Exit(0)
+
+		case "-g":
+			flagOnlyPrefixed = true
+			ii++
+			if ii >= len(Args) {
+				logError("Missing -g argument for test case name prefix")
+				showHelp()
+			}
+			tcPrefix = Args[ii]
 
 		case "-h":
 			showHelp()
@@ -278,9 +282,6 @@ func main() {
 		case "-s":
 			flagDeleteObsolete = true
 
-		case "-T":
-			flagOnlyThreading = true
-
 		case "-t": // Deadline in seconds requested
 			ii += 1
 			deadlineSecs, err = strconv.Atoi(Args[ii])
@@ -316,15 +317,6 @@ func main() {
 
 		case "-z": // Delete the most recent test result for each test case.
 			flagDeleteMostRecent = true
-
-		case "-1":
-			ii++
-			if ii >= len(Args) {
-				logError("Missing -1 argument (test case name)")
-				showHelp()
-			}
-			flagOne = true
-			tcName = Args[ii]
 
 		default:
 			logError("Unrecognizable argument: %s", Args[ii])
@@ -469,23 +461,11 @@ func main() {
 			// Get the test case name.
 			testCaseName := entry.Name()
 
-			// Check if we are only processing benchmark test cases.
-			if flagOnlyBenchmark {
-				if !strings.HasPrefix(testCaseName, "benchmark") {
+			// Check if we are only processing test cases with a common prefix.
+			if flagOnlyPrefixed {
+				if !strings.HasPrefix(testCaseName, tcPrefix) {
 					continue
 				}
-			}
-
-			// Check if we are only processing threading test cases.
-			if flagOnlyThreading {
-				if !strings.HasPrefix(testCaseName, "threading") {
-					continue
-				}
-			}
-
-			// If just doing one test case and the name doesn't match, skip it.
-			if flagOne && testCaseName != tcName {
-				continue
 			}
 
 			//  Get the full path of the test case directory.
@@ -600,12 +580,12 @@ func main() {
 		showResults("Execution failure", errExecutionNames, outHandle, false)
 
 		// Phases 2 and 3 - Show failures grouped by error category.
-		if !flagOne {
+		if !flagOnlyPrefixed {
 			counterErrCases += Phases2And3(tblErrCases, outHandle)
 		}
 
 		// Discrepancies in error total?
-		if !flagOne && len(errExecutionNames) != counterErrCases {
+		if !flagOnlyPrefixed && len(errExecutionNames) != counterErrCases {
 			logSkip()
 			writeOutputText(outHandle, " ")
 			infoMsg := fmt.Sprintf("*** WARNING: Number of error cases = %d but total from fail-categories = %d",
@@ -644,22 +624,22 @@ func main() {
 	} // if global.FlagExecute || global.FlagCompile
 
 	// Print the last-2-results report?
-	if !flagOne && global.FlagTwoMostRecent {
+	if !flagOnlyPrefixed && global.FlagTwoMostRecent {
 		DBPrtChanges()
 	}
 
 	// Print the last result of every test case?
-	if !flagOne && global.FlagPrintMostRecent {
+	if !flagOnlyPrefixed && global.FlagPrintMostRecent {
 		DBPrintMostRecent()
 	}
 
 	// Print the checksums of all the class files?
-	if !flagOne && global.FlagClassChecksum {
+	if !flagOnlyPrefixed && global.FlagClassChecksum {
 		classChecksum(csvFullPath, testsTreeTop)
 	}
 
 	// Delete the most recent test result for each test case?
-	if !flagOne && global.FlagDeleteMostRecent {
+	if !flagOnlyPrefixed && global.FlagDeleteMostRecent {
 		DBDeleteMostRecent()
 	}
 
