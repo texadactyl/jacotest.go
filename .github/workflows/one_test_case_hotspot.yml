@@ -36,6 +36,10 @@ jobs:
         distribution: 'microsoft'
         java-version: '21'
         
+    - name: Check cacerts format
+      shell: bash
+      run: xxd -l 4 "$JAVA_HOME/lib/security/cacerts"
+
     - name: Run Test Case - Not Window
       shell: bash
       if: runner.os != 'Windows'

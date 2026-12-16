@@ -62,6 +62,10 @@ jobs:
         distribution: 'oracle'
         java-version: '21'
 
+    - name: Check cacerts format
+      shell: bash
+      run: xxd -l 4 "$JAVA_HOME/lib/security/cacerts"
+
     - name: Setup JDK (Windows on ARM64 only)
       if: runner.arch == 'ARM64' && runner.os == 'Windows'
       uses: actions/setup-java@v6

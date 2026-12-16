@@ -24,7 +24,7 @@ public class main {
 	final static String TLS_URL = "github.com";
 	final static int TLS_PORT = 443;
 	final static int SLEEP_TIME = 2000; // milliseconds
-	static boolean handShakeFinished = false;
+	static volatile boolean handShakeFinished = false;
 
 	public static class MyHandshakeCompletedListener implements HandshakeCompletedListener {
 
