@@ -4,6 +4,7 @@ This file is a version history of Jacotest amendments.  Entries appear in versio
 | `Date` | `Version` | `Contents` |
 | :------------: | :---: | :--- |
 |<img width=90/>|<img width=60/>|<img width=600/>|
+| 2026-12-17 | 6.5.1 | New test case: mersenne-primes. |
 | 2026-12-15 | 6.5.0 | Merged 3 options (-b, -T, -1) into one (-g prefix/exact). |
 | | | Renamed http test cases to reflect 1-way tls (2-way is coming). |
 | | | New test case: https-client-server-2way. |
