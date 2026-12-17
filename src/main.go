@@ -82,7 +82,8 @@ func showResults(category string, arrayNames []string, outHandle *os.File, showL
 		if arrayCount > 1 {
 			suffix = suffix + "s"
 		}
-		logger("%s errors in %d %s", category, arrayCount, suffix)
+		msg := fmt.Sprintf("%s errors in %d %s", category, arrayCount, suffix)
+		logger(msg)
 		writeOutputText(outHandle, "\n"+msg)
 		if showList {
 			for _, name := range arrayNames {
