@@ -88,13 +88,13 @@ func showResults(category string, arrayNames []string, outHandle *os.File, showL
 		if showList {
 			for _, name := range arrayNames {
 				msg = fmt.Sprintf("	 %s", name)
-				logger("%s", msg)
+				logger(msg)
 				writeOutputText(outHandle, msg)
 			}
 		}
 	} else {
 		msg = fmt.Sprintf("No %s errors", category)
-		logger("%s", msg)
+		logger(msg)
 		writeOutputText(outHandle, "\n"+msg)
 	}
 }
