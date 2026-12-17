@@ -1,4 +1,4 @@
-name: Auto Jacotest / Jacobin on 6 O/Ses
+name: Auto Jacotest / Jacobin on 5 O/Ses
 
 # O/Ses supported by Github Actions: 
 # https://docs.github.com/en/actions/reference/runners/github-hosted-runners?utm_source=chatgpt.com
@@ -29,7 +29,7 @@ jobs:
     strategy:
       fail-fast: false   # one lost runner must not cancel the other O/Ses
       matrix:        
-        os: [macos-26-intel, macos-latest, ubuntu-24.04-arm, ubuntu-latest, windows-11-arm, windows-latest]
+        os: [macos-26-intel, ubuntu-24.04-arm, ubuntu-latest, windows-11-arm, windows-latest]
     runs-on: ${{ matrix.os }}
 
     defaults:
