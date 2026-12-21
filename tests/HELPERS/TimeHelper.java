@@ -32,11 +32,11 @@ public final class TimeHelper {
 
     @Override
     public String toString() {
-        return format(elapsedMillis());
+        return formatMSec(elapsedMillis());
     }
 
     /** Format a millisecond duration as hh:mm:ss.d, mm:ss.d or ss.d. */
-    public String format(long ms) {
+    public String formatMSec(long ms) {
         if (ms < 0) ms = 0;
         long tenths = (ms / 100) % 10;
         long totalSec = ms / 1000;
@@ -59,6 +59,12 @@ public final class TimeHelper {
     public void report() {
 		String et = toString();
 		System.out.println("\nTimeHelper report: elapsed time = " + et);
+    }
+
+	/** User prefix report of elapsed time. */    
+    public void report(String prefix) {
+		String et = toString();
+		System.out.printf("%s: elapsed time = %s\n", prefix, et);
     }
 
 }

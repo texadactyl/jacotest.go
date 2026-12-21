@@ -135,9 +135,9 @@ public class main {
         tm.stop();
         long et = tm.elapsedMillis();
         errorCount += Checkers.checker("TimeHelper et < 2 sec", true, et < 2000L);
-        errorCount += Checkers.checker("TimeHelper ss.d", "01.2 (sec)", tm.format(1_234));
-        errorCount += Checkers.checker("TimeHelper mm:ss.d", "01:15.4 (mm:ss.d)", tm.format(75_400));
-        errorCount += Checkers.checker("TimeHelper hh:mm:ss.d", "01:02:05.9 (hh:mm:ss.d)", tm.format(3_725_900));
+        errorCount += Checkers.checker("TimeHelper ss.d", "01.2 (sec)", tm.formatMSec(1_234));
+        errorCount += Checkers.checker("TimeHelper mm:ss.d", "01:15.4 (mm:ss.d)", tm.formatMSec(75_400));
+        errorCount += Checkers.checker("TimeHelper hh:mm:ss.d", "01:02:05.9 (hh:mm:ss.d)", tm.formatMSec(3_725_900));
         
         // The End with error count.
         if (tempFile.delete())
