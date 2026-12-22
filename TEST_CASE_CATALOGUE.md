@@ -1,6 +1,6 @@
 # Jacotest Test Case Catalogue
 
-This file is a catalogue of Jacotest cases (334 total). Entries appear in case-insensitive order by test case name.
+This file is a catalogue of Jacotest cases (337 total). Entries appear in case-insensitive order by test case name.
 
 | Name | Description | Keywords |
 | :--- | :--- | :--- |
@@ -86,12 +86,14 @@ This file is a catalogue of Jacotest cases (334 total). Entries appear in case-i
 | `date-time` | Demonstrate and verify java.time LocalDateTime, ZonedDateTime, LocalDate, Instant, Duration, formatting, and time zone conversions. | java.time, LocalDateTime, ZonedDateTime, LocalDate, Instant, Duration, DayOfWeek |
 | `db-sqlite` | Exercise SQLite database client operations via subordinate org.jacotest.dbclient and subprocess execution. | sqlite, database, dbclient, subprocess, sql |
 | `dedupe-hacked` | Find duplicate files using file sizes and CRC-32 checksums across multiple helper classes. | dedupe, duplicate-files, CRC32, FileChecksum, FileSizer, io |
+| `dsp-computations` | Several DSP computations. | DSP, time domain, frequency domain, statistics, fourier, FFT, Chebyshev, filter, neural network |
 | `edigits` | Compute and verify the first 100 digits of Euler number e using java.math.BigInteger. | e, digits, BigInteger, math, java.math.BigInteger |
 | `emission-line-spectra` | Process atomic emission line spectra from an element table using Discharge helper class. | spectra, emission-line, Discharge, physics, double |
 | `emission-line-spectra-nofuncs` | Read and process atomic emission line spectra from a file using BufferedReader, FileReader, and StringTokenizer without helper classes. | spectra, emission-line, BufferedReader, FileReader, StringTokenizer, double, io |
 | `enum-inside` | Exercise an enum (Color) declared inside a class. | enum, Color, inner-enum |
 | `enum-outside` | Exercise an enum (Color) declared outside any class. | enum, Color, top-level-enum |
 | `enum-simple` | Exercise basic enum declaration, constants, and operations. | enum, Color |
+| `zeta-complex` | Compute the complex-valued zeta function over a range of complex input.. | zeta, zero, complex, Euler-Maclaurin, Basel Problem |
 | `ex-catch-assertion-error` | Test throwing and catching java.lang.AssertionError triggered by a failing assert statement. | assert, AssertionError, exception, try-catch |
 | `ex-catch-big-integer` | Test catching ArithmeticException when dividing a BigInteger by zero. | BigInteger, ArithmeticException, divide, exception, try-catch |
 | `ex-catch-called-func-parseint` | Test catching NumberFormatException thrown by Integer.parseInt inside a called helper method. | Integer.parseInt, NumberFormatException, exception, try-catch, stack-unwinding |
@@ -243,6 +245,7 @@ This file is a catalogue of Jacotest cases (334 total). Entries appear in case-i
 | `math-context` | Exercise java.math.MathContext precision and all java.math.RoundingMode values with BigDecimal. | MathContext, RoundingMode, BigDecimal, java.math, precision, rounding |
 | `math-in-java-source` | Exercise pure-Java math functions implemented in subordinate MathLite class. | MathLite, math, double, floating-point |
 | `merkletrees` | Construct and verify binary Merkle trees recursively. | merkle-tree, tree, recursion, var, hash |
+| `mersenne-primes` | Run the Lucas–Lehmer Test (LTT) on a range of numbers, picking out the Mersenne prime numbers. | Lucas–Lehmer, LTT, Mersenne, prime, math |
 | `miller-rabin-test` | Exercise the Miller-Rabin probabilistic primality test using BigInteger and Random. | Miller-Rabin, primality, prime, BigInteger, Random, math |
 | `natives-double` | Exercise Double native bit-conversion methods (doubleToLongBits, doubleToRawLongBits, longBitsToDouble). | Double, double, long, native, bits, floating-point |
 | `natives-float` | Exercise Float native bit-conversion methods (floatToIntBits, floatToRawIntBits, intBitsToFloat). | Float, float, int, native, bits, floating-point |

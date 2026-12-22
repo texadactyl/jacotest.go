@@ -4,6 +4,7 @@ This file is a version history of Jacotest amendments.  Entries appear in versio
 | `Date` | `Version` | `Contents` |
 | :------------: | :---: | :--- |
 |<img width=90/>|<img width=60/>|<img width=600/>|
+| 2026-12-22 | 6.5.3 | New test case: euler-maclaurin. |
 | 2026-12-21 | 6.5.2 | New test case: dsp-computations. |
 | 2026-12-17 | 6.5.1 | New test case: mersenne-primes. |
 | | | New Python script py/compare_et.py. |

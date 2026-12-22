@@ -21,18 +21,13 @@ import java.util.concurrent.TimeUnit;
 public class main {
 
     private static final int MIN_DEPTH = 4;
+    private static final int MAX_DEPTH = 16; // TODO: will be 21 when Jacobin is able
     private static final ExecutorService EXECUTOR_SERVICE = 
         Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
 
     public static void main(final String[] args) throws Exception {
-    	// int n = 0;
-        int n = 21; // instead of passing n on the command line
-        if (0 < args.length) {
-            n = Integer.parseInt(args[0]);
-        }
 
-        final int maxDepth = n < (MIN_DEPTH + 2) ? MIN_DEPTH + 2 : n;
-        final int stretchDepth = maxDepth + 1;
+        final int stretchDepth = MAX_DEPTH + 1;
 
         System.out.println("stretch tree of depth " + stretchDepth + "\t check: " 
            + bottomUpTree( stretchDepth).itemCheck());
@@ -40,22 +35,25 @@ public class main {
         TimeHelper tm = new TimeHelper();
         tm.start();
 
-        final TreeNode longLivedTree = bottomUpTree(maxDepth);
+        final TreeNode longLivedTree = bottomUpTree(MAX_DEPTH);
 
-        final String[] results = new String[(maxDepth - MIN_DEPTH) / 2 + 1];
+        final String[] results = new String[(MAX_DEPTH - MIN_DEPTH) / 2 + 1];
 
-        for (int d = MIN_DEPTH; d <= maxDepth; d += 2) {
+        for (int d = MIN_DEPTH; d <= MAX_DEPTH; d += 2) {
             final int depth = d;
-            EXECUTOR_SERVICE.execute(() -> {
-                int check = 0;
+            EXECUTOR_SERVICE.execute(new Runnable() {
+                @Override
+                public void run() {
+                    int check = 0;
 
-                final int iterations = 1 << (maxDepth - depth + MIN_DEPTH);
-                for (int i = 1; i <= iterations; ++i) {
-                    final TreeNode treeNode1 = bottomUpTree(depth);
-                    check += treeNode1.itemCheck();
+                    final int iterations = 1 << (MAX_DEPTH - depth + MIN_DEPTH);
+                    for (int i = 1; i <= iterations; ++i) {
+                        final TreeNode treeNode1 = bottomUpTree(depth);
+                        check += treeNode1.itemCheck();
+                    }
+                    results[(depth - MIN_DEPTH) / 2] =
+                       iterations + "\t trees of depth " + depth + "\t check: " + check;
                 }
-                results[(depth - MIN_DEPTH) / 2] = 
-                   iterations + "\t trees of depth " + depth + "\t check: " + check;
             });
         }
 
@@ -66,7 +64,7 @@ public class main {
             System.out.println(str);
         }
 
-        System.out.println("long lived tree of depth " + maxDepth + 
+        System.out.println("long lived tree of depth " + MAX_DEPTH + 
             "\t check: " + longLivedTree.itemCheck());
         
 		tm.stop();
