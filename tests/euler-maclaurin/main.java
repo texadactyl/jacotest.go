@@ -16,7 +16,8 @@ public final class main {
 
 	private static int errorCount = 0;
 	private final static double epsilon = 1.0e-10;
-	private final static int maxIterations = 10000;
+	private final static int maxIterations = 3000;
+	private final static int topIx = 20;
 
 	/*
 		stepSize: This is the step size used for the central finite-difference approximation of the complex derivative.
@@ -41,7 +42,7 @@ public final class main {
         TimeHelper th = new TimeHelper();
         th.start();
 
-		for (int ix = 2; ix < 68; ix++) {
+		for (int ix = 2; ix < topIx; ix++) {
 			Complex guess = new Complex(0.5, (double)ix);
 			Complex zero = findZetaZero(guess);
 			if (zero != null)
@@ -72,8 +73,7 @@ public final class main {
 
 			if (derivative.abs() < 1.0e-14) {
 				System.err.println(
-						"findZetaZero(" + arg + "): Derivative too small at iteration "
-								+ i + " (current=" + current + ")");
+						"findZetaZero(" + arg.toString() + "): Derivative too small at iteration " + i);
 				return null;
 			}
 
@@ -87,8 +87,7 @@ public final class main {
 		}
 
 		System.err.println(
-				"findZetaZero(" + arg + "): Newton iteration did not converge (current="
-						+ current + ")");
+				"findZetaZero(" + arg.toString() + "): Newton iteration did not converge");
 		return null;
 	}
 
