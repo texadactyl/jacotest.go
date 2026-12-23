@@ -50,7 +50,6 @@ public class main {
         }
         for (int i = 0; i < WORKERS.length; i++) {
             WORKERS[i] = new NucleotideSelector();
-            WORKERS[i].setDaemon(true);
             WORKERS[i].start();
         }
        //try (OutputStream writer = System.out) {

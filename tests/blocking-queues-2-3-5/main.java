@@ -38,35 +38,37 @@ public class main {
     // Function startup:
     // * Create a thread receiving an input value and multiply it by the startup factor.
     // * Return the 2 created channels to the caller.
-    static class CreateServerThread {
+	static class CreateServerThread {
 
-        public static Channel[] startup(long factor) {
-            Channel input = new Channel(CHANNEL_CAPACITY);
-            Channel output = new Channel(CHANNEL_CAPACITY);
+		public static Channel[] startup(final long factor) {
+		    final Channel input = new Channel(CHANNEL_CAPACITY);
+		    final Channel output = new Channel(CHANNEL_CAPACITY);
 
-            // Define a channel server based on the initial factor.
-            Thread th = new Thread(() -> {
-                try {
-                    while (true) {
-                        long value = input.receive();
-                        // Stop request?
-                        if (value < 1L)
-                            return; // Yes. Conclude this thread.
-                        output.send(value * factor);
-                    }
-                } catch (InterruptedException ex) {
-                    Thread.currentThread().interrupt();
-                }
-            }
-            );
+		    // Define a channel server based on the initial factor.
+		    Thread th = new Thread(new Runnable() {
+		        @Override
+		        public void run() {
+		            try {
+		                while (true) {
+		                    long value = input.receive();
+		                    // Stop request?
+		                    if (value < 1L)
+		                        return; // Yes. Conclude this thread.
+		                    output.send(value * factor);
+		                }
+		            } catch (InterruptedException ex) {
+		                Thread.currentThread().interrupt();
+		            }
+		        }
+		    });
 
-            // Start the thread.
-            th.start();
+		    // Start the thread.
+		    th.start();
 
-            // Return the 2 channels to caller.
-            return new Channel[]{input, output};
-        }
-    }
+		    // Return the 2 channels to caller.
+		    return new Channel[]{input, output};
+		}
+	}
 
     // Helper function to find the minimum value in an array of longs.
     static long minimum(long[] values) {
