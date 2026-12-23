@@ -54,10 +54,20 @@ public class main {
         double rHillEarth = rHill(aEarth, mSun, mEarth);
         double rHillMars = rHill(aMars, mSun, mMars);
         
-        // Define function references
-        Function l1Function = main::solveL1;
-        Function l2Function = main::solveL2;
-        
+        // Define L1 and L2 functions.
+        Function l1Function = new Function() {
+            @Override
+            public double evaluate(double d, double R, double M1, double M2) {
+                return solveL1(d, R, M1, M2);
+            }
+        };
+        Function l2Function = new Function() {
+            @Override
+            public double evaluate(double d, double R, double M1, double M2) {
+                return solveL2(d, R, M1, M2);
+            }
+        };
+                        
         // For Earth:
         double rL1Earth = brentq(l1Function, rLow, rHigh, aEarth, mSun, mEarth);
         double rL2Earth = brentq(l2Function, rLow, rHigh, aEarth, mSun, mEarth);
