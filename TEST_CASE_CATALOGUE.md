@@ -224,11 +224,11 @@ This file is a catalogue of Jacotest cases (337 total). Entries appear in case-i
 | `jar-zip-1` | Test loading Calculator1 from a JAR file and Calculator2 from a ZIP archive on the classpath. | jar, zip, classpath, Calculator1, Calculator2 |
 | `jar-zip-2` | Test loading and invoking 8 packaged Calculator classes distributed across JAR and ZIP archives. | jar, zip, classpath, Calculator, package |
 | `jar-zip-3` | Test loading and executing 8 packaged Calculator classes from JAR and ZIP archives. | jar, zip, classpath, Calculator, package |
-| `java-21-enhancements` | Exercise Java 21 LTS features including Record Patterns (JEP 440), pattern matching, sequenced collections, and KEM/crypto APIs. | java21, record-patterns, JEP-440, KeyPairGenerator, pattern-matching |
 | `java-javap` | Implement and exercise a Java-based classfile disassembler/inspector (javap) analyzing compiled class bytes. | javap, classfile, bytecode, Files, Paths, ArrayList |
 | `java-logging` | Exercise java.util.logging with Logger, ConsoleHandler, FileHandler, custom MyFilter, and custom MyFormatter. | logging, Logger, ConsoleHandler, FileHandler, Filter, Formatter, java.util.logging |
 | `java-logging-basic` | Exercise basic java.util.logging.Logger and Level message logging. | logging, Logger, Level, java.util.logging |
 | `java17-enhancements` | Exercise Java 17 features including RandomGenerator, RandomGeneratorFactory, IntStream, and InstantSource. | java17, RandomGenerator, RandomGeneratorFactory, IntStream, Arrays |
+| `java-21-enhancements` | Exercise Java 21 LTS features including Record Patterns (JEP 440), pattern matching, sequenced collections, and KEM/crypto APIs. | java21, record-patterns, JEP-440, KeyPairGenerator, pattern-matching |
 | `jj-field-static` | Test accessing static final primitive and reference fields using Jacotest jj helpers. | jj, static, final, fields, boolean, byte |
 | `jj-field-static-2` | Test accessing static final array and String fields using Jacotest jj helpers. | jj, static, final, fields, array, String, byte, int |
 | `jj-subprocess-1` | Exercise spawning and inspecting child subprocesses using jjSubProcessObject. | jj, jjSubProcessObject, subprocess, process, java.io |
