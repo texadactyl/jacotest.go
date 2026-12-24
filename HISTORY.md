@@ -4,6 +4,7 @@ This file is a version history of Jacotest amendments.  Entries appear in versio
 | `Date` | `Version` | `Contents` |
 | :------------: | :---: | :--- |
 |<img width=90/>|<img width=60/>|<img width=600/>|
+| 2026-12-24 | 6.5.5 | Renamed test case java-21-enhancements --> java21-enhancements. |
 | 2026-12-23 | 6.5.4 | Removed lambda functions from test cases: blocking-queues-2-3-5 and benchmark-game-fasta. |
 | 2026-12-22 | 6.5.3 | New test case: euler-maclaurin. |
 | 2026-12-21 | 6.5.2 | New test case: dsp-computations. |
