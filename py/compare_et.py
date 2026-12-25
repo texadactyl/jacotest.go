@@ -66,8 +66,8 @@ def fmt(secs):
 
 
 def main():
-    hot_path = sys.argv[1] if len(sys.argv) > 1 else "hotspot.log"
-    jac_path = sys.argv[2] if len(sys.argv) > 2 else "jacobin.log"
+    hot_path = sys.argv[1] if len(sys.argv) > 1 else "hotspot.txt"
+    jac_path = sys.argv[2] if len(sys.argv) > 2 else "jacobin.txt"
     out_path = sys.argv[3] if len(sys.argv) > 3 else "et_comparison.csv"
 
     hot_pass, hot_timeouts = parse_log(hot_path)
@@ -76,7 +76,7 @@ def main():
     rows = 0
     with open(out_path, "w", newline="", encoding="utf-8") as out:
         w = csv.writer(out, lineterminator="\n")
-        w.writerow(["Test Case", "Hotspot ET", "Jacobin ET", "Ratio (Jacobin/Hotspot)"])
+        w.writerow(["Test Case", "Hotspot ET (s)", "Jacobin ET (s)", "Ratio (Jacobin/Hotspot)"])
         for name, jsecs in jac_pass.items():  # keeps Jacobin log order
             ratio = ""  # blank unless Hotspot has a usable elapsed time
             if name in hot_pass:
@@ -86,7 +86,7 @@ def main():
             elif name in hot_timeouts:
                 hot = "TIMEOUT"
             else:
-                hot = "N/A"  # not a Hotspot success or timeout (failed or not run)
+                hot = "UNKNOWN"  # not a Hotspot success or timeout (failed or not run)
             w.writerow([name, hot, fmt(jsecs), ratio])
             rows += 1
 
